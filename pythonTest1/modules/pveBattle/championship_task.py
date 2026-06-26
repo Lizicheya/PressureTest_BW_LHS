@@ -30,6 +30,8 @@ class ChampionshipTask():
         self.vip_lv = 0  # 玩家VIP等级
         self.active_outfit = False  # 是否激活装备
         self.active_badge = False  # 是否激活宝物
+        
+        self.hero_formation = []
 
         # 领主天赋
         self.table_lord_talent_lv = self.get_shared_lord_talent_lv()
@@ -62,28 +64,46 @@ class ChampionshipTask():
         sorted_list = sorted(talent_pre_list)
         return sorted_list
     
-    def championshipDuelChangeFormation(self, part_id):
+    def championshipDuelChangeFormation(self):
         """
         设置冠军对决编队
         @param part_id:
         @return:
         """
-        hero_formation = []
         num = 1
         while num < 15:
             for hero_id in BW_HERO_LIST:
+                self.client.LogDbg("取出的英雄id {}".format(hero_id))
                 use_probability = random.randint(1, 100)
                 if use_probability > 50:
-                    if hero_id not in hero_formation:
-                        hero_formation.append(hero_id)
+                    if hero_id not in self.hero_formation:
+                        self.hero_formation.append(hero_id)
                         num += 1
                     if num >= 15:
                         break
             if num >= 15:
                 break
         
+        self.client.LogDbg("self.hero_formation is {}".format(self.hero_formation))
         sproto_name = "championshipDuelChangeFormation"
-        msg = {
+        if (len(self.hero_formation) > 1):
+            self.client.LogDbg("self.hero_formation 有数据")
+            hero_1 = self.hero_formation[0]
+            hero_2 = self.hero_formation[1]
+            hero_3 = self.hero_formation[2]
+            hero_4 = self.hero_formation[3]
+            hero_5 = self.hero_formation[4]
+            hero_6 = self.hero_formation[5]
+            hero_7 = self.hero_formation[6]
+            hero_8 = self.hero_formation[7]
+            hero_9 = self.hero_formation[8]
+            hero_10 = self.hero_formation[9]
+            hero_11 = self.hero_formation[10]
+            hero_12 = self.hero_formation[11]
+            hero_13 = self.hero_formation[12]
+            hero_14 = self.hero_formation[13]
+            hero_15 = self.hero_formation[14]
+            msg = {
             "actId" : 300071,
             "formations": {
                     "1": {
@@ -91,23 +111,23 @@ class ChampionshipTask():
                         "value": {
                             "1": {
                                 "key": 1,
-                                "value": hero_formation[0]
+                                "value": hero_1
                             },
                             "2": {
                                 "key": 2,
-                                "value": hero_formation[1]
+                                "value": hero_2
                             },
                             "3": {
                                 "key": 3,
-                                "value": 0
+                                "value": hero_3
                             },
                             "4": {
                                 "key": 4,
-                                "value": 0
+                                "value": hero_4
                             },
                             "5": {
                                 "key": 5,
-                                "value": 0
+                                "value": hero_5
                             }
                         }
                     },
@@ -116,23 +136,23 @@ class ChampionshipTask():
                         "value": {
                             "1": {
                                 "key": 1,
-                                "value": 0
+                                "value": hero_6
                             },
                             "2": {
                                 "key": 2,
-                                "value": 0
+                                "value": hero_7
                             },
                             "3": {
                                 "key": 3,
-                                "value": 0
+                                "value": hero_8
                             },
                             "4": {
                                 "key": 4,
-                                "value": 0
+                                "value": hero_9
                             },
                             "5": {
                                 "key": 5,
-                                "value": 0
+                                "value": hero_10
                             }
                         }
                     },
@@ -141,30 +161,111 @@ class ChampionshipTask():
                         "value": {
                             "1": {
                                 "key": 1,
-                                "value": 0
+                                "value": hero_11
                             },
                             "2": {
                                 "key": 2,
-                                "value": 0
+                                "value": hero_12
                             },
                             "3": {
                                 "key": 3,
-                                "value": 0
+                                "value": hero_13
                             },
                             "4": {
                                 "key": 4,
-                                "value": 0
+                                "value": hero_14
                             },
                             "5": {
                                 "key": 5,
-                                "value": 0
+                                "value": hero_15
+                            }
+                        }
+                    }
+                }
+            }
+        else:
+            msg = {
+            "actId" : 300071,
+            "formations": {
+                    "1": {
+                        "key": 1,
+                        "value": {
+                            "1": {
+                                "key": 1,
+                                "value": 61301
+                            },
+                            "2": {
+                                "key": 2,
+                                "value": 62301
+                            },
+                            "3": {
+                                "key": 3,
+                                "value": 63301
+                            },
+                            "4": {
+                                "key": 4,
+                                "value": 62302
+                            },
+                            "5": {
+                                "key": 5,
+                                "value": 61302
+                            }
+                        }
+                    },
+                    "2": {
+                        "key": 2,
+                        "value": {
+                            "1": {
+                                "key": 1,
+                                "value": 62303
+                            },
+                            "2": {
+                                "key": 2,
+                                "value": 62401
+                            },
+                            "3": {
+                                "key": 3,
+                                "value": 62402
+                            },
+                            "4": {
+                                "key": 4,
+                                "value": 61401
+                            },
+                            "5": {
+                                "key": 5,
+                                "value": 62403
+                            }
+                        }
+                    },
+                    "3": {
+                        "key": 3,
+                        "value": {
+                            "1": {
+                                "key": 1,
+                                "value": 63401
+                            },
+                            "2": {
+                                "key": 2,
+                                "value": 63402
+                            },
+                            "3": {
+                                "key": 3,
+                                "value": 63403
+                            },
+                            "4": {
+                                "key": 4,
+                                "value": 61402
+                            },
+                            "5": {
+                                "key": 5,
+                                "value": 61403
                             }
                         }
                     }
                 }
             }
         
-        
+        self.client.LogDbg("添加编队英雄后 msg is {}".format(msg))
         res_pkt, sproto_info = self.client.SendAndRecv(sproto_name, msg, ignoreErrs=[
         ])
         self.client.LogDbg("reqUpgradeLordOutfit res_pkt is {}".format(res_pkt))

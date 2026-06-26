@@ -18,6 +18,8 @@ from modules.cheat.cheat_task import CheatTask
 from modules.login.comAow import LoginCom
 # from modules.barrier.barrier_task import BarrierTask
 from modules.lord.lord_task import LordTask
+from modules.pveBattle.championship_task import ChampionshipTask
+
 # from modules.army.army_task import ArmyTask
 # from modules.shop.shop_task import ShopTask
 # from modules.scene.scene_task import SceneTask
@@ -562,6 +564,7 @@ class ProtocolTaskSet():
                                                     "CheatTask": CheatTask(self.client),
                                                     # "BarrierTask": BarrierTask(self.client),
                                                     "LordTask": LordTask(self.client),
+                                                    "ChampionshipTask":ChampionshipTask(self.client)
                                                     # "ArmyTask": ArmyTask(self.client),
                                                     # "ShopTask": ShopTask(self.client),
                                                     # "SceneTask": SceneTask(self.client),
