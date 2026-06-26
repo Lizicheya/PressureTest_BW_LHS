@@ -70,7 +70,7 @@ class ChampionshipTask():
         @param part_id:
         @return:
         """
-        num = 1
+        num = 0
         while num < 15:
             for hero_id in BW_HERO_LIST:
                 self.client.LogDbg("取出的英雄id {}".format(hero_id))
