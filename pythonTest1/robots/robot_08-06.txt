@@ -1,0 +1,2 @@
+14:29:17|INFO: 'uid':100001, 'user':111, 'nickName':None 
+17:00:42|INFO: 'uid':100001, 'user':111, 'nickName':None 

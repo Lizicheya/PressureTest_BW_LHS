@@ -1,0 +1,314 @@
+14:53:35|INFO: [uid:0:][on_start] user_index is 1
+14:53:35|INFO: [uid:0:][autoLogin] 启动AOW客户端
+14:53:35|INFO: [uid:0:][get_self_user] Load UserIds file from [robots/ycf_b.txt], Record time:2023-08-10 11:45:43, User count:9
+14:53:35|INFO: [uid:0:][get_self_user] Run here TestSpecUser
+14:53:35|INFO: [uid:0:][get_self_user] _spec_user_idx is 1
+14:53:35|INFO: [uid:0:][loginServer] user is a010
+14:53:35|INFO: [uid:0:a010][loginServer] server_host is ('10.0.0.142', 8007)
+14:53:35|INFO: [uid:0:a010][loginServer] ***** msg is {'account': 'a010', 'sdkToken': ''} msgName is reqlogin
+14:53:35|INFO: [uid:0:a010][packNetMsg] msgNameOrTag is reqlogin msg is{'account': 'a010', 'sdkToken': ''}
+14:53:35|INFO: [uid:0:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+14:53:35|INFO: [uid:0:a010][init_c2s_sp] 文件成功读取 is 
+14:53:35|INFO: [uid:0:a010][init_c2s_sp] sproto_create成功創建 is <capsule object NULL at 0x000001814DD9ECD0>
+14:53:35|INFO: [uid:0:a010][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001814DD9ECD0>
+14:53:35|INFO: [uid:0:a010][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+14:53:35|INFO: [uid:0:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+14:53:35|INFO: [uid:0:a010][packNetMsg] tag:1
+14:53:35|INFO: [uid:0:a010][loginServer] ****** packNetMsg reqlogin*** session is 1 msgName is reqlogin msg is {'account': 'a010', 'sdkToken': ''}
+14:53:35|INFO: [uid:0:a010][loginServer] call recvOne 1,已发送,packedMsg isb'\x00\x0eU\x02\x04\x04\x03D\x01\x04<a010\x00'
+14:53:35|INFO: [uid:0:a010][loginServer] ****已设置session is 1 msgName is reqlogin
+14:53:36|INFO: [uid:0:a010][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [1:reqlogin],  result is {"sucess": true, "gameToken": "iICv8fD7yj0oN3yu5g/8aYLTF2s=", "gatewayHost": "10.0.0.142", "gatewayPort": 8107, "uid": 100277, "serverVersion": "develop_third.2026_05_23_10_50_06.10587", "configVersion": "develop_2025:36508", "isNew": false}
+14:53:36|INFO: [uid:0:a010][recvOne] Recv [1:reqlogin]:
+{
+    "err": 0,
+    "result": "{\"sucess\": true, \"gameToken\": \"iICv8fD7yj0oN3yu5g/8aYLTF2s=\", \"gatewayHost\": \"10.0.0.142\", \"gatewayPort\": 8107, \"uid\": 100277, \"serverVersion\": \"develop_third.2026_05_23_10_50_06.10587\", \"configVersion\": \"develop_2025:36508\", \"isNew\": false}"
+}
+14:53:36|INFO: [uid:0:a010][loginServer] msgResLogin is {"sucess": true, "gameToken": "iICv8fD7yj0oN3yu5g/8aYLTF2s=", "gatewayHost": "10.0.0.142", "gatewayPort": 8107, "uid": 100277, "serverVersion": "develop_third.2026_05_23_10_50_06.10587", "configVersion": "develop_2025:36508", "isNew": false}
+14:53:36|INFO: [uid:0:a010][loginServer] Login success
+14:53:36|INFO: [uid:0:a010][common_login_sync] common_login_sync end
+14:53:36|INFO: [uid:100277:a010][packNetMsg] msgNameOrTag is reqAuth msg is{'uid': 100277, 'gameToken': 'iICv8fD7yj0oN3yu5g/8aYLTF2s='}
+14:53:36|INFO: [uid:100277:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+14:53:36|INFO: [uid:100277:a010][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001814DD9ECD0>
+14:53:36|INFO: [uid:100277:a010][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+14:53:36|INFO: [uid:100277:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+14:53:36|INFO: [uid:100277:a010][packNetMsg] tag:2
+14:53:36|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceLoginData:{'result': {'allianceBasis': {'applications': {}}}, 'sproto_name': 'syncAllianceLoginData', 'sproto_type': 1801}
+14:53:36|INFO: [uid:100277:a010][recvOne] Sproto decoding error:sproto c lib error
+14:53:36|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginData:{'result': {}, 'sproto_name': 'syncLoginData', 'sproto_type': 22}
+14:53:36|INFO: [uid:100277:a010][update_sync_module_data] player_all_module_info is {}
+14:53:36|INFO: [uid:100277:a010][update_sync_module_data] player_all_module_info is {}
+14:53:36|INFO: [uid:100277:a010][handle_operation_type] player_all_module_info is {}
+14:53:36|INFO: [uid:100277:a010][handle_operation_type] player_all_module_info is update {}
+14:53:36|INFO: [uid:100277:a010][update_module] player_all_module_info is {}
+14:53:36|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginDataFinish:{'result': {}, 'sproto_name': 'syncLoginDataFinish', 'sproto_type': 24}
+14:53:36|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'mailUnRead': {'allCount': 1, 'labelList': [{'labelType': 1, 'count': 0}, {'labelType': 2, 'count': 0}, {'labelType': 3, 'count': 1}, {'labelType': 4, 'count': 0}, {'labelType': 5, 'count': 0}]}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+14:53:36|INFO: [uid:100277:a010][recvOne] Sproto decoding error:sproto c lib error
+14:53:36|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+14:53:36|INFO: [uid:100277:a010][recvOne] Sproto decoding error:sproto c lib error
+14:53:36|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+14:53:36|INFO: [uid:100277:a010][recvOne] Sproto decoding error:sproto c lib error
+14:53:36|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+14:53:36|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginData:{'result': {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}, 'sproto_name': 'syncLoginData', 'sproto_type': 22}
+14:53:36|INFO: [uid:100277:a010][update_sync_module_data] player_all_module_info is {}
+14:53:36|INFO: [uid:100277:a010][update_sync_module_data] player_all_module_info is {}
+14:53:36|INFO: [uid:100277:a010][handle_operation_type] player_all_module_info is {}
+14:53:36|INFO: [uid:100277:a010][handle_operation_type] player_all_module_info is update {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+14:53:36|INFO: [uid:100277:a010][update_module] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+14:53:36|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityBlock': {'waterInfo': {'flooded': False, 'cnt': 0, 'startTs': 0, 'endTs': 0, 'failMonsters': []}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+14:53:36|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'seasonData': {'actInfo': {'round': 0, 'groupId': 1, 'startTimestamp': 0, 'status': 0, 'statusStartTime': 0, 'statusEndTime': 0, 'durations': [], 'stage': 0, 'stageEndTime': 0}, 'treasures': {}, 'techPoint': 0, 'techs': {}, 'previewAward': [], 'stageTaskAward': [], 'svrTaskAward': [], 'aliTaskAward': [], 'achievement': {}, 'gloryLv': 1, 'gloryMaxLv': 1, 'coin': 0, 'coinMax': 0}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+14:53:36|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'npcTrailData': {'actInfo': {'seasonId': 0, 'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1}, 'trials': {'aid': 0, 'helpTs': 0, 'helpCnt': 0, 'beHelpCnt': 0, 'progress': [{'lv': 0, 'maxlv': 0, 'npcId': 0, 'harmRate': 0}, {'lv': 0, 'maxlv': 0, 'npcId': 0, 'harmRate': 0}], 'npcDiff': 0, 'npcObjId': 0, 'awardId': 0, 'score': 0, 'npcFailCnt': 0, 'stat': {}, 'helpDot': 0, 'npcPosX': 0, 'npcPosY': 0, 'beHelpUids': {}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+14:53:36|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+14:53:36|INFO: [uid:100277:a010][update_sync_module_data] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+14:53:36|INFO: [uid:100277:a010][update_sync_module_data] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+14:53:36|INFO: [uid:100277:a010][handle_operation_type] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+14:53:36|INFO: [uid:100277:a010][handle_operation_type] player_all_module_info is update {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+14:53:36|INFO: [uid:100277:a010][update_module] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+14:53:36|INFO: [uid:100277:a010][handle_push_message] Run in crossWarData
+14:53:36|INFO: [uid:100277:a010][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [2:reqAuth],  result is {"node": "game_1", "agent": 1568}
+14:53:36|INFO: [uid:100277:a010][recvOne] Recv [2:reqAuth]:
+{
+    "err": 0,
+    "result": "{\"node\": \"game_1\", \"agent\": 1568}"
+}
+14:53:36|INFO: [uid:100277:a010][auth] Handshake with GameServer success
+14:53:36|INFO: [uid:100277:a010][Send] 这里是packNetMsg 打包前  switchBackground
+14:53:36|INFO: [uid:100277:a010][packNetMsg] msgNameOrTag is switchBackground msg is{'isBackground': True}
+14:53:36|INFO: [uid:100277:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+14:53:36|INFO: [uid:100277:a010][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001814DD9ECD0>
+14:53:36|INFO: [uid:100277:a010][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+14:53:36|INFO: [uid:100277:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+14:53:36|INFO: [uid:100277:a010][packNetMsg] tag:12
+14:53:36|INFO: [uid:100277:a010][Send] 这里是packNetMsg 打包后  b'\x00\x07U\x02\x1a\x08\x01\x01\x04'
+14:53:36|INFO: [uid:100277:a010][Send] >>>>>>>>>>>>>>>>>>>>Send: switchBackground:{'isBackground': True} session is 3
+14:53:36|INFO: [uid:100277:a010][Send] Send [3:switchBackground]:
+{
+    "isBackground": true
+}
+14:53:36|INFO: [uid:100277:a010][Recv] @@@ Run in Recv, protoName is switchBackground, sync_pro is None, sync_key is None
+14:53:36|INFO: [uid:100277:a010][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [3:switchBackground],  result is {}
+14:53:36|INFO: [uid:100277:a010][recvOne] Recv [3:switchBackground]:
+{
+    "err": 0,
+    "result": "{}"
+}
+14:53:36|INFO: [uid:100277:a010][Recv] recv_sproto_name is switchBackground, result is {}
+14:53:36|INFO: [uid:100277:a010][loginServer] Run is WaitAllClient  login_user_count is 0
+14:53:36|INFO: [uid:100277:a010][init_lord_info] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+14:53:36|INFO: [uid:100277:a010][get_base_info] kid is 1
+14:53:36|INFO: [uid:100277:a010][get_hero_info] Run in get_hero_info
+14:53:36|INFO: [uid:100277:a010][get_default_troop_list] troop_max_num is 0
+14:53:36|INFO: [uid:100277:a010][get_default_troop_list] default_troop_list is []
+14:53:36|INFO: [uid:100277:a010][get_building_list] self.building_list is []
+14:53:36|INFO: [uid:100277:a010][get_building_list] self.res_build_list is []
+14:53:36|INFO: [uid:100277:a010][get_building_list] self.army_build_id_list is []
+14:53:36|INFO: [uid:100277:a010][get_building_list] self.skin_build_id_list is []
+14:53:36|INFO: [uid:100277:a010][getLoginInit] Run in getLoginInit
+14:53:38|INFO: [uid:100277:a010][setAoiPos] Run in setAoiPos ************
+14:53:38|INFO: [uid:100277:a010][setAoiPos] Run in setAoiPos ************ 11111111
+14:53:38|INFO: [uid:100277:a010][get_building_info] target_build_id is 100 build_lv is -1
+14:53:38|INFO: [uid:100277:a010][setAoiPos] castle_lv is -1
+14:53:38|INFO: [uid:100277:a010][setAoiPos] castle_lv is -1 111
+14:53:38|INFO: [uid:100277:a010][get_base_troop_info] new_scene_objs is None
+14:53:38|INFO: [uid:100277:a010][get_base_troop_info] troop_list is []
+14:53:38|INFO: [uid:100277:a010][ProtocolInit] ALL_USER_RUN_EXCEL is {}
+14:53:38|INFO: [uid:100277:a010][get_control_value] 运行页标识可用的函数变量:fun_var_json is {'rand_int': 'random.randint.(-50,0)', 'rand_char': 'random.randomChar.(5)', 'join_aid': 'random.randomChoiceInt.[1,2]', 'lord_uid': 'lordInfo.uid', 'army_count': 'random.randint.(1,9999)'}
+14:53:38|INFO: [uid:100277:a010][get_control_value] run_times is 1
+14:53:38|INFO: [uid:100277:a010][ProtocolSendAndRev] Run in SendAndRecvMsg
+14:53:38|INFO: [uid:100277:a010][ProtocolSendAndRev] client_id is 1
+14:53:38|INFO: [uid:100277:a010][get_value_from_excel] Run in get_value_from_excel sheet_name is 协议测试
+14:53:38|INFO: [uid:100277:a010][get_value_from_excel] cmd_ids is ['xGameplayBattleResult']
+14:53:38|INFO: [uid:100277:a010][get_value_from_excel] self.excel_col_pkt is {
+"isWin" : true,
+"levelCfgId" : 2,
+"killList" : {
+"2" : 7,
+"21" : 15,
+"42" : 4}
+}
+14:53:38|INFO: [uid:100277:a010][get_value_from_excel] 这里是转换协议内容前['xGameplayBattleResult']
+14:53:38|INFO: [uid:100277:a010][get_value_from_excel] 这里是转换协议内容后 {'isWin': True, 'levelCfgId': 2, 'killList': {'2': 7, '21': 15, '42': 4}}
+14:53:38|INFO: [uid:100277:a010][get_value_from_excel] expect_errs_cell_value.cell is 0
+14:53:38|INFO: [uid:100277:a010][get_value_from_excel] cmd_ids is ['xGameplayBattleResult', 'CheatTask.finishChapter']
+14:53:38|INFO: [uid:100277:a010][get_value_from_excel] self.excel_col_pkt is {
+"task_id" : 4
+}
+14:53:38|INFO: [uid:100277:a010][get_value_from_excel] 这里是转换协议内容前['xGameplayBattleResult', 'CheatTask.finishChapter']
+14:53:38|INFO: [uid:100277:a010][get_value_from_excel] 这里是转换协议内容后 {'task_id': 4}
+14:53:38|INFO: [uid:100277:a010][get_value_from_excel] expect_errs_cell_value.cell is 0
+14:53:38|INFO: [uid:100277:a010][get_value_from_excel] msg id is [1, 1], msg_pkt is [{'isWin': True, 'levelCfgId': 2, 'killList': {'2': 7, '21': 15, '42': 4}}, {'task_id': 4}], msg_expected is [0, 0]
+14:53:38|INFO: [uid:100277:a010][SendAndRecvMsg] 分页中的用例数:self.case_len is 2
+14:53:38|INFO: [uid:100277:a010][SendAndRecvMsg] 运行次数为:Now run_times is 1
+14:53:38|INFO: [uid:100277:a010][get_fun_var] Call random.randint, random_value is -43
+14:53:38|INFO: [uid:100277:a010][get_fun_var] Call random.randomChar random_value is ZPSYk
+14:53:38|INFO: [uid:100277:a010][get_fun_var] param_list is ['1', '2']
+14:53:38|INFO: [uid:100277:a010][get_fun_var] Call random.randomChoiceInt random_value is 1 type is <class 'int'>
+14:53:38|INFO: [uid:100277:a010][get_fun_var] Call lord_uid is 100277 type is <class 'int'>
+14:53:38|INFO: [uid:100277:a010][get_fun_var] Call random.randint, random_value is 6253
+14:53:38|INFO: [uid:100277:a010][get_fun_var] self.var_dic is {'rand_int': -43, 'rand_char': 'ZPSYk', 'join_aid': 1, 'lord_uid': 100277, 'army_count': 6253}
+14:53:38|INFO: [uid:100277:a010][SendAndRecvMsg] 参数:pkt_json is {'isWin': True, 'levelCfgId': 2, 'killList': {'2': 7, '21': 15, '42': 4}}
+14:53:38|INFO: [uid:100277:a010][SendAndRecvMsg] SendAndRecv 协议名称:xGameplayBattleResult协议id:1
+14:53:38|INFO: [uid:100277:a010][SendAndRecvMsg] 协议名proto_name is xGameplayBattleResult 内容pkt is {'isWin': True, 'levelCfgId': 2, 'killList': {'2': 7, '21': 15, '42': 4}}
+14:53:38|INFO: [uid:100277:a010][Send] 这里是packNetMsg 打包前  xGameplayBattleResult
+14:53:38|INFO: [uid:100277:a010][packNetMsg] msgNameOrTag is xGameplayBattleResult msg is{'isWin': True, 'levelCfgId': 2, 'killList': {'2': 7, '21': 15, '42': 4}}
+14:53:38|INFO: [uid:100277:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+14:53:38|INFO: [uid:100277:a010][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001814DD9ECD0>
+14:53:38|INFO: [uid:100277:a010][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+14:53:38|INFO: [uid:100277:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+14:53:38|INFO: [uid:100277:a010][packNetMsg] tag:-1
+15:10:41|INFO: [uid:0:][on_start] user_index is 1
+15:10:41|INFO: [uid:0:][autoLogin] 启动AOW客户端
+15:10:41|INFO: [uid:0:][get_self_user] Load UserIds file from [robots/ycf_b.txt], Record time:2023-08-10 11:45:43, User count:9
+15:10:41|INFO: [uid:0:][get_self_user] Run here TestSpecUser
+15:10:41|INFO: [uid:0:][get_self_user] _spec_user_idx is 1
+15:10:41|INFO: [uid:0:][loginServer] user is a010
+15:10:41|INFO: [uid:0:a010][loginServer] server_host is ('10.0.0.142', 8007)
+15:10:41|INFO: [uid:0:a010][loginServer] ***** msg is {'account': 'a010', 'sdkToken': ''} msgName is reqlogin
+15:10:41|INFO: [uid:0:a010][packNetMsg] msgNameOrTag is reqlogin msg is{'account': 'a010', 'sdkToken': ''}
+15:10:41|INFO: [uid:0:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:10:41|INFO: [uid:0:a010][init_c2s_sp] 文件成功读取 is 
+15:10:41|INFO: [uid:0:a010][init_c2s_sp] sproto_create成功創建 is <capsule object NULL at 0x000001B67F99EC70>
+15:10:41|INFO: [uid:0:a010][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001B67F99EC70>
+15:10:41|INFO: [uid:0:a010][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:10:41|INFO: [uid:0:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:10:41|INFO: [uid:0:a010][packNetMsg] tag:1
+15:10:41|INFO: [uid:0:a010][loginServer] ****** packNetMsg reqlogin*** session is 1 msgName is reqlogin msg is {'account': 'a010', 'sdkToken': ''}
+15:10:41|INFO: [uid:0:a010][loginServer] call recvOne 1,已发送,packedMsg isb'\x00\x0eU\x02\x04\x04\x03D\x01\x04<a010\x00'
+15:10:41|INFO: [uid:0:a010][loginServer] ****已设置session is 1 msgName is reqlogin
+15:10:41|INFO: [uid:0:a010][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [1:reqlogin],  result is {"sucess": true, "gameToken": "AdQknK5HXP9rJaD39NgxgYABETk=", "gatewayHost": "10.0.0.142", "gatewayPort": 8107, "uid": 100277, "serverVersion": "develop_third.2026_05_23_10_50_06.10587", "configVersion": "develop_2025:36508", "isNew": false}
+15:10:41|INFO: [uid:0:a010][recvOne] Recv [1:reqlogin]:
+{
+    "err": 0,
+    "result": "{\"sucess\": true, \"gameToken\": \"AdQknK5HXP9rJaD39NgxgYABETk=\", \"gatewayHost\": \"10.0.0.142\", \"gatewayPort\": 8107, \"uid\": 100277, \"serverVersion\": \"develop_third.2026_05_23_10_50_06.10587\", \"configVersion\": \"develop_2025:36508\", \"isNew\": false}"
+}
+15:10:41|INFO: [uid:0:a010][loginServer] msgResLogin is {"sucess": true, "gameToken": "AdQknK5HXP9rJaD39NgxgYABETk=", "gatewayHost": "10.0.0.142", "gatewayPort": 8107, "uid": 100277, "serverVersion": "develop_third.2026_05_23_10_50_06.10587", "configVersion": "develop_2025:36508", "isNew": false}
+15:10:41|INFO: [uid:0:a010][loginServer] Login success
+15:10:41|INFO: [uid:0:a010][common_login_sync] common_login_sync end
+15:10:41|INFO: [uid:100277:a010][packNetMsg] msgNameOrTag is reqAuth msg is{'uid': 100277, 'gameToken': 'AdQknK5HXP9rJaD39NgxgYABETk='}
+15:10:41|INFO: [uid:100277:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:10:41|INFO: [uid:100277:a010][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001B67F99EC70>
+15:10:41|INFO: [uid:100277:a010][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:10:41|INFO: [uid:100277:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:10:41|INFO: [uid:100277:a010][packNetMsg] tag:2
+15:10:41|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceLoginData:{'result': {'allianceBasis': {'applications': {}}}, 'sproto_name': 'syncAllianceLoginData', 'sproto_type': 1801}
+15:10:41|INFO: [uid:100277:a010][recvOne] Sproto decoding error:sproto c lib error
+15:10:41|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginData:{'result': {}, 'sproto_name': 'syncLoginData', 'sproto_type': 22}
+15:10:41|INFO: [uid:100277:a010][update_sync_module_data] player_all_module_info is {}
+15:10:41|INFO: [uid:100277:a010][update_sync_module_data] player_all_module_info is {}
+15:10:41|INFO: [uid:100277:a010][handle_operation_type] player_all_module_info is {}
+15:10:41|INFO: [uid:100277:a010][handle_operation_type] player_all_module_info is update {}
+15:10:41|INFO: [uid:100277:a010][update_module] player_all_module_info is {}
+15:10:41|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginDataFinish:{'result': {}, 'sproto_name': 'syncLoginDataFinish', 'sproto_type': 24}
+15:10:41|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'mailUnRead': {'allCount': 1, 'labelList': [{'labelType': 1, 'count': 0}, {'labelType': 2, 'count': 0}, {'labelType': 3, 'count': 1}, {'labelType': 4, 'count': 0}, {'labelType': 5, 'count': 0}]}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:10:41|INFO: [uid:100277:a010][recvOne] Sproto decoding error:sproto c lib error
+15:10:41|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:10:41|INFO: [uid:100277:a010][recvOne] Sproto decoding error:sproto c lib error
+15:10:41|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:10:41|INFO: [uid:100277:a010][recvOne] Sproto decoding error:sproto c lib error
+15:10:41|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:10:41|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginData:{'result': {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}, 'sproto_name': 'syncLoginData', 'sproto_type': 22}
+15:10:41|INFO: [uid:100277:a010][update_sync_module_data] player_all_module_info is {}
+15:10:41|INFO: [uid:100277:a010][update_sync_module_data] player_all_module_info is {}
+15:10:41|INFO: [uid:100277:a010][handle_operation_type] player_all_module_info is {}
+15:10:41|INFO: [uid:100277:a010][handle_operation_type] player_all_module_info is update {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:10:41|INFO: [uid:100277:a010][update_module] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:10:41|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityBlock': {'waterInfo': {'flooded': False, 'cnt': 0, 'startTs': 0, 'endTs': 0, 'failMonsters': []}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:10:41|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'seasonData': {'actInfo': {'round': 0, 'groupId': 1, 'startTimestamp': 0, 'status': 0, 'statusStartTime': 0, 'statusEndTime': 0, 'durations': [], 'stage': 0, 'stageEndTime': 0}, 'treasures': {}, 'techPoint': 0, 'techs': {}, 'previewAward': [], 'stageTaskAward': [], 'svrTaskAward': [], 'aliTaskAward': [], 'achievement': {}, 'gloryLv': 1, 'gloryMaxLv': 1, 'coin': 0, 'coinMax': 0}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:10:41|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'npcTrailData': {'actInfo': {'seasonId': 0, 'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1}, 'trials': {'aid': 0, 'helpTs': 0, 'helpCnt': 0, 'beHelpCnt': 0, 'progress': [{'lv': 0, 'maxlv': 0, 'npcId': 0, 'harmRate': 0}, {'lv': 0, 'maxlv': 0, 'npcId': 0, 'harmRate': 0}], 'npcDiff': 0, 'npcObjId': 0, 'awardId': 0, 'score': 0, 'npcFailCnt': 0, 'stat': {}, 'helpDot': 0, 'npcPosX': 0, 'npcPosY': 0, 'beHelpUids': {}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:10:41|INFO: [uid:100277:a010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:10:41|INFO: [uid:100277:a010][update_sync_module_data] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:10:41|INFO: [uid:100277:a010][update_sync_module_data] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:10:41|INFO: [uid:100277:a010][handle_operation_type] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:10:41|INFO: [uid:100277:a010][handle_operation_type] player_all_module_info is update {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+15:10:41|INFO: [uid:100277:a010][update_module] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+15:10:41|INFO: [uid:100277:a010][handle_push_message] Run in crossWarData
+15:10:41|INFO: [uid:100277:a010][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [2:reqAuth],  result is {"node": "game_1", "agent": 1566}
+15:10:41|INFO: [uid:100277:a010][recvOne] Recv [2:reqAuth]:
+{
+    "err": 0,
+    "result": "{\"node\": \"game_1\", \"agent\": 1566}"
+}
+15:10:41|INFO: [uid:100277:a010][auth] Handshake with GameServer success
+15:10:41|INFO: [uid:100277:a010][Send] 这里是packNetMsg 打包前  switchBackground
+15:10:41|INFO: [uid:100277:a010][packNetMsg] msgNameOrTag is switchBackground msg is{'isBackground': True}
+15:10:41|INFO: [uid:100277:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:10:41|INFO: [uid:100277:a010][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001B67F99EC70>
+15:10:41|INFO: [uid:100277:a010][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:10:41|INFO: [uid:100277:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:10:41|INFO: [uid:100277:a010][packNetMsg] tag:12
+15:10:41|INFO: [uid:100277:a010][Send] 这里是packNetMsg 打包后  b'\x00\x07U\x02\x1a\x08\x01\x01\x04'
+15:10:41|INFO: [uid:100277:a010][Send] >>>>>>>>>>>>>>>>>>>>Send: switchBackground:{'isBackground': True} session is 3
+15:10:41|INFO: [uid:100277:a010][Send] Send [3:switchBackground]:
+{
+    "isBackground": true
+}
+15:10:41|INFO: [uid:100277:a010][Recv] @@@ Run in Recv, protoName is switchBackground, sync_pro is None, sync_key is None
+15:10:41|INFO: [uid:100277:a010][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [3:switchBackground],  result is {}
+15:10:41|INFO: [uid:100277:a010][recvOne] Recv [3:switchBackground]:
+{
+    "err": 0,
+    "result": "{}"
+}
+15:10:41|INFO: [uid:100277:a010][Recv] recv_sproto_name is switchBackground, result is {}
+15:10:41|INFO: [uid:100277:a010][loginServer] Run is WaitAllClient  login_user_count is 0
+15:10:41|INFO: [uid:100277:a010][init_lord_info] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+15:10:41|INFO: [uid:100277:a010][get_base_info] kid is 1
+15:10:41|INFO: [uid:100277:a010][get_hero_info] Run in get_hero_info
+15:10:41|INFO: [uid:100277:a010][get_default_troop_list] troop_max_num is 0
+15:10:41|INFO: [uid:100277:a010][get_default_troop_list] default_troop_list is []
+15:10:41|INFO: [uid:100277:a010][get_building_list] self.building_list is []
+15:10:41|INFO: [uid:100277:a010][get_building_list] self.res_build_list is []
+15:10:41|INFO: [uid:100277:a010][get_building_list] self.army_build_id_list is []
+15:10:41|INFO: [uid:100277:a010][get_building_list] self.skin_build_id_list is []
+15:10:41|INFO: [uid:100277:a010][getLoginInit] Run in getLoginInit
+15:10:43|INFO: [uid:100277:a010][setAoiPos] Run in setAoiPos ************
+15:10:43|INFO: [uid:100277:a010][setAoiPos] Run in setAoiPos ************ 11111111
+15:10:43|INFO: [uid:100277:a010][get_building_info] target_build_id is 100 build_lv is -1
+15:10:43|INFO: [uid:100277:a010][setAoiPos] castle_lv is -1
+15:10:43|INFO: [uid:100277:a010][setAoiPos] castle_lv is -1 111
+15:10:43|INFO: [uid:100277:a010][get_base_troop_info] new_scene_objs is None
+15:10:43|INFO: [uid:100277:a010][get_base_troop_info] troop_list is []
+15:10:43|INFO: [uid:100277:a010][ProtocolInit] ALL_USER_RUN_EXCEL is {}
+15:10:44|INFO: [uid:100277:a010][get_control_value] 运行页标识可用的函数变量:fun_var_json is {'rand_int': 'random.randint.(-50,0)', 'rand_char': 'random.randomChar.(5)', 'join_aid': 'random.randomChoiceInt.[1,2]', 'lord_uid': 'lordInfo.uid', 'army_count': 'random.randint.(1,9999)'}
+15:10:44|INFO: [uid:100277:a010][get_control_value] run_times is 1
+15:10:44|INFO: [uid:100277:a010][ProtocolSendAndRev] Run in SendAndRecvMsg
+15:10:44|INFO: [uid:100277:a010][ProtocolSendAndRev] client_id is 1
+15:10:44|INFO: [uid:100277:a010][get_value_from_excel] Run in get_value_from_excel sheet_name is 协议测试
+15:10:44|INFO: [uid:100277:a010][get_value_from_excel] cmd_ids is ['xGameplayBattleResult']
+15:10:44|INFO: [uid:100277:a010][get_value_from_excel] self.excel_col_pkt is {
+"isWin" : true,
+"levelCfgId" : 2,
+"killList" : {
+"2" : 7,
+"21" : 15,
+"42" : 4}
+}
+15:10:44|INFO: [uid:100277:a010][get_value_from_excel] 这里是转换协议内容前['xGameplayBattleResult']
+15:10:44|INFO: [uid:100277:a010][get_value_from_excel] 这里是转换协议内容后 {'isWin': True, 'levelCfgId': 2, 'killList': {'2': 7, '21': 15, '42': 4}}
+15:10:44|INFO: [uid:100277:a010][get_value_from_excel] expect_errs_cell_value.cell is 0
+15:10:44|INFO: [uid:100277:a010][get_value_from_excel] cmd_ids is ['xGameplayBattleResult', 'CheatTask.finishChapter']
+15:10:44|INFO: [uid:100277:a010][get_value_from_excel] self.excel_col_pkt is {
+"task_id" : 4
+}
+15:10:44|INFO: [uid:100277:a010][get_value_from_excel] 这里是转换协议内容前['xGameplayBattleResult', 'CheatTask.finishChapter']
+15:10:44|INFO: [uid:100277:a010][get_value_from_excel] 这里是转换协议内容后 {'task_id': 4}
+15:10:44|INFO: [uid:100277:a010][get_value_from_excel] expect_errs_cell_value.cell is 0
+15:10:44|INFO: [uid:100277:a010][get_value_from_excel] msg id is [1, 1], msg_pkt is [{'isWin': True, 'levelCfgId': 2, 'killList': {'2': 7, '21': 15, '42': 4}}, {'task_id': 4}], msg_expected is [0, 0]
+15:10:44|INFO: [uid:100277:a010][SendAndRecvMsg] 分页中的用例数:self.case_len is 2
+15:10:44|INFO: [uid:100277:a010][SendAndRecvMsg] 运行次数为:Now run_times is 1
+15:10:44|INFO: [uid:100277:a010][get_fun_var] Call random.randint, random_value is -8
+15:10:44|INFO: [uid:100277:a010][get_fun_var] Call random.randomChar random_value is ZMJfx
+15:10:44|INFO: [uid:100277:a010][get_fun_var] param_list is ['1', '2']
+15:10:44|INFO: [uid:100277:a010][get_fun_var] Call random.randomChoiceInt random_value is 2 type is <class 'int'>
+15:10:44|INFO: [uid:100277:a010][get_fun_var] Call lord_uid is 100277 type is <class 'int'>
+15:10:44|INFO: [uid:100277:a010][get_fun_var] Call random.randint, random_value is 3502
+15:10:44|INFO: [uid:100277:a010][get_fun_var] self.var_dic is {'rand_int': -8, 'rand_char': 'ZMJfx', 'join_aid': 2, 'lord_uid': 100277, 'army_count': 3502}
+15:10:44|INFO: [uid:100277:a010][SendAndRecvMsg] 参数:pkt_json is {'isWin': True, 'levelCfgId': 2, 'killList': {'2': 7, '21': 15, '42': 4}}
+15:10:44|INFO: [uid:100277:a010][SendAndRecvMsg] SendAndRecv 协议名称:xGameplayBattleResult协议id:1
+15:10:44|INFO: [uid:100277:a010][SendAndRecvMsg] 协议名proto_name is xGameplayBattleResult 内容pkt is {'isWin': True, 'levelCfgId': 2, 'killList': {'2': 7, '21': 15, '42': 4}}
+15:10:44|INFO: [uid:100277:a010][Send] 这里是packNetMsg 打包前  xGameplayBattleResult
+15:10:44|INFO: [uid:100277:a010][packNetMsg] msgNameOrTag is xGameplayBattleResult msg is{'isWin': True, 'levelCfgId': 2, 'killList': {'2': 7, '21': 15, '42': 4}}
+15:10:44|INFO: [uid:100277:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:10:44|INFO: [uid:100277:a010][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001B67F99EC70>
+15:10:44|INFO: [uid:100277:a010][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:10:44|INFO: [uid:100277:a010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:10:44|INFO: [uid:100277:a010][packNetMsg] tag:-1

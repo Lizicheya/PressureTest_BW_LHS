@@ -1,0 +1,819 @@
+15:20:50|INFO: [uid:0:][on_start] user_index is 1
+15:20:50|INFO: [uid:0:][autoLogin] 启动AOW客户端
+15:20:50|INFO: [uid:0:][get_self_user] Load UserIds file from [robots/ycf_b.txt], Record time:2023-08-10 11:45:43, User count:1
+15:20:50|INFO: [uid:0:][get_self_user] Run here TestSpecUser
+15:20:50|INFO: [uid:0:][get_self_user] _spec_user_idx is 0
+15:20:50|INFO: [uid:0:][loginServer] user is hs052212
+15:20:50|INFO: [uid:0:hs052212][loginServer] server_host is ('10.0.0.142', 8007)
+15:20:50|INFO: [uid:0:hs052212][loginServer] ***** msg is {'account': 'hs052212', 'sdkToken': ''} msgName is reqlogin
+15:20:50|INFO: [uid:0:hs052212][packNetMsg] msgNameOrTag is reqlogin msg is{'account': 'hs052212', 'sdkToken': ''}
+15:20:51|INFO: [uid:0:hs052212][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:20:51|INFO: [uid:0:hs052212][init_c2s_sp] 文件成功读取 is 
+15:20:51|INFO: [uid:0:hs052212][init_c2s_sp] sproto_create成功創建 is <capsule object NULL at 0x000001E0D5F1F000>
+15:20:51|INFO: [uid:0:hs052212][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001E0D5F1F000>
+15:20:51|INFO: [uid:0:hs052212][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:20:51|INFO: [uid:0:hs052212][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:20:51|INFO: [uid:0:hs052212][packNetMsg] tag:1
+15:20:51|INFO: [uid:0:hs052212][loginServer] ****** packNetMsg reqlogin*** session is 1 msgName is reqlogin msg is {'account': 'hs052212', 'sdkToken': ''}
+15:20:51|INFO: [uid:0:hs052212][loginServer] call recvOne 1,已发送,packedMsg isb'\x00\x12U\x02\x04\x04\x03D\x01\x08\xfchs0522\x0312'
+15:20:51|INFO: [uid:0:hs052212][loginServer] ****已设置session is 1 msgName is reqlogin
+15:20:51|INFO: [uid:0:hs052212][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [1:reqlogin],  result is {"sucess": true, "gameToken": "C0nRpAYfzZkcG3EU1NhMPgg6484=", "gatewayHost": "10.0.0.142", "gatewayPort": 8107, "uid": 100248, "serverVersion": "develop_third.2026_05_22_02_39_34.10579_QAlihusheng", "configVersion": "QAlihusheng:36474", "isNew": false}
+15:20:51|INFO: [uid:0:hs052212][recvOne] Recv [1:reqlogin]:
+{
+    "err": 0,
+    "result": "{\"sucess\": true, \"gameToken\": \"C0nRpAYfzZkcG3EU1NhMPgg6484=\", \"gatewayHost\": \"10.0.0.142\", \"gatewayPort\": 8107, \"uid\": 100248, \"serverVersion\": \"develop_third.2026_05_22_02_39_34.10579_QAlihusheng\", \"configVersion\": \"QAlihusheng:36474\", \"isNew\": false}"
+}
+15:20:51|INFO: [uid:0:hs052212][loginServer] msgResLogin is {"sucess": true, "gameToken": "C0nRpAYfzZkcG3EU1NhMPgg6484=", "gatewayHost": "10.0.0.142", "gatewayPort": 8107, "uid": 100248, "serverVersion": "develop_third.2026_05_22_02_39_34.10579_QAlihusheng", "configVersion": "QAlihusheng:36474", "isNew": false}
+15:20:51|INFO: [uid:0:hs052212][loginServer] Login success
+15:20:51|INFO: [uid:0:hs052212][common_login_sync] common_login_sync end
+15:20:51|INFO: [uid:100248:hs052212][packNetMsg] msgNameOrTag is reqAuth msg is{'uid': 100248, 'gameToken': 'C0nRpAYfzZkcG3EU1NhMPgg6484='}
+15:20:51|INFO: [uid:100248:hs052212][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:20:51|INFO: [uid:100248:hs052212][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001E0D5F1F000>
+15:20:51|INFO: [uid:100248:hs052212][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:20:51|INFO: [uid:100248:hs052212][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:20:51|INFO: [uid:100248:hs052212][packNetMsg] tag:2
+15:20:51|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceLoginData:{'result': {'allianceBasis': {'applications': {}}}, 'sproto_name': 'syncAllianceLoginData', 'sproto_type': 1801}
+15:20:51|INFO: [uid:100248:hs052212][recvOne] Sproto decoding error:sproto c lib error
+15:20:51|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginData:{'result': {}, 'sproto_name': 'syncLoginData', 'sproto_type': 22}
+15:20:51|INFO: [uid:100248:hs052212][update_sync_module_data] player_all_module_info is {}
+15:20:51|INFO: [uid:100248:hs052212][update_sync_module_data] player_all_module_info is {}
+15:20:51|INFO: [uid:100248:hs052212][handle_operation_type] player_all_module_info is {}
+15:20:51|INFO: [uid:100248:hs052212][handle_operation_type] player_all_module_info is update {}
+15:20:51|INFO: [uid:100248:hs052212][update_module] player_all_module_info is {}
+15:20:51|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginDataFinish:{'result': {}, 'sproto_name': 'syncLoginDataFinish', 'sproto_type': 24}
+15:20:51|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'shopFreeRefresh': {'news': {1: {'shopId': 1, 'freeCountAttr': 443, 'freeManualRefreshCount': 0, 'version': 3}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:20:51|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'shopFreeSlots': {'news': {1: {'shopId': 1, 'version': 3, 'freeSlotIds': []}, 2: {'shopId': 2, 'version': 3, 'freeSlotIds': []}, 3: {'shopId': 3, 'version': 3, 'freeSlotIds': [301]}, 4: {'shopId': 4, 'version': 3, 'freeSlotIds': []}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:20:51|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'mailUnRead': {'allCount': 1, 'labelList': [{'labelType': 1, 'count': 0}, {'labelType': 2, 'count': 0}, {'labelType': 3, 'count': 1}, {'labelType': 4, 'count': 0}, {'labelType': 5, 'count': 0}]}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:20:51|INFO: [uid:100248:hs052212][recvOne] Sproto decoding error:sproto c lib error
+15:20:51|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:20:51|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginData:{'result': {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}, 'sproto_name': 'syncLoginData', 'sproto_type': 22}
+15:20:51|INFO: [uid:100248:hs052212][update_sync_module_data] player_all_module_info is {}
+15:20:51|INFO: [uid:100248:hs052212][update_sync_module_data] player_all_module_info is {}
+15:20:51|INFO: [uid:100248:hs052212][handle_operation_type] player_all_module_info is {}
+15:20:51|INFO: [uid:100248:hs052212][handle_operation_type] player_all_module_info is update {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:20:51|INFO: [uid:100248:hs052212][update_module] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:20:51|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityBlock': {'waterInfo': {'flooded': False, 'cnt': 0, 'startTs': 0, 'endTs': 0, 'failMonsters': []}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:20:51|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'seasonData': {'actInfo': {'round': 0, 'groupId': 1, 'startTimestamp': 0, 'status': 0, 'statusStartTime': 0, 'statusEndTime': 0, 'durations': [], 'stage': 0, 'stageEndTime': 0}, 'treasures': {}, 'techPoint': 0, 'techs': {}, 'previewAward': [], 'stageTaskAward': [], 'svrTaskAward': [], 'aliTaskAward': [], 'achievement': {}, 'gloryLv': 1, 'gloryMaxLv': 1, 'coin': 0, 'coinMax': 0}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:20:51|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'npcTrailData': {'actInfo': {'seasonId': 0, 'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1}, 'trials': {'aid': 0, 'helpTs': 0, 'helpCnt': 0, 'beHelpCnt': 0, 'progress': [{'lv': 0, 'maxlv': 0, 'npcId': 0, 'harmRate': 0}, {'lv': 0, 'maxlv': 0, 'npcId': 0, 'harmRate': 0}], 'npcDiff': 0, 'npcObjId': 0, 'awardId': 0, 'score': 0, 'npcFailCnt': 0, 'stat': {}, 'helpDot': 0, 'npcPosX': 0, 'npcPosY': 0, 'beHelpUids': {}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:20:51|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:20:51|INFO: [uid:100248:hs052212][update_sync_module_data] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:20:51|INFO: [uid:100248:hs052212][update_sync_module_data] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:20:51|INFO: [uid:100248:hs052212][handle_operation_type] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:20:51|INFO: [uid:100248:hs052212][handle_operation_type] player_all_module_info is update {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+15:20:51|INFO: [uid:100248:hs052212][update_module] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+15:20:51|INFO: [uid:100248:hs052212][handle_push_message] Run in crossWarData
+15:20:51|INFO: [uid:100248:hs052212][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [2:reqAuth],  result is {"node": "game_1", "agent": 1554}
+15:20:51|INFO: [uid:100248:hs052212][recvOne] Recv [2:reqAuth]:
+{
+    "err": 0,
+    "result": "{\"node\": \"game_1\", \"agent\": 1554}"
+}
+15:20:51|INFO: [uid:100248:hs052212][auth] Handshake with GameServer success
+15:20:51|INFO: [uid:100248:hs052212][packNetMsg] msgNameOrTag is switchBackground msg is{'isBackground': True}
+15:20:51|INFO: [uid:100248:hs052212][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:20:51|INFO: [uid:100248:hs052212][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001E0D5F1F000>
+15:20:51|INFO: [uid:100248:hs052212][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:20:51|INFO: [uid:100248:hs052212][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:20:51|INFO: [uid:100248:hs052212][packNetMsg] tag:12
+15:20:51|INFO: [uid:100248:hs052212][Send] >>>>>>>>>>>>>>>>>>>>Send: switchBackground:{'isBackground': True} session is 3
+15:20:51|INFO: [uid:100248:hs052212][Send] Send [3:switchBackground]:
+{
+    "isBackground": true
+}
+15:20:51|INFO: [uid:100248:hs052212][Recv] @@@ Run in Recv, protoName is switchBackground, sync_pro is None, sync_key is None
+15:20:51|INFO: [uid:100248:hs052212][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [3:switchBackground],  result is {}
+15:20:51|INFO: [uid:100248:hs052212][recvOne] Recv [3:switchBackground]:
+{
+    "err": 0,
+    "result": "{}"
+}
+15:20:51|INFO: [uid:100248:hs052212][Recv] recv_sproto_name is switchBackground, result is {}
+15:20:51|INFO: [uid:100248:hs052212][loginServer] Run is WaitAllClient  login_user_count is 0
+15:20:51|INFO: [uid:100248:hs052212][init_lord_info] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+15:20:51|INFO: [uid:100248:hs052212][get_base_info] kid is 1
+15:20:51|INFO: [uid:100248:hs052212][get_hero_info] Run in get_hero_info
+15:20:51|INFO: [uid:100248:hs052212][get_default_troop_list] troop_max_num is 0
+15:20:51|INFO: [uid:100248:hs052212][get_default_troop_list] default_troop_list is []
+15:20:51|INFO: [uid:100248:hs052212][get_building_list] self.building_list is []
+15:20:51|INFO: [uid:100248:hs052212][get_building_list] self.res_build_list is []
+15:20:51|INFO: [uid:100248:hs052212][get_building_list] self.army_build_id_list is []
+15:20:51|INFO: [uid:100248:hs052212][get_building_list] self.skin_build_id_list is []
+15:20:51|INFO: [uid:100248:hs052212][getLoginInit] Run in getLoginInit
+15:20:53|INFO: [uid:100248:hs052212][setAoiPos] Run in setAoiPos ************
+15:20:53|INFO: [uid:100248:hs052212][setAoiPos] Run in setAoiPos ************ 11111111
+15:20:53|INFO: [uid:100248:hs052212][get_building_info] target_build_id is 100 build_lv is -1
+15:20:53|INFO: [uid:100248:hs052212][setAoiPos] castle_lv is -1
+15:20:53|INFO: [uid:100248:hs052212][setAoiPos] castle_lv is -1 111
+15:20:53|INFO: [uid:100248:hs052212][get_base_troop_info] new_scene_objs is None
+15:20:53|INFO: [uid:100248:hs052212][get_base_troop_info] troop_list is []
+15:20:53|INFO: [uid:100248:hs052212][ProtocolInit] ALL_USER_RUN_EXCEL is {}
+15:20:53|INFO: [uid:100248:hs052212][get_control_value] 运行页标识可用的函数变量:fun_var_json is {'rand_int': 'random.randint.(-50,0)', 'rand_char': 'random.randomChar.(5)', 'join_aid': 'random.randomChoiceInt.[1,2]', 'lord_uid': 'lordInfo.uid', 'army_count': 'random.randint.(1,9999)'}
+15:20:53|INFO: [uid:100248:hs052212][get_control_value] run_times is 1
+15:20:53|INFO: [uid:100248:hs052212][ProtocolSendAndRev] Run in SendAndRecvMsg
+15:20:53|INFO: [uid:100248:hs052212][ProtocolSendAndRev] client_id is 1
+15:20:53|INFO: [uid:100248:hs052212][get_value_from_excel] Run in get_value_from_excel sheet_name is 协议测试
+15:20:53|INFO: [uid:100248:hs052212][get_value_from_excel] cmd_ids is ['awardTask']
+15:20:53|INFO: [uid:100248:hs052212][get_value_from_excel] self.excel_col_pkt is {
+"id" : 1001
+}
+15:20:53|INFO: [uid:100248:hs052212][get_value_from_excel] expect_errs_cell_value.cell is 0
+15:20:53|INFO: [uid:100248:hs052212][get_value_from_excel] msg id is [1], msg_pkt is [{'id': 1001}], msg_expected is [0]
+15:20:53|INFO: [uid:100248:hs052212][SendAndRecvMsg] 分页中的用例数:self.case_len is 1
+15:20:53|INFO: [uid:100248:hs052212][SendAndRecvMsg] 运行次数为:Now run_times is 1
+15:20:53|INFO: [uid:100248:hs052212][get_fun_var] Call random.randint, random_value is -45
+15:20:53|INFO: [uid:100248:hs052212][get_fun_var] Call random.randomChar random_value is VCI0S
+15:20:53|INFO: [uid:100248:hs052212][get_fun_var] param_list is ['1', '2']
+15:20:53|INFO: [uid:100248:hs052212][get_fun_var] Call random.randomChoiceInt random_value is 1 type is <class 'int'>
+15:20:53|INFO: [uid:100248:hs052212][get_fun_var] Call lord_uid is 100248 type is <class 'int'>
+15:20:53|INFO: [uid:100248:hs052212][get_fun_var] Call random.randint, random_value is 1256
+15:20:53|INFO: [uid:100248:hs052212][get_fun_var] self.var_dic is {'rand_int': -45, 'rand_char': 'VCI0S', 'join_aid': 1, 'lord_uid': 100248, 'army_count': 1256}
+15:20:53|INFO: [uid:100248:hs052212][SendAndRecvMsg] 参数:pkt_json is {'id': 1001}
+15:20:53|INFO: [uid:100248:hs052212][SendAndRecvMsg] SendAndRecv 协议名称:awardTask协议id:1
+15:20:53|INFO: [uid:100248:hs052212][SendAndRecvMsg] 协议名proto_name is awardTask 内容pkt is {'id': 1001}
+15:20:53|INFO: [uid:100248:hs052212][packNetMsg] msgNameOrTag is awardTask msg is{'id': 1001}
+15:20:53|INFO: [uid:100248:hs052212][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:20:53|INFO: [uid:100248:hs052212][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001E0D5F1F000>
+15:20:53|INFO: [uid:100248:hs052212][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:20:53|INFO: [uid:100248:hs052212][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:20:53|INFO: [uid:100248:hs052212][packNetMsg] tag:1202
+15:20:53|INFO: [uid:100248:hs052212][Send] >>>>>>>>>>>>>>>>>>>>Send: awardTask:{'id': 1001} session is 4
+15:20:53|INFO: [uid:100248:hs052212][Send] Send [4:awardTask]:
+{
+    "id": 1001
+}
+15:20:53|INFO: [uid:100248:hs052212][Recv] @@@ Run in Recv, protoName is awardTask, sync_pro is None, sync_key is None
+15:20:53|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'item': {'news': {1000: {'id': 1000, 'itemCfgId': 1000, 'num': 5}}, 'changes': {}, 'removes': []}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:20:53|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {1001: {'id': 1001, 'status': 3, 'count': 20, 'cfgId': 1001, 'finishTime': 1786060982}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:20:53|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'removes': [1001]}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:20:53|INFO: [uid:100248:hs052212][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'news': {1002: {'id': 1002, 'status': 1, 'count': 1, 'cfgId': 1002}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:20:53|INFO: [uid:100248:hs052212][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [4:awardTask],  result is {"ress": [{"type": 1, "cfgId": 1000, "num": 5}]}
+15:20:53|INFO: [uid:100248:hs052212][recvOne] Recv [4:awardTask]:
+{
+    "err": 0,
+    "result": "{\"ress\": [{\"type\": 1, \"cfgId\": 1000, \"num\": 5}]}"
+}
+15:20:53|INFO: [uid:100248:hs052212][Recv] recv_sproto_name is awardTask, result is {'ress': [{'type': 1, 'cfgId': 1000, 'num': 5}]}
+15:20:53|INFO: [uid:100248:hs052212][SendAndRecvMsg] awardTask:{'id': 1001}result is {'ress': [{'type': 1, 'cfgId': 1000, 'num': 5}]}, error_code is 0
+15:20:53|INFO: [uid:100248:hs052212][SendAndRecvMsg] run times is 1 *** self.var_dic is {'rand_int': -45, 'rand_char': 'VCI0S', 'join_aid': 1, 'lord_uid': 100248, 'army_count': 1256} i is 0
+15:20:53|INFO: [uid:100248:hs052212][SendAndRecvMsg] In for success_res_list is ["{'ress': [{'type': 1, 'cfgId': 1000, 'num': 5}]}"]
+15:20:53|INFO: [uid:100248:hs052212][SendAndRecvMsg] In for result_list is ['success']
+15:20:53|INFO: [uid:100248:hs052212][SendAndRecvMsg] In for res_err_list is [0]
+15:20:53|INFO: [uid:100248:hs052212][SendAndRecvMsg] write_result_to_excel
+15:20:53|INFO: [uid:100248:hs052212][write_result_to_excel] self.excel_begin_row is 2 len(result_list) + 2 is 3
+15:20:53|INFO: [uid:100248:hs052212][write_result_to_excel] current_path is D:\My_space\PressureTest_lihusheng\pythonTest1\modules\protocol
+15:20:53|INFO: [uid:100248:hs052212][SendAndRecvMsg] out_for_time is 0.057741403579711914
+15:20:53|INFO: [uid:100248:hs052212][SendAndRecvMsg] Recruit item info is {}
+15:28:22|INFO: [uid:0:][on_start] user_index is 1
+15:28:22|INFO: [uid:0:][autoLogin] 启动AOW客户端
+15:28:22|INFO: [uid:0:][get_self_user] Load UserIds file from [robots/ycf_b.txt], Record time:2023-08-10 11:45:43, User count:1
+15:28:22|INFO: [uid:0:][get_self_user] Run here TestSpecUser
+15:28:22|INFO: [uid:0:][get_self_user] _spec_user_idx is 0
+15:28:22|INFO: [uid:0:][loginServer] user is hs052213
+15:28:22|INFO: [uid:0:hs052213][loginServer] server_host is ('10.0.0.142', 8007)
+15:28:22|INFO: [uid:0:hs052213][loginServer] ***** msg is {'account': 'hs052213', 'sdkToken': ''} msgName is reqlogin
+15:28:22|INFO: [uid:0:hs052213][packNetMsg] msgNameOrTag is reqlogin msg is{'account': 'hs052213', 'sdkToken': ''}
+15:28:22|INFO: [uid:0:hs052213][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:28:22|INFO: [uid:0:hs052213][init_c2s_sp] 文件成功读取 is 
+15:28:22|INFO: [uid:0:hs052213][init_c2s_sp] sproto_create成功創建 is <capsule object NULL at 0x000002CDDFD4EC70>
+15:28:22|INFO: [uid:0:hs052213][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000002CDDFD4EC70>
+15:28:22|INFO: [uid:0:hs052213][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:28:22|INFO: [uid:0:hs052213][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:28:22|INFO: [uid:0:hs052213][packNetMsg] tag:1
+15:28:22|INFO: [uid:0:hs052213][loginServer] ****** packNetMsg reqlogin*** session is 1 msgName is reqlogin msg is {'account': 'hs052213', 'sdkToken': ''}
+15:28:22|INFO: [uid:0:hs052213][loginServer] call recvOne 1,已发送,packedMsg isb'\x00\x12U\x02\x04\x04\x03D\x01\x08\xfchs0522\x0313'
+15:28:22|INFO: [uid:0:hs052213][loginServer] ****已设置session is 1 msgName is reqlogin
+15:28:22|INFO: [uid:0:hs052213][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [1:reqlogin],  result is {"sucess": true, "gameToken": "aw0QysX/T3gpFVObXwCt+T48iIM=", "gatewayHost": "10.0.0.142", "gatewayPort": 8107, "uid": 100249, "serverVersion": "develop_third.2026_05_22_02_39_34.10579_QAlihusheng", "configVersion": "QAlihusheng:36474", "isNew": false}
+15:28:22|INFO: [uid:0:hs052213][recvOne] Recv [1:reqlogin]:
+{
+    "err": 0,
+    "result": "{\"sucess\": true, \"gameToken\": \"aw0QysX/T3gpFVObXwCt+T48iIM=\", \"gatewayHost\": \"10.0.0.142\", \"gatewayPort\": 8107, \"uid\": 100249, \"serverVersion\": \"develop_third.2026_05_22_02_39_34.10579_QAlihusheng\", \"configVersion\": \"QAlihusheng:36474\", \"isNew\": false}"
+}
+15:28:22|INFO: [uid:0:hs052213][loginServer] msgResLogin is {"sucess": true, "gameToken": "aw0QysX/T3gpFVObXwCt+T48iIM=", "gatewayHost": "10.0.0.142", "gatewayPort": 8107, "uid": 100249, "serverVersion": "develop_third.2026_05_22_02_39_34.10579_QAlihusheng", "configVersion": "QAlihusheng:36474", "isNew": false}
+15:28:22|INFO: [uid:0:hs052213][loginServer] Login success
+15:28:22|INFO: [uid:0:hs052213][common_login_sync] common_login_sync end
+15:28:22|INFO: [uid:100249:hs052213][packNetMsg] msgNameOrTag is reqAuth msg is{'uid': 100249, 'gameToken': 'aw0QysX/T3gpFVObXwCt+T48iIM='}
+15:28:22|INFO: [uid:100249:hs052213][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:28:22|INFO: [uid:100249:hs052213][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000002CDDFD4EC70>
+15:28:22|INFO: [uid:100249:hs052213][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:28:22|INFO: [uid:100249:hs052213][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:28:22|INFO: [uid:100249:hs052213][packNetMsg] tag:2
+15:28:22|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceLoginData:{'result': {'allianceBasis': {'applications': {}}}, 'sproto_name': 'syncAllianceLoginData', 'sproto_type': 1801}
+15:28:22|INFO: [uid:100249:hs052213][recvOne] Sproto decoding error:sproto c lib error
+15:28:22|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginData:{'result': {}, 'sproto_name': 'syncLoginData', 'sproto_type': 22}
+15:28:22|INFO: [uid:100249:hs052213][update_sync_module_data] player_all_module_info is {}
+15:28:22|INFO: [uid:100249:hs052213][update_sync_module_data] player_all_module_info is {}
+15:28:22|INFO: [uid:100249:hs052213][handle_operation_type] player_all_module_info is {}
+15:28:22|INFO: [uid:100249:hs052213][handle_operation_type] player_all_module_info is update {}
+15:28:22|INFO: [uid:100249:hs052213][update_module] player_all_module_info is {}
+15:28:22|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginDataFinish:{'result': {}, 'sproto_name': 'syncLoginDataFinish', 'sproto_type': 24}
+15:28:22|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'mailUnRead': {'allCount': 1, 'labelList': [{'labelType': 1, 'count': 0}, {'labelType': 2, 'count': 0}, {'labelType': 3, 'count': 1}, {'labelType': 4, 'count': 0}, {'labelType': 5, 'count': 0}]}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:22|INFO: [uid:100249:hs052213][recvOne] Sproto decoding error:sproto c lib error
+15:28:22|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:22|INFO: [uid:100249:hs052213][recvOne] Sproto decoding error:sproto c lib error
+15:28:22|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:22|INFO: [uid:100249:hs052213][recvOne] Sproto decoding error:sproto c lib error
+15:28:22|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:22|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginData:{'result': {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}, 'sproto_name': 'syncLoginData', 'sproto_type': 22}
+15:28:22|INFO: [uid:100249:hs052213][update_sync_module_data] player_all_module_info is {}
+15:28:22|INFO: [uid:100249:hs052213][update_sync_module_data] player_all_module_info is {}
+15:28:22|INFO: [uid:100249:hs052213][handle_operation_type] player_all_module_info is {}
+15:28:22|INFO: [uid:100249:hs052213][handle_operation_type] player_all_module_info is update {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:28:22|INFO: [uid:100249:hs052213][update_module] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:28:22|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityBlock': {'waterInfo': {'flooded': False, 'cnt': 0, 'startTs': 0, 'endTs': 0, 'failMonsters': []}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:22|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'seasonData': {'actInfo': {'round': 0, 'groupId': 1, 'startTimestamp': 0, 'status': 0, 'statusStartTime': 0, 'statusEndTime': 0, 'durations': [], 'stage': 0, 'stageEndTime': 0}, 'treasures': {}, 'techPoint': 0, 'techs': {}, 'previewAward': [], 'stageTaskAward': [], 'svrTaskAward': [], 'aliTaskAward': [], 'achievement': {}, 'gloryLv': 1, 'gloryMaxLv': 1, 'coin': 0, 'coinMax': 0}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:22|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'npcTrailData': {'actInfo': {'seasonId': 0, 'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1}, 'trials': {'aid': 0, 'helpTs': 0, 'helpCnt': 0, 'beHelpCnt': 0, 'progress': [{'lv': 0, 'maxlv': 0, 'npcId': 0, 'harmRate': 0}, {'lv': 0, 'maxlv': 0, 'npcId': 0, 'harmRate': 0}], 'npcDiff': 0, 'npcObjId': 0, 'awardId': 0, 'score': 0, 'npcFailCnt': 0, 'stat': {}, 'helpDot': 0, 'npcPosX': 0, 'npcPosY': 0, 'beHelpUids': {}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:22|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:22|INFO: [uid:100249:hs052213][update_sync_module_data] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:28:22|INFO: [uid:100249:hs052213][update_sync_module_data] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:28:22|INFO: [uid:100249:hs052213][handle_operation_type] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:28:22|INFO: [uid:100249:hs052213][handle_operation_type] player_all_module_info is update {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+15:28:22|INFO: [uid:100249:hs052213][update_module] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+15:28:22|INFO: [uid:100249:hs052213][handle_push_message] Run in crossWarData
+15:28:22|INFO: [uid:100249:hs052213][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [2:reqAuth],  result is {"node": "game_1", "agent": 1550}
+15:28:22|INFO: [uid:100249:hs052213][recvOne] Recv [2:reqAuth]:
+{
+    "err": 0,
+    "result": "{\"node\": \"game_1\", \"agent\": 1550}"
+}
+15:28:22|INFO: [uid:100249:hs052213][auth] Handshake with GameServer success
+15:28:22|INFO: [uid:100249:hs052213][packNetMsg] msgNameOrTag is switchBackground msg is{'isBackground': True}
+15:28:22|INFO: [uid:100249:hs052213][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:28:22|INFO: [uid:100249:hs052213][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000002CDDFD4EC70>
+15:28:22|INFO: [uid:100249:hs052213][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:28:22|INFO: [uid:100249:hs052213][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:28:22|INFO: [uid:100249:hs052213][packNetMsg] tag:12
+15:28:22|INFO: [uid:100249:hs052213][Send] >>>>>>>>>>>>>>>>>>>>Send: switchBackground:{'isBackground': True} session is 3
+15:28:22|INFO: [uid:100249:hs052213][Send] Send [3:switchBackground]:
+{
+    "isBackground": true
+}
+15:28:22|INFO: [uid:100249:hs052213][Recv] @@@ Run in Recv, protoName is switchBackground, sync_pro is None, sync_key is None
+15:28:22|INFO: [uid:100249:hs052213][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [3:switchBackground],  result is {}
+15:28:22|INFO: [uid:100249:hs052213][recvOne] Recv [3:switchBackground]:
+{
+    "err": 0,
+    "result": "{}"
+}
+15:28:22|INFO: [uid:100249:hs052213][Recv] recv_sproto_name is switchBackground, result is {}
+15:28:22|INFO: [uid:100249:hs052213][loginServer] Run is WaitAllClient  login_user_count is 0
+15:28:22|INFO: [uid:100249:hs052213][init_lord_info] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+15:28:22|INFO: [uid:100249:hs052213][get_base_info] kid is 1
+15:28:22|INFO: [uid:100249:hs052213][get_hero_info] Run in get_hero_info
+15:28:22|INFO: [uid:100249:hs052213][get_default_troop_list] troop_max_num is 0
+15:28:22|INFO: [uid:100249:hs052213][get_default_troop_list] default_troop_list is []
+15:28:22|INFO: [uid:100249:hs052213][get_building_list] self.building_list is []
+15:28:22|INFO: [uid:100249:hs052213][get_building_list] self.res_build_list is []
+15:28:22|INFO: [uid:100249:hs052213][get_building_list] self.army_build_id_list is []
+15:28:22|INFO: [uid:100249:hs052213][get_building_list] self.skin_build_id_list is []
+15:28:22|INFO: [uid:100249:hs052213][getLoginInit] Run in getLoginInit
+15:28:24|INFO: [uid:100249:hs052213][setAoiPos] Run in setAoiPos ************
+15:28:24|INFO: [uid:100249:hs052213][setAoiPos] Run in setAoiPos ************ 11111111
+15:28:24|INFO: [uid:100249:hs052213][get_building_info] target_build_id is 100 build_lv is -1
+15:28:24|INFO: [uid:100249:hs052213][setAoiPos] castle_lv is -1
+15:28:24|INFO: [uid:100249:hs052213][setAoiPos] castle_lv is -1 111
+15:28:24|INFO: [uid:100249:hs052213][get_base_troop_info] new_scene_objs is None
+15:28:24|INFO: [uid:100249:hs052213][get_base_troop_info] troop_list is []
+15:28:24|INFO: [uid:100249:hs052213][ProtocolInit] ALL_USER_RUN_EXCEL is {}
+15:28:24|INFO: [uid:100249:hs052213][get_control_value] 运行页标识可用的函数变量:fun_var_json is {'rand_int': 'random.randint.(-50,0)', 'rand_char': 'random.randomChar.(5)', 'join_aid': 'random.randomChoiceInt.[1,2]', 'lord_uid': 'lordInfo.uid', 'army_count': 'random.randint.(1,9999)'}
+15:28:24|INFO: [uid:100249:hs052213][get_control_value] run_times is 1
+15:28:24|INFO: [uid:100249:hs052213][ProtocolSendAndRev] Run in SendAndRecvMsg
+15:28:24|INFO: [uid:100249:hs052213][ProtocolSendAndRev] client_id is 1
+15:28:24|INFO: [uid:100249:hs052213][get_value_from_excel] Run in get_value_from_excel sheet_name is 作弊测试
+15:28:24|INFO: [uid:100249:hs052213][get_value_from_excel] cmd_ids is ['CheatTask.addAssets']
+15:28:24|INFO: [uid:100249:hs052213][get_value_from_excel] self.excel_col_pkt is {
+   "cfg_num": 100000,
+   "cfg_id": 1000
+  }
+15:28:24|INFO: [uid:100249:hs052213][get_value_from_excel] expect_errs_cell_value.cell is 0
+15:28:24|INFO: [uid:100249:hs052213][get_value_from_excel] cmd_ids is ['CheatTask.addAssets', 'CheatTask.finishChapter']
+15:28:24|INFO: [uid:100249:hs052213][get_value_from_excel] self.excel_col_pkt is {
+"task_id" : 4
+}
+15:28:24|INFO: [uid:100249:hs052213][get_value_from_excel] expect_errs_cell_value.cell is 0
+15:28:24|INFO: [uid:100249:hs052213][get_value_from_excel] cmd_ids is ['CheatTask.addAssets', 'CheatTask.finishChapter', 'CheatTask.forceChangeBuildLv']
+15:28:24|INFO: [uid:100249:hs052213][get_value_from_excel] self.excel_col_pkt is {
+   "build_id": 100,
+   "build_lv": 21
+  }
+15:28:24|INFO: [uid:100249:hs052213][get_value_from_excel] expect_errs_cell_value.cell is 0
+15:28:24|INFO: [uid:100249:hs052213][get_value_from_excel] cmd_ids is ['CheatTask.addAssets', 'CheatTask.finishChapter', 'CheatTask.forceChangeBuildLv', 'awardTask']
+15:28:24|INFO: [uid:100249:hs052213][get_value_from_excel] self.excel_col_pkt is {
+"id" : 1001
+}
+15:28:24|INFO: [uid:100249:hs052213][get_value_from_excel] expect_errs_cell_value.cell is 0
+15:28:24|INFO: [uid:100249:hs052213][get_value_from_excel] msg id is [1, 1, 1, 1], msg_pkt is [{'cfg_num': 100000, 'cfg_id': 1000}, {'task_id': 4}, {'build_id': 100, 'build_lv': 21}, {'id': 1001}], msg_expected is [0, 0, 0, 0]
+15:28:24|INFO: [uid:100249:hs052213][SendAndRecvMsg] 分页中的用例数:self.case_len is 4
+15:28:24|INFO: [uid:100249:hs052213][SendAndRecvMsg] 运行次数为:Now run_times is 1
+15:28:24|INFO: [uid:100249:hs052213][get_fun_var] Call random.randint, random_value is -1
+15:28:24|INFO: [uid:100249:hs052213][get_fun_var] Call random.randomChar random_value is 4kiMr
+15:28:24|INFO: [uid:100249:hs052213][get_fun_var] param_list is ['1', '2']
+15:28:24|INFO: [uid:100249:hs052213][get_fun_var] Call random.randomChoiceInt random_value is 1 type is <class 'int'>
+15:28:24|INFO: [uid:100249:hs052213][get_fun_var] Call lord_uid is 100249 type is <class 'int'>
+15:28:24|INFO: [uid:100249:hs052213][get_fun_var] Call random.randint, random_value is 3298
+15:28:24|INFO: [uid:100249:hs052213][get_fun_var] self.var_dic is {'rand_int': -1, 'rand_char': '4kiMr', 'join_aid': 1, 'lord_uid': 100249, 'army_count': 3298}
+15:28:24|INFO: [uid:100249:hs052213][SendAndRecvMsg] 参数:pkt_json is {'cfg_num': 100000, 'cfg_id': 1000}
+15:28:24|INFO: [uid:100249:hs052213][SendAndRecvMsg] SendAndRecv 协议名称:CheatTask.addAssets协议id:1
+15:28:24|INFO: [uid:100249:hs052213][SendAndRecvMsg] class_name is CheatTask, method_name is addAssets
+15:28:24|INFO: [uid:100249:hs052213][SendAndRecvMsg] pkt is {}
+15:28:24|INFO: [uid:100249:hs052213][SendAndRecvMsg] args is [100000, 1000], kwargs is {'cfg_num': 100000, 'cfg_id': 1000}
+15:28:24|INFO: [uid:100249:hs052213][curl_cheat] aow_url is http://10.0.0.142:9007/， cheat_data is {'uid': 100249, 'assetsDatas': [{'cfgId': 1000, 'num': 100000}]}
+15:28:24|INFO: [uid:100249:hs052213][curl_cheat] req_data is {"cmd":"addAssets","sign":"6bb8c5202918721b84bf0d183b653c0e","time":0,"data":{"uid":100249, "assetsDatas":[{"cfgId":1000, "num":100000}]}}
+15:28:24|INFO: [uid:100249:hs052213][curl_cheat] cheat_res is {'result': 1, 'data': 'success', 'msg': 'success'}
+15:28:25|INFO: [uid:100249:hs052213][packNetMsg] msgNameOrTag is heartBeat msg is{}
+15:28:25|INFO: [uid:100249:hs052213][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:28:25|INFO: [uid:100249:hs052213][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000002CDDFD4EC70>
+15:28:25|INFO: [uid:100249:hs052213][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:28:25|INFO: [uid:100249:hs052213][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:28:25|INFO: [uid:100249:hs052213][packNetMsg] tag:10
+15:28:25|INFO: [uid:100249:hs052213][Send] >>>>>>>>>>>>>>>>>>>>Send: heartBeat session is 4
+15:28:25|INFO: [uid:100249:hs052213][Send] Send [4:heartBeat]:
+{}
+15:28:25|INFO: [uid:100249:hs052213][Recv] @@@ Run in Recv, protoName is heartBeat, sync_pro is None, sync_key is None
+15:28:25|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'item': {'news': {}, 'changes': {1000: {'id': 1000, 'itemCfgId': 1000, 'num': 100200}}, 'removes': []}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:25|INFO: [uid:100249:hs052213][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [4:heartBeat],  result is {"time": 1786320747.0}
+15:28:25|INFO: [uid:100249:hs052213][recvOne] Recv [4:heartBeat]:
+{
+    "err": 0,
+    "result": "{\"time\": 1786320747.0}"
+}
+15:28:25|INFO: [uid:100249:hs052213][Recv] recv_sproto_name is heartBeat, result is {'time': 1786320747.0}
+15:28:25|INFO: [uid:100249:hs052213][SendAndRecvMsg] module_str is CheatTask
+15:28:25|INFO: [uid:100249:hs052213][SendAndRecvMsg] run times is 1 *** self.var_dic is {'rand_int': -1, 'rand_char': '4kiMr', 'join_aid': 1, 'lord_uid': 100249, 'army_count': 3298} i is 0
+15:28:25|INFO: [uid:100249:hs052213][SendAndRecvMsg] 参数:pkt_json is {'task_id': 4}
+15:28:25|INFO: [uid:100249:hs052213][SendAndRecvMsg] 参数:pkt_json is {'build_id': 100, 'build_lv': 21}
+15:28:25|INFO: [uid:100249:hs052213][SendAndRecvMsg] SendAndRecv 协议名称:CheatTask.forceChangeBuildLv协议id:1
+15:28:25|INFO: [uid:100249:hs052213][SendAndRecvMsg] class_name is CheatTask, method_name is forceChangeBuildLv
+15:28:25|INFO: [uid:100249:hs052213][SendAndRecvMsg] pkt is {}
+15:28:25|INFO: [uid:100249:hs052213][SendAndRecvMsg] args is [100, 21], kwargs is {'build_id': 100, 'build_lv': 21}
+15:28:25|INFO: [uid:100249:hs052213][curl_cheat] aow_url is http://10.0.0.142:9007/， cheat_data is {'lv': 21, 'buildCfgId': 100, 'uid': 100249}
+15:28:25|INFO: [uid:100249:hs052213][curl_cheat] req_data is {"cmd":"forceChangeBuildLv","sign":"6bb8c5202918721b84bf0d183b653c0e","time":0,"data":{"lv":21, "buildCfgId":100, "uid":100249}}
+15:28:25|INFO: [uid:100249:hs052213][curl_cheat] cheat_res is {'result': 1, 'data': 'success', 'msg': 'success'}
+15:28:26|INFO: [uid:100249:hs052213][SendAndRecvMsg] module_str is CheatTask
+15:28:26|INFO: [uid:100249:hs052213][SendAndRecvMsg] run times is 1 *** self.var_dic is {'rand_int': -1, 'rand_char': '4kiMr', 'join_aid': 1, 'lord_uid': 100249, 'army_count': 3298} i is 2
+15:28:26|INFO: [uid:100249:hs052213][SendAndRecvMsg] 参数:pkt_json is {'id': 1001}
+15:28:26|INFO: [uid:100249:hs052213][SendAndRecvMsg] SendAndRecv 协议名称:awardTask协议id:1
+15:28:26|INFO: [uid:100249:hs052213][SendAndRecvMsg] 协议名proto_name is awardTask 内容pkt is {'id': 1001}
+15:28:26|INFO: [uid:100249:hs052213][packNetMsg] msgNameOrTag is awardTask msg is{'id': 1001}
+15:28:26|INFO: [uid:100249:hs052213][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:28:26|INFO: [uid:100249:hs052213][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000002CDDFD4EC70>
+15:28:26|INFO: [uid:100249:hs052213][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:28:26|INFO: [uid:100249:hs052213][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:28:26|INFO: [uid:100249:hs052213][packNetMsg] tag:1202
+15:28:26|INFO: [uid:100249:hs052213][Send] >>>>>>>>>>>>>>>>>>>>Send: awardTask:{'id': 1001} session is 5
+15:28:26|INFO: [uid:100249:hs052213][Send] Send [5:awardTask]:
+{
+    "id": 1001
+}
+15:28:26|INFO: [uid:100249:hs052213][Recv] @@@ Run in Recv, protoName is awardTask, sync_pro is None, sync_key is None
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'attribute': {'news': {}, 'changes': {566: {'key': 566, 'value': 9}}, 'removes': []}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {75201: {'id': 75201, 'status': 2, 'count': 776900, 'cfgId': 75201, 'finishTime': 1786320747}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {75202: {'id': 75202, 'status': 2, 'count': 776900, 'cfgId': 75202, 'finishTime': 1786320747}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {75203: {'id': 75203, 'status': 1, 'count': 776900, 'cfgId': 75203}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {75204: {'id': 75204, 'status': 1, 'count': 776900, 'cfgId': 75204}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {75205: {'id': 75205, 'status': 1, 'count': 776900, 'cfgId': 75205}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] Sproto decoding error:sproto c lib error
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'power': {'totalPower': 776900, 'maxTotalPower': 776900}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'world': {'castleX': 407, 'castleY': 963, 'castleSceneObjId': 18014405079400448, 'scenes': {137441306624: {'key': 137441306624, 'value': 1000}}, 'isBurning': False, 'isCreatedCastle': True, 'isMaxDurability': True, 'crossServerId': 0}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'systemOpen': [400005, 101002, 100604, 600002], 'systemOfAWard': []}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'systemOpen': [100604, 400005, 600004, 101002, 600002], 'systemOfAWard': []}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'systemOpen': [100604, 890033, 400005, 600004, 101002, 600002], 'systemOfAWard': []}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'news': {60004: {'id': 60004, 'status': 1, 'cfgId': 60004}, 60005: {'id': 60005, 'status': 1, 'cfgId': 60005}, 60001: {'id': 60001, 'status': 1, 'cfgId': 60001}, 60002: {'id': 60002, 'status': 1, 'cfgId': 60002}, 60003: {'id': 60003, 'status': 1, 'cfgId': 60003}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] Sproto decoding error:sproto c lib error
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec systemOpenNotice:{'result': {'id': 100602}, 'sproto_name': 'systemOpenNotice', 'sproto_type': 2701}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'systemOpen': [100604, 600004, 890033, 400005, 100602, 101002, 600002], 'systemOfAWard': []}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] Sproto decoding error:sproto c lib error
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] Sproto decoding error:sproto c lib error
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'radarBase': {'strengthLevel': 1, 'refreshLevel': 1, 'refreshExp': 0, 'nextRefreshTime': 1786348800, 'lastRefreshTime': 1786320691}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] Sproto decoding error:sproto c lib error
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] Sproto decoding error:sproto c lib error
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] Sproto decoding error:sproto c lib error
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {1001: {'id': 1001, 'status': 2, 'count': 21, 'cfgId': 1001, 'finishTime': 1786320747}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71205: {'id': 71205, 'status': 2, 'count': 21, 'cfgId': 71205, 'finishTime': 1786320747}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71206: {'id': 71206, 'status': 2, 'count': 21, 'cfgId': 71206, 'finishTime': 1786320747}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {3: {'areaCfgId': 3, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {4: {'areaCfgId': 4, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {6: {'areaCfgId': 6, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {7: {'areaCfgId': 7, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {8: {'areaCfgId': 8, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {10: {'areaCfgId': 10, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {11: {'areaCfgId': 11, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {12: {'areaCfgId': 12, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {13: {'areaCfgId': 13, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {14: {'areaCfgId': 14, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {15: {'areaCfgId': 15, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {16: {'areaCfgId': 16, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {17: {'areaCfgId': 17, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {18: {'areaCfgId': 18, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {19: {'areaCfgId': 19, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {20: {'areaCfgId': 20, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:26|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {21: {'areaCfgId': 21, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {22: {'areaCfgId': 22, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {23: {'areaCfgId': 23, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {24: {'areaCfgId': 24, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {25: {'areaCfgId': 25, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71201: {'id': 71201, 'status': 2, 'count': 21, 'cfgId': 71201, 'finishTime': 1786320747}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71202: {'id': 71202, 'status': 2, 'count': 21, 'cfgId': 71202, 'finishTime': 1786320747}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71203: {'id': 71203, 'status': 2, 'count': 21, 'cfgId': 71203, 'finishTime': 1786320747}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71204: {'id': 71204, 'status': 2, 'count': 21, 'cfgId': 71204, 'finishTime': 1786320747}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'openQueueCfgIds': {'news': {16: {'key': 16, 'value': 0.0}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] Sproto decoding error:sproto c lib error
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'activity': {'change': {'actId': 300021, 'uniqueId': 10008, 'round': 1, 'state': 1, 'join': True}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'activity': {'change': {'actId': 200003, 'uniqueId': 200003, 'round': 1, 'state': 1, 'join': True}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] Sproto decoding error:sproto c lib error
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'radarEvents': {'news': {101: {'id': 101, 'eventId': 410115, 'status': 1, 'sceneObjId': 922309682446467073, 'posX': 406, 'posY': 965, 'expireTime': 1786493543}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {200101: {'goodsId': 200101, 'goodsData': {'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {200102: {'goodsId': 200102, 'goodsData': {'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {700101: {'goodsId': 700101, 'goodsData': {'startTime': 1786320747, 'duration': 86400, 'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {700102: {'goodsId': 700102, 'goodsData': {'startTime': 1786320747, 'duration': 86400, 'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {700103: {'goodsId': 700103, 'goodsData': {'startTime': 1786320747, 'duration': 86400, 'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {700104: {'goodsId': 700104, 'goodsData': {'startTime': 1786320747, 'duration': 86400, 'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {800020: {'goodsId': 800020, 'goodsData': {'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {810007: {'goodsId': 810007, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {810008: {'goodsId': 810008, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {820043: {'goodsId': 820043, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}, 820044: {'goodsId': 820044, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}, 820045: {'goodsId': 820045, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}, 820041: {'goodsId': 820041, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': True}}, 820042: {'goodsId': 820042, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {820050: {'goodsId': 820050, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}, 820046: {'goodsId': 820046, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': True}}, 820047: {'goodsId': 820047, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}, 820048: {'goodsId': 820048, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}, 820049: {'goodsId': 820049, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'formations': {'news': {1: {'id': 1, 'name': ''}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {2179: {'id': 2179, 'status': 2, 'count': 21, 'cfgId': 2179, 'finishTime': 1786320748}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec systemOpenNotice:{'result': {'id': 100603}, 'sproto_name': 'systemOpenNotice', 'sproto_type': 2701}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'systemOpen': [100604, 100603, 600004, 890033, 400005, 100602, 101002, 600002], 'systemOfAWard': []}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'taskDay': {'ids': [], 'activityValue': 0, 'resetTime': 1786406400}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'news': {3007: {'id': 3007, 'status': 1, 'cfgId': 3007}, 3008: {'id': 3008, 'status': 1, 'cfgId': 3008}, 3009: {'id': 3009, 'status': 1, 'cfgId': 3009}, 3010: {'id': 3010, 'status': 1, 'cfgId': 3010}, 3011: {'id': 3011, 'status': 1, 'cfgId': 3011}, 3012: {'id': 3012, 'status': 1, 'cfgId': 3012}, 3013: {'id': 3013, 'status': 1, 'cfgId': 3013}, 3014: {'id': 3014, 'status': 1, 'cfgId': 3014}, 3015: {'id': 3015, 'status': 1, 'cfgId': 3015}, 3016: {'id': 3016, 'status': 1, 'cfgId': 3016}, 3017: {'id': 3017, 'status': 1, 'cfgId': 3017}, 3018: {'id': 3018, 'status': 1, 'cfgId': 3018}, 3019: {'id': 3019, 'status': 1, 'cfgId': 3019}, 3020: {'id': 3020, 'status': 1, 'cfgId': 3020}, 3023: {'id': 3023, 'status': 1, 'cfgId': 3023}, 3001: {'id': 3001, 'status': 2, 'count': 1, 'cfgId': 3001, 'finishTime': 1786320748}, 3002: {'id': 3002, 'status': 1, 'cfgId': 3002}, 3003: {'id': 3003, 'status': 1, 'cfgId': 3003}, 3004: {'id': 3004, 'status': 1, 'cfgId': 3004}, 3005: {'id': 3005, 'status': 1, 'cfgId': 3005}, 3006: {'id': 3006, 'status': 1, 'cfgId': 3006}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'systemOpen': [400005, 600002, 600004, 101002, 890033, 100209, 100602, 100603, 100604], 'systemOfAWard': []}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec systemOpenNotice:{'result': {'id': 200002}, 'sproto_name': 'systemOpenNotice', 'sproto_type': 2701}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'systemOpen': [400005, 600002, 600004, 101002, 890033, 100209, 100602, 100603, 100604, 200002], 'systemOfAWard': []}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'attribute': {'news': {}, 'changes': {402: {'key': 402, 'value': 21}}, 'removes': []}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'tokenRebate': {'totalNum': 300064}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'city': {'changes': {10001: {'id': 10001, 'buildCfgId': 100, 'status': 10}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'news': {20001: {'id': 20001, 'status': 2, 'count': 21, 'cfgId': 20001, 'finishTime': 1786320748}, 20002: {'id': 20002, 'status': 2, 'count': 21, 'cfgId': 20002, 'finishTime': 1786320748}, 20003: {'id': 20003, 'status': 2, 'count': 21, 'cfgId': 20003, 'finishTime': 1786320748}, 20004: {'id': 20004, 'status': 2, 'count': 21, 'cfgId': 20004, 'finishTime': 1786320748}, 20005: {'id': 20005, 'status': 2, 'count': 21, 'cfgId': 20005, 'finishTime': 1786320748}, 20006: {'id': 20006, 'status': 2, 'count': 21, 'cfgId': 20006, 'finishTime': 1786320748}, 20007: {'id': 20007, 'status': 2, 'count': 21, 'cfgId': 20007, 'finishTime': 1786320748}, 20008: {'id': 20008, 'status': 2, 'count': 21, 'cfgId': 20008, 'finishTime': 1786320748}, 20009: {'id': 20009, 'status': 1, 'count': 21, 'cfgId': 20009}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'activityAchieveCastle': {'news': {'round': 1, 'actId': 200002, 'params': {'taskGroupId': 2001, 'rankCfgId': 23}, 'recordValue': 21}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'activity': {'change': {'actId': 200002, 'uniqueId': 200002, 'round': 1, 'state': 1, 'join': True}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'news': {10005: {'id': 10005, 'status': 1, 'count': 776900, 'cfgId': 10005}, 10006: {'id': 10006, 'status': 1, 'count': 776900, 'cfgId': 10006}, 10007: {'id': 10007, 'status': 1, 'count': 776900, 'cfgId': 10007}, 10008: {'id': 10008, 'status': 1, 'count': 776900, 'cfgId': 10008}, 10009: {'id': 10009, 'status': 1, 'count': 776900, 'cfgId': 10009}, 10010: {'id': 10010, 'status': 1, 'count': 776900, 'cfgId': 10010}, 10011: {'id': 10011, 'status': 1, 'count': 776900, 'cfgId': 10011}, 10001: {'id': 10001, 'status': 2, 'count': 776900, 'cfgId': 10001, 'finishTime': 1786320748}, 10002: {'id': 10002, 'status': 2, 'count': 776900, 'cfgId': 10002, 'finishTime': 1786320748}, 10003: {'id': 10003, 'status': 2, 'count': 776900, 'cfgId': 10003, 'finishTime': 1786320748}, 10004: {'id': 10004, 'status': 2, 'count': 776900, 'cfgId': 10004, 'finishTime': 1786320748}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] Sproto decoding error:sproto c lib error
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'activity': {'change': {'actId': 200001, 'uniqueId': 200001, 'round': 1, 'state': 1, 'join': True}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'item': {'news': {}, 'changes': {1000: {'id': 1000, 'itemCfgId': 1000, 'num': 100205}}, 'removes': []}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {1001: {'id': 1001, 'status': 3, 'count': 21, 'cfgId': 1001, 'finishTime': 1786320747}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'removes': [1001]}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'news': {1002: {'id': 1002, 'status': 1, 'cfgId': 1002}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [5:awardTask],  result is {"ress": [{"type": 1, "cfgId": 1000, "num": 5}]}
+15:28:27|INFO: [uid:100249:hs052213][recvOne] Recv [5:awardTask]:
+{
+    "err": 0,
+    "result": "{\"ress\": [{\"type\": 1, \"cfgId\": 1000, \"num\": 5}]}"
+}
+15:28:27|INFO: [uid:100249:hs052213][Recv] recv_sproto_name is awardTask, result is {'ress': [{'type': 1, 'cfgId': 1000, 'num': 5}]}
+15:28:27|INFO: [uid:100249:hs052213][SendAndRecvMsg] awardTask:{'id': 1001}result is {'ress': [{'type': 1, 'cfgId': 1000, 'num': 5}]}, error_code is 0
+15:28:27|INFO: [uid:100249:hs052213][SendAndRecvMsg] run times is 1 *** self.var_dic is {'rand_int': -1, 'rand_char': '4kiMr', 'join_aid': 1, 'lord_uid': 100249, 'army_count': 3298} i is 3
+15:28:27|INFO: [uid:100249:hs052213][SendAndRecvMsg] In for success_res_list is ['None', 'not run', 'None', "{'ress': [{'type': 1, 'cfgId': 1000, 'num': 5}]}"]
+15:28:27|INFO: [uid:100249:hs052213][SendAndRecvMsg] In for result_list is ['success', 'success', 'success', 'success']
+15:28:27|INFO: [uid:100249:hs052213][SendAndRecvMsg] In for res_err_list is [0, 'not run', 0, 0]
+15:28:27|INFO: [uid:100249:hs052213][SendAndRecvMsg] write_result_to_excel
+15:28:27|INFO: [uid:100249:hs052213][write_result_to_excel] self.excel_begin_row is 2 len(result_list) + 2 is 6
+15:28:27|INFO: [uid:100249:hs052213][write_result_to_excel] current_path is D:\My_space\PressureTest_lihusheng\pythonTest1\modules\protocol
+15:28:27|INFO: [uid:100249:hs052213][SendAndRecvMsg] out_for_time is 2.2087182998657227
+15:28:27|INFO: [uid:100249:hs052213][SendAndRecvMsg] Recruit item info is {}
+15:34:02|INFO: [uid:0:][on_start] user_index is 1
+15:34:02|INFO: [uid:0:][autoLogin] 启动AOW客户端
+15:34:02|INFO: [uid:0:][get_self_user] Load UserIds file from [robots/ycf_b.txt], Record time:2023-08-10 11:45:43, User count:9
+15:34:02|INFO: [uid:0:][get_self_user] Run here TestSpecUser
+15:34:02|INFO: [uid:0:][get_self_user] _spec_user_idx is 1
+15:34:02|INFO: [uid:0:][loginServer] user is a001
+15:34:02|INFO: [uid:0:a001][loginServer] server_host is ('10.0.0.142', 8007)
+15:34:02|INFO: [uid:0:a001][loginServer] ***** msg is {'account': 'a001', 'sdkToken': ''} msgName is reqlogin
+15:34:02|INFO: [uid:0:a001][packNetMsg] msgNameOrTag is reqlogin msg is{'account': 'a001', 'sdkToken': ''}
+15:34:02|INFO: [uid:0:a001][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:34:02|INFO: [uid:0:a001][init_c2s_sp] 文件成功读取 is 
+15:34:02|INFO: [uid:0:a001][init_c2s_sp] sproto_create成功創建 is <capsule object NULL at 0x000001CE43E6F0C0>
+15:34:02|INFO: [uid:0:a001][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001CE43E6F0C0>
+15:34:02|INFO: [uid:0:a001][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:34:02|INFO: [uid:0:a001][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:34:02|INFO: [uid:0:a001][packNetMsg] tag:1
+15:34:02|INFO: [uid:0:a001][loginServer] ****** packNetMsg reqlogin*** session is 1 msgName is reqlogin msg is {'account': 'a001', 'sdkToken': ''}
+15:34:02|INFO: [uid:0:a001][loginServer] call recvOne 1,已发送,packedMsg isb'\x00\x0eU\x02\x04\x04\x03D\x01\x04<a001\x00'
+15:34:02|INFO: [uid:0:a001][loginServer] ****已设置session is 1 msgName is reqlogin
+15:34:03|INFO: [uid:0:a001][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [1:reqlogin],  result is {"sucess": true, "gameToken": "/I+TP/e9Ua6ZhtNx/OHx6Si+uik=", "gatewayHost": "10.0.0.142", "gatewayPort": 8107, "uid": 100251, "serverVersion": "develop_third.2026_05_22_02_39_34.10579_QAlihusheng", "configVersion": "QAlihusheng:36474", "isNew": true}
+15:34:03|INFO: [uid:0:a001][recvOne] Recv [1:reqlogin]:
+{
+    "err": 0,
+    "result": "{\"sucess\": true, \"gameToken\": \"/I+TP/e9Ua6ZhtNx/OHx6Si+uik=\", \"gatewayHost\": \"10.0.0.142\", \"gatewayPort\": 8107, \"uid\": 100251, \"serverVersion\": \"develop_third.2026_05_22_02_39_34.10579_QAlihusheng\", \"configVersion\": \"QAlihusheng:36474\", \"isNew\": true}"
+}
+15:34:03|INFO: [uid:0:a001][loginServer] msgResLogin is {"sucess": true, "gameToken": "/I+TP/e9Ua6ZhtNx/OHx6Si+uik=", "gatewayHost": "10.0.0.142", "gatewayPort": 8107, "uid": 100251, "serverVersion": "develop_third.2026_05_22_02_39_34.10579_QAlihusheng", "configVersion": "QAlihusheng:36474", "isNew": true}
+15:34:03|INFO: [uid:0:a001][loginServer] Login success
+15:34:03|INFO: [uid:0:a001][common_login_sync] common_login_sync end
+15:34:03|INFO: [uid:100251:a001][packNetMsg] msgNameOrTag is reqAuth msg is{'uid': 100251, 'gameToken': '/I+TP/e9Ua6ZhtNx/OHx6Si+uik='}
+15:34:03|INFO: [uid:100251:a001][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:34:03|INFO: [uid:100251:a001][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001CE43E6F0C0>
+15:34:03|INFO: [uid:100251:a001][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:34:03|INFO: [uid:100251:a001][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:34:03|INFO: [uid:100251:a001][packNetMsg] tag:2
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceLoginData:{'result': {'allianceBasis': {'applications': {}}}, 'sproto_name': 'syncAllianceLoginData', 'sproto_type': 1801}
+15:34:03|INFO: [uid:100251:a001][recvOne] Sproto decoding error:sproto c lib error
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginData:{'result': {}, 'sproto_name': 'syncLoginData', 'sproto_type': 22}
+15:34:03|INFO: [uid:100251:a001][update_sync_module_data] player_all_module_info is {}
+15:34:03|INFO: [uid:100251:a001][update_sync_module_data] player_all_module_info is {}
+15:34:03|INFO: [uid:100251:a001][handle_operation_type] player_all_module_info is {}
+15:34:03|INFO: [uid:100251:a001][handle_operation_type] player_all_module_info is update {}
+15:34:03|INFO: [uid:100251:a001][update_module] player_all_module_info is {}
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginDataFinish:{'result': {}, 'sproto_name': 'syncLoginDataFinish', 'sproto_type': 24}
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'lord': {}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'mailUnRead': {'allCount': 1, 'labelList': [{'labelType': 1, 'count': 0}, {'labelType': 2, 'count': 0}, {'labelType': 3, 'count': 1}, {'labelType': 4, 'count': 0}, {'labelType': 5, 'count': 0}]}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'radarBase': {'strengthLevel': 1, 'refreshLevel': 1, 'refreshExp': 0, 'nextRefreshTime': 1786492801, 'lastRefreshTime': 1786492685}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] Sproto decoding error:sproto c lib error
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] Sproto decoding error:sproto c lib error
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginData:{'result': {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}, 'sproto_name': 'syncLoginData', 'sproto_type': 22}
+15:34:03|INFO: [uid:100251:a001][update_sync_module_data] player_all_module_info is {}
+15:34:03|INFO: [uid:100251:a001][update_sync_module_data] player_all_module_info is {}
+15:34:03|INFO: [uid:100251:a001][handle_operation_type] player_all_module_info is {}
+15:34:03|INFO: [uid:100251:a001][handle_operation_type] player_all_module_info is update {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:34:03|INFO: [uid:100251:a001][update_module] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityBlock': {'waterInfo': {'flooded': False, 'cnt': 0, 'startTs': 0, 'endTs': 0, 'failMonsters': []}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'freeList': {'news': {1: {'territoryGainFreeId': 1, 'territoryGainId': 1, 'canUseCount': 0, 'recoverTime': 1786751885, 'lastUseTime': 0}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'seasonData': {'actInfo': {'round': 0, 'groupId': 1, 'startTimestamp': 0, 'status': 0, 'statusStartTime': 0, 'statusEndTime': 0, 'durations': [], 'stage': 0, 'stageEndTime': 0}, 'treasures': {}, 'techPoint': 0, 'techs': {}, 'previewAward': [], 'stageTaskAward': [], 'svrTaskAward': [], 'aliTaskAward': [], 'achievement': {}, 'gloryLv': 1, 'gloryMaxLv': 1, 'coin': 0, 'coinMax': 0}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'npcTrailData': {'actInfo': {'seasonId': 0, 'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1}, 'trials': {'aid': 0, 'helpTs': 0, 'helpCnt': 0, 'beHelpCnt': 0, 'progress': [{'lv': 0, 'maxlv': 0, 'npcId': 0, 'harmRate': 0}, {'lv': 0, 'maxlv': 0, 'npcId': 0, 'harmRate': 0}], 'npcDiff': 0, 'npcObjId': 0, 'awardId': 0, 'score': 0, 'npcFailCnt': 0, 'stat': {}, 'helpDot': 0, 'npcPosX': 0, 'npcPosY': 0, 'beHelpUids': {}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][update_sync_module_data] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:34:03|INFO: [uid:100251:a001][update_sync_module_data] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:34:03|INFO: [uid:100251:a001][handle_operation_type] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+15:34:03|INFO: [uid:100251:a001][handle_operation_type] player_all_module_info is update {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+15:34:03|INFO: [uid:100251:a001][update_module] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+15:34:03|INFO: [uid:100251:a001][handle_push_message] Run in crossWarData
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71105: {'id': 71105, 'status': 1, 'count': 1, 'cfgId': 71105}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71101: {'id': 71101, 'status': 2, 'count': 1, 'cfgId': 71101, 'finishTime': 1786492685}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71102: {'id': 71102, 'status': 1, 'count': 1, 'cfgId': 71102}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71103: {'id': 71103, 'status': 1, 'count': 1, 'cfgId': 71103}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] Sproto decoding error:sproto c lib error
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71104: {'id': 71104, 'status': 1, 'count': 1, 'cfgId': 71104}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:03|INFO: [uid:100251:a001][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [2:reqAuth],  result is {"node": "game_1", "agent": 1539}
+15:34:03|INFO: [uid:100251:a001][recvOne] Recv [2:reqAuth]:
+{
+    "err": 0,
+    "result": "{\"node\": \"game_1\", \"agent\": 1539}"
+}
+15:34:03|INFO: [uid:100251:a001][auth] Handshake with GameServer success
+15:34:03|INFO: [uid:100251:a001][packNetMsg] msgNameOrTag is switchBackground msg is{'isBackground': True}
+15:34:03|INFO: [uid:100251:a001][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:34:03|INFO: [uid:100251:a001][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001CE43E6F0C0>
+15:34:03|INFO: [uid:100251:a001][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:34:03|INFO: [uid:100251:a001][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:34:03|INFO: [uid:100251:a001][packNetMsg] tag:12
+15:34:03|INFO: [uid:100251:a001][Send] >>>>>>>>>>>>>>>>>>>>Send: switchBackground:{'isBackground': True} session is 3
+15:34:03|INFO: [uid:100251:a001][Send] Send [3:switchBackground]:
+{
+    "isBackground": true
+}
+15:34:03|INFO: [uid:100251:a001][Recv] @@@ Run in Recv, protoName is switchBackground, sync_pro is None, sync_key is None
+15:34:03|INFO: [uid:100251:a001][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [3:switchBackground],  result is {}
+15:34:03|INFO: [uid:100251:a001][recvOne] Recv [3:switchBackground]:
+{
+    "err": 0,
+    "result": "{}"
+}
+15:34:03|INFO: [uid:100251:a001][Recv] recv_sproto_name is switchBackground, result is {}
+15:34:03|INFO: [uid:100251:a001][loginServer] Run is WaitAllClient  login_user_count is 0
+15:34:03|INFO: [uid:100251:a001][init_lord_info] player_all_module_info is {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+15:34:03|INFO: [uid:100251:a001][get_base_info] kid is 1
+15:34:03|INFO: [uid:100251:a001][get_hero_info] Run in get_hero_info
+15:34:03|INFO: [uid:100251:a001][get_default_troop_list] troop_max_num is 0
+15:34:03|INFO: [uid:100251:a001][get_default_troop_list] default_troop_list is []
+15:34:03|INFO: [uid:100251:a001][get_building_list] self.building_list is []
+15:34:03|INFO: [uid:100251:a001][get_building_list] self.res_build_list is []
+15:34:03|INFO: [uid:100251:a001][get_building_list] self.army_build_id_list is []
+15:34:03|INFO: [uid:100251:a001][get_building_list] self.skin_build_id_list is []
+15:34:03|INFO: [uid:100251:a001][getLoginInit] Run in getLoginInit
+15:34:05|INFO: [uid:100251:a001][setAoiPos] Run in setAoiPos ************
+15:34:05|INFO: [uid:100251:a001][setAoiPos] Run in setAoiPos ************ 11111111
+15:34:05|INFO: [uid:100251:a001][get_building_info] target_build_id is 100 build_lv is -1
+15:34:05|INFO: [uid:100251:a001][setAoiPos] castle_lv is -1
+15:34:05|INFO: [uid:100251:a001][setAoiPos] castle_lv is -1 111
+15:34:05|INFO: [uid:100251:a001][get_base_troop_info] new_scene_objs is None
+15:34:05|INFO: [uid:100251:a001][get_base_troop_info] troop_list is []
+15:34:05|INFO: [uid:100251:a001][ProtocolInit] ALL_USER_RUN_EXCEL is {}
+15:34:05|INFO: [uid:100251:a001][get_control_value] 运行页标识可用的函数变量:fun_var_json is {'rand_int': 'random.randint.(-50,0)', 'rand_char': 'random.randomChar.(5)', 'join_aid': 'random.randomChoiceInt.[1,2]', 'lord_uid': 'lordInfo.uid', 'army_count': 'random.randint.(1,9999)'}
+15:34:05|INFO: [uid:100251:a001][get_control_value] run_times is 1
+15:34:05|INFO: [uid:100251:a001][ProtocolSendAndRev] Run in SendAndRecvMsg
+15:34:05|INFO: [uid:100251:a001][ProtocolSendAndRev] client_id is 1
+15:34:05|INFO: [uid:100251:a001][get_value_from_excel] Run in get_value_from_excel sheet_name is 作弊测试
+15:34:05|INFO: [uid:100251:a001][get_value_from_excel] cmd_ids is ['CheatTask.addAssets']
+15:34:05|INFO: [uid:100251:a001][get_value_from_excel] self.excel_col_pkt is {
+   "cfg_num": 100000,
+   "cfg_id": 1000
+  }
+15:34:05|INFO: [uid:100251:a001][get_value_from_excel] expect_errs_cell_value.cell is 0
+15:34:05|INFO: [uid:100251:a001][get_value_from_excel] cmd_ids is ['CheatTask.addAssets', 'CheatTask.finishChapter']
+15:34:05|INFO: [uid:100251:a001][get_value_from_excel] self.excel_col_pkt is {
+"task_id" : 4
+}
+15:34:05|INFO: [uid:100251:a001][get_value_from_excel] expect_errs_cell_value.cell is 0
+15:34:05|INFO: [uid:100251:a001][get_value_from_excel] cmd_ids is ['CheatTask.addAssets', 'CheatTask.finishChapter', 'CheatTask.forceChangeBuildLv']
+15:34:05|INFO: [uid:100251:a001][get_value_from_excel] self.excel_col_pkt is {
+   "build_id": 100,
+   "build_lv": 21
+  }
+15:34:05|INFO: [uid:100251:a001][get_value_from_excel] expect_errs_cell_value.cell is 0
+15:34:05|INFO: [uid:100251:a001][get_value_from_excel] cmd_ids is ['CheatTask.addAssets', 'CheatTask.finishChapter', 'CheatTask.forceChangeBuildLv', 'awardTask']
+15:34:05|INFO: [uid:100251:a001][get_value_from_excel] self.excel_col_pkt is {
+"id" : 1001
+}
+15:34:05|INFO: [uid:100251:a001][get_value_from_excel] expect_errs_cell_value.cell is 0
+15:34:05|INFO: [uid:100251:a001][get_value_from_excel] msg id is [1, 1, 1, 1], msg_pkt is [{'cfg_num': 100000, 'cfg_id': 1000}, {'task_id': 4}, {'build_id': 100, 'build_lv': 21}, {'id': 1001}], msg_expected is [0, 0, 0, 0]
+15:34:05|INFO: [uid:100251:a001][SendAndRecvMsg] 分页中的用例数:self.case_len is 4
+15:34:05|INFO: [uid:100251:a001][SendAndRecvMsg] 运行次数为:Now run_times is 1
+15:34:05|INFO: [uid:100251:a001][get_fun_var] Call random.randint, random_value is -10
+15:34:05|INFO: [uid:100251:a001][get_fun_var] Call random.randomChar random_value is 1z3pI
+15:34:05|INFO: [uid:100251:a001][get_fun_var] param_list is ['1', '2']
+15:34:05|INFO: [uid:100251:a001][get_fun_var] Call random.randomChoiceInt random_value is 2 type is <class 'int'>
+15:34:05|INFO: [uid:100251:a001][get_fun_var] Call lord_uid is 100251 type is <class 'int'>
+15:34:05|INFO: [uid:100251:a001][get_fun_var] Call random.randint, random_value is 3720
+15:34:05|INFO: [uid:100251:a001][get_fun_var] self.var_dic is {'rand_int': -10, 'rand_char': '1z3pI', 'join_aid': 2, 'lord_uid': 100251, 'army_count': 3720}
+15:34:05|INFO: [uid:100251:a001][SendAndRecvMsg] 参数:pkt_json is {'cfg_num': 100000, 'cfg_id': 1000}
+15:34:05|INFO: [uid:100251:a001][SendAndRecvMsg] SendAndRecv 协议名称:CheatTask.addAssets协议id:1
+15:34:05|INFO: [uid:100251:a001][SendAndRecvMsg] class_name is CheatTask, method_name is addAssets
+15:34:05|INFO: [uid:100251:a001][SendAndRecvMsg] pkt is {}
+15:34:05|INFO: [uid:100251:a001][SendAndRecvMsg] args is [100000, 1000], kwargs is {'cfg_num': 100000, 'cfg_id': 1000}
+15:34:05|INFO: [uid:100251:a001][curl_cheat] aow_url is http://10.0.0.142:9007/， cheat_data is {'uid': 100251, 'assetsDatas': [{'cfgId': 1000, 'num': 100000}]}
+15:34:05|INFO: [uid:100251:a001][curl_cheat] req_data is {"cmd":"addAssets","sign":"6bb8c5202918721b84bf0d183b653c0e","time":0,"data":{"uid":100251, "assetsDatas":[{"cfgId":1000, "num":100000}]}}
+15:34:05|INFO: [uid:100251:a001][curl_cheat] cheat_res is {'result': 1, 'data': 'success', 'msg': 'success'}
+15:34:06|INFO: [uid:100251:a001][packNetMsg] msgNameOrTag is heartBeat msg is{}
+15:34:06|INFO: [uid:100251:a001][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:34:06|INFO: [uid:100251:a001][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001CE43E6F0C0>
+15:34:06|INFO: [uid:100251:a001][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:34:06|INFO: [uid:100251:a001][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:34:06|INFO: [uid:100251:a001][packNetMsg] tag:10
+15:34:06|INFO: [uid:100251:a001][Send] >>>>>>>>>>>>>>>>>>>>Send: heartBeat session is 4
+15:34:06|INFO: [uid:100251:a001][Send] Send [4:heartBeat]:
+{}
+15:34:06|INFO: [uid:100251:a001][Recv] @@@ Run in Recv, protoName is heartBeat, sync_pro is None, sync_key is None
+15:34:06|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'item': {'news': {}, 'changes': {1000: {'id': 1000, 'itemCfgId': 1000, 'num': 100200}}, 'removes': []}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:06|INFO: [uid:100251:a001][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [4:heartBeat],  result is {"time": 1786492688.0}
+15:34:06|INFO: [uid:100251:a001][recvOne] Recv [4:heartBeat]:
+{
+    "err": 0,
+    "result": "{\"time\": 1786492688.0}"
+}
+15:34:06|INFO: [uid:100251:a001][Recv] recv_sproto_name is heartBeat, result is {'time': 1786492688.0}
+15:34:06|INFO: [uid:100251:a001][SendAndRecvMsg] module_str is CheatTask
+15:34:06|INFO: [uid:100251:a001][SendAndRecvMsg] run times is 1 *** self.var_dic is {'rand_int': -10, 'rand_char': '1z3pI', 'join_aid': 2, 'lord_uid': 100251, 'army_count': 3720} i is 0
+15:34:06|INFO: [uid:100251:a001][SendAndRecvMsg] 参数:pkt_json is {'task_id': 4}
+15:34:06|INFO: [uid:100251:a001][SendAndRecvMsg] 参数:pkt_json is {'build_id': 100, 'build_lv': 21}
+15:34:06|INFO: [uid:100251:a001][SendAndRecvMsg] SendAndRecv 协议名称:CheatTask.forceChangeBuildLv协议id:1
+15:34:06|INFO: [uid:100251:a001][SendAndRecvMsg] class_name is CheatTask, method_name is forceChangeBuildLv
+15:34:06|INFO: [uid:100251:a001][SendAndRecvMsg] pkt is {}
+15:34:06|INFO: [uid:100251:a001][SendAndRecvMsg] args is [100, 21], kwargs is {'build_id': 100, 'build_lv': 21}
+15:34:06|INFO: [uid:100251:a001][curl_cheat] aow_url is http://10.0.0.142:9007/， cheat_data is {'lv': 21, 'buildCfgId': 100, 'uid': 100251}
+15:34:06|INFO: [uid:100251:a001][curl_cheat] req_data is {"cmd":"forceChangeBuildLv","sign":"6bb8c5202918721b84bf0d183b653c0e","time":0,"data":{"lv":21, "buildCfgId":100, "uid":100251}}
+15:34:06|INFO: [uid:100251:a001][curl_cheat] cheat_res is {'result': 1, 'data': 'success', 'msg': 'success'}
+15:34:07|INFO: [uid:100251:a001][SendAndRecvMsg] module_str is CheatTask
+15:34:07|INFO: [uid:100251:a001][SendAndRecvMsg] run times is 1 *** self.var_dic is {'rand_int': -10, 'rand_char': '1z3pI', 'join_aid': 2, 'lord_uid': 100251, 'army_count': 3720} i is 2
+15:34:07|INFO: [uid:100251:a001][SendAndRecvMsg] 参数:pkt_json is {'id': 1001}
+15:34:07|INFO: [uid:100251:a001][SendAndRecvMsg] SendAndRecv 协议名称:awardTask协议id:1
+15:34:07|INFO: [uid:100251:a001][SendAndRecvMsg] 协议名proto_name is awardTask 内容pkt is {'id': 1001}
+15:34:07|INFO: [uid:100251:a001][packNetMsg] msgNameOrTag is awardTask msg is{'id': 1001}
+15:34:07|INFO: [uid:100251:a001][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:34:07|INFO: [uid:100251:a001][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000001CE43E6F0C0>
+15:34:07|INFO: [uid:100251:a001][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+15:34:07|INFO: [uid:100251:a001][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+15:34:07|INFO: [uid:100251:a001][packNetMsg] tag:1202
+15:34:07|INFO: [uid:100251:a001][Send] >>>>>>>>>>>>>>>>>>>>Send: awardTask:{'id': 1001} session is 5
+15:34:07|INFO: [uid:100251:a001][Send] Send [5:awardTask]:
+{
+    "id": 1001
+}
+15:34:07|INFO: [uid:100251:a001][Recv] @@@ Run in Recv, protoName is awardTask, sync_pro is None, sync_key is None
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'attribute': {'news': {}, 'changes': {566: {'key': 566, 'value': 9}}, 'removes': []}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {75201: {'id': 75201, 'status': 2, 'count': 776900, 'cfgId': 75201, 'finishTime': 1786492688}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {75202: {'id': 75202, 'status': 2, 'count': 776900, 'cfgId': 75202, 'finishTime': 1786492688}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {75203: {'id': 75203, 'status': 1, 'count': 776900, 'cfgId': 75203}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {75204: {'id': 75204, 'status': 1, 'count': 776900, 'cfgId': 75204}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {75205: {'id': 75205, 'status': 1, 'count': 776900, 'cfgId': 75205}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] Sproto decoding error:sproto c lib error
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'power': {'totalPower': 776900, 'maxTotalPower': 776900}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'world': {'castleX': 991, 'castleY': 423, 'castleSceneObjId': 18014405079531520, 'scenes': {137441306624: {'key': 137441306624, 'value': 1000}}, 'isBurning': False, 'isCreatedCastle': True, 'isMaxDurability': True, 'crossServerId': 0}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'systemOpen': [400005, 101002, 100604, 600002], 'systemOfAWard': []}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'systemOpen': [100604, 400005, 600004, 101002, 600002], 'systemOfAWard': []}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'systemOpen': [100604, 890033, 400005, 600004, 101002, 600002], 'systemOfAWard': []}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'news': {60004: {'id': 60004, 'status': 1, 'cfgId': 60004}, 60005: {'id': 60005, 'status': 1, 'cfgId': 60005}, 60001: {'id': 60001, 'status': 1, 'cfgId': 60001}, 60002: {'id': 60002, 'status': 1, 'cfgId': 60002}, 60003: {'id': 60003, 'status': 1, 'cfgId': 60003}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] Sproto decoding error:sproto c lib error
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec systemOpenNotice:{'result': {'id': 100602}, 'sproto_name': 'systemOpenNotice', 'sproto_type': 2701}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'systemOpen': [100604, 600004, 890033, 400005, 100602, 101002, 600002], 'systemOfAWard': []}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] Sproto decoding error:sproto c lib error
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] Sproto decoding error:sproto c lib error
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'radarBase': {'strengthLevel': 1, 'refreshLevel': 1, 'refreshExp': 0, 'nextRefreshTime': 1786492801, 'lastRefreshTime': 1786492685}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] Sproto decoding error:sproto c lib error
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] Sproto decoding error:sproto c lib error
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] Sproto decoding error:sproto c lib error
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {1001: {'id': 1001, 'status': 2, 'count': 21, 'cfgId': 1001, 'finishTime': 1786492688}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71205: {'id': 71205, 'status': 2, 'count': 21, 'cfgId': 71205, 'finishTime': 1786492688}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71206: {'id': 71206, 'status': 2, 'count': 21, 'cfgId': 71206, 'finishTime': 1786492688}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {3: {'areaCfgId': 3, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {4: {'areaCfgId': 4, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {6: {'areaCfgId': 6, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {7: {'areaCfgId': 7, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {8: {'areaCfgId': 8, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {10: {'areaCfgId': 10, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {11: {'areaCfgId': 11, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {12: {'areaCfgId': 12, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {13: {'areaCfgId': 13, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {14: {'areaCfgId': 14, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {15: {'areaCfgId': 15, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {16: {'areaCfgId': 16, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {17: {'areaCfgId': 17, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {18: {'areaCfgId': 18, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {19: {'areaCfgId': 19, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {20: {'areaCfgId': 20, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {21: {'areaCfgId': 21, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {22: {'areaCfgId': 22, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {23: {'areaCfgId': 23, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {24: {'areaCfgId': 24, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityAreaUnlock': {'news': {25: {'areaCfgId': 25, 'status': 1, 'event': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71201: {'id': 71201, 'status': 2, 'count': 21, 'cfgId': 71201, 'finishTime': 1786492688}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71202: {'id': 71202, 'status': 2, 'count': 21, 'cfgId': 71202, 'finishTime': 1786492688}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71203: {'id': 71203, 'status': 2, 'count': 21, 'cfgId': 71203, 'finishTime': 1786492688}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {71204: {'id': 71204, 'status': 2, 'count': 21, 'cfgId': 71204, 'finishTime': 1786492688}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'openQueueCfgIds': {'news': {16: {'key': 16, 'value': 0.0}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] Sproto decoding error:sproto c lib error
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'activity': {'change': {'actId': 300021, 'uniqueId': 10008, 'round': 1, 'state': 1, 'join': True}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'activity': {'change': {'actId': 200003, 'uniqueId': 200003, 'round': 1, 'state': 1, 'join': True}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] Sproto decoding error:sproto c lib error
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'radarEvents': {'news': {101: {'id': 101, 'eventId': 410115, 'status': 1, 'sceneObjId': 927479465861185537, 'posX': 994, 'posY': 425, 'expireTime': 1786665484}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {200101: {'goodsId': 200101, 'goodsData': {'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {200102: {'goodsId': 200102, 'goodsData': {'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {700101: {'goodsId': 700101, 'goodsData': {'startTime': 1786492688, 'duration': 86400, 'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {700102: {'goodsId': 700102, 'goodsData': {'startTime': 1786492688, 'duration': 86400, 'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {700103: {'goodsId': 700103, 'goodsData': {'startTime': 1786492688, 'duration': 86400, 'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {700104: {'goodsId': 700104, 'goodsData': {'startTime': 1786492688, 'duration': 86400, 'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {800020: {'goodsId': 800020, 'goodsData': {'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {810007: {'goodsId': 810007, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {810008: {'goodsId': 810008, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': True}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {820043: {'goodsId': 820043, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}, 820044: {'goodsId': 820044, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}, 820045: {'goodsId': 820045, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}, 820041: {'goodsId': 820041, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': True}}, 820042: {'goodsId': 820042, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'pay': {'news': {820050: {'goodsId': 820050, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}, 820046: {'goodsId': 820046, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': True}}, 820047: {'goodsId': 820047, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}, 820048: {'goodsId': 820048, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}, 820049: {'goodsId': 820049, 'goodsData': {'nextRefreshTime': 1786924800, 'purchasedCount': 0, 'enable': False}}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'formations': {'news': {1: {'id': 1, 'name': ''}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {2179: {'id': 2179, 'status': 2, 'count': 21, 'cfgId': 2179, 'finishTime': 1786492688}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec systemOpenNotice:{'result': {'id': 100603}, 'sproto_name': 'systemOpenNotice', 'sproto_type': 2701}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'systemOpen': [100604, 100603, 600004, 890033, 400005, 100602, 101002, 600002], 'systemOfAWard': []}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'taskDay': {'ids': [], 'activityValue': 0, 'resetTime': 1786492800}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'news': {3007: {'id': 3007, 'status': 1, 'cfgId': 3007}, 3008: {'id': 3008, 'status': 1, 'cfgId': 3008}, 3009: {'id': 3009, 'status': 1, 'cfgId': 3009}, 3010: {'id': 3010, 'status': 1, 'cfgId': 3010}, 3011: {'id': 3011, 'status': 1, 'cfgId': 3011}, 3012: {'id': 3012, 'status': 1, 'cfgId': 3012}, 3013: {'id': 3013, 'status': 1, 'cfgId': 3013}, 3014: {'id': 3014, 'status': 1, 'cfgId': 3014}, 3015: {'id': 3015, 'status': 1, 'cfgId': 3015}, 3016: {'id': 3016, 'status': 1, 'cfgId': 3016}, 3017: {'id': 3017, 'status': 1, 'cfgId': 3017}, 3018: {'id': 3018, 'status': 1, 'cfgId': 3018}, 3019: {'id': 3019, 'status': 1, 'cfgId': 3019}, 3020: {'id': 3020, 'status': 1, 'cfgId': 3020}, 3023: {'id': 3023, 'status': 1, 'cfgId': 3023}, 3001: {'id': 3001, 'status': 2, 'count': 1, 'cfgId': 3001, 'finishTime': 1786492688}, 3002: {'id': 3002, 'status': 1, 'cfgId': 3002}, 3003: {'id': 3003, 'status': 1, 'cfgId': 3003}, 3004: {'id': 3004, 'status': 1, 'cfgId': 3004}, 3005: {'id': 3005, 'status': 1, 'cfgId': 3005}, 3006: {'id': 3006, 'status': 1, 'cfgId': 3006}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'systemOpen': [400005, 600002, 600004, 101002, 890033, 100209, 100602, 100603, 100604], 'systemOfAWard': []}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec systemOpenNotice:{'result': {'id': 200002}, 'sproto_name': 'systemOpenNotice', 'sproto_type': 2701}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'systemOpen': [400005, 600002, 600004, 101002, 890033, 100209, 100602, 100603, 100604, 200002], 'systemOfAWard': []}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'attribute': {'news': {}, 'changes': {402: {'key': 402, 'value': 21}}, 'removes': []}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'city': {'changes': {10001: {'id': 10001, 'buildCfgId': 100, 'status': 10}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'news': {20001: {'id': 20001, 'status': 2, 'count': 21, 'cfgId': 20001, 'finishTime': 1786492688}, 20002: {'id': 20002, 'status': 2, 'count': 21, 'cfgId': 20002, 'finishTime': 1786492688}, 20003: {'id': 20003, 'status': 2, 'count': 21, 'cfgId': 20003, 'finishTime': 1786492688}, 20004: {'id': 20004, 'status': 2, 'count': 21, 'cfgId': 20004, 'finishTime': 1786492688}, 20005: {'id': 20005, 'status': 2, 'count': 21, 'cfgId': 20005, 'finishTime': 1786492688}, 20006: {'id': 20006, 'status': 2, 'count': 21, 'cfgId': 20006, 'finishTime': 1786492688}, 20007: {'id': 20007, 'status': 2, 'count': 21, 'cfgId': 20007, 'finishTime': 1786492688}, 20008: {'id': 20008, 'status': 2, 'count': 21, 'cfgId': 20008, 'finishTime': 1786492688}, 20009: {'id': 20009, 'status': 1, 'count': 21, 'cfgId': 20009}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'activityAchieveCastle': {'news': {'round': 1, 'actId': 200002, 'params': {'taskGroupId': 2001, 'rankCfgId': 23}, 'recordValue': 21}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'activity': {'change': {'actId': 200002, 'uniqueId': 200002, 'round': 1, 'state': 1, 'join': True}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'news': {10005: {'id': 10005, 'status': 1, 'count': 776900, 'cfgId': 10005}, 10006: {'id': 10006, 'status': 1, 'count': 776900, 'cfgId': 10006}, 10007: {'id': 10007, 'status': 1, 'count': 776900, 'cfgId': 10007}, 10008: {'id': 10008, 'status': 1, 'count': 776900, 'cfgId': 10008}, 10009: {'id': 10009, 'status': 1, 'count': 776900, 'cfgId': 10009}, 10010: {'id': 10010, 'status': 1, 'count': 776900, 'cfgId': 10010}, 10011: {'id': 10011, 'status': 1, 'count': 776900, 'cfgId': 10011}, 10001: {'id': 10001, 'status': 2, 'count': 776900, 'cfgId': 10001, 'finishTime': 1786492688}, 10002: {'id': 10002, 'status': 2, 'count': 776900, 'cfgId': 10002, 'finishTime': 1786492688}, 10003: {'id': 10003, 'status': 2, 'count': 776900, 'cfgId': 10003, 'finishTime': 1786492688}, 10004: {'id': 10004, 'status': 2, 'count': 776900, 'cfgId': 10004, 'finishTime': 1786492688}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] Sproto decoding error:sproto c lib error
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'activity': {'change': {'actId': 200001, 'uniqueId': 200001, 'round': 1, 'state': 1, 'join': True}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'item': {'news': {}, 'changes': {1000: {'id': 1000, 'itemCfgId': 1000, 'num': 100205}}, 'removes': []}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'changes': {1001: {'id': 1001, 'status': 3, 'count': 21, 'cfgId': 1001, 'finishTime': 1786492688}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'removes': [1001]}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'task': {'news': {1002: {'id': 1002, 'status': 1, 'cfgId': 1002}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+15:34:07|INFO: [uid:100251:a001][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [5:awardTask],  result is {"ress": [{"type": 1, "cfgId": 1000, "num": 5}]}
+15:34:07|INFO: [uid:100251:a001][recvOne] Recv [5:awardTask]:
+{
+    "err": 0,
+    "result": "{\"ress\": [{\"type\": 1, \"cfgId\": 1000, \"num\": 5}]}"
+}
+15:34:07|INFO: [uid:100251:a001][Recv] recv_sproto_name is awardTask, result is {'ress': [{'type': 1, 'cfgId': 1000, 'num': 5}]}
+15:34:07|INFO: [uid:100251:a001][SendAndRecvMsg] awardTask:{'id': 1001}result is {'ress': [{'type': 1, 'cfgId': 1000, 'num': 5}]}, error_code is 0
+15:34:07|INFO: [uid:100251:a001][SendAndRecvMsg] run times is 1 *** self.var_dic is {'rand_int': -10, 'rand_char': '1z3pI', 'join_aid': 2, 'lord_uid': 100251, 'army_count': 3720} i is 3
+15:34:07|INFO: [uid:100251:a001][SendAndRecvMsg] In for success_res_list is ['None', 'not run', 'None', "{'ress': [{'type': 1, 'cfgId': 1000, 'num': 5}]}"]
+15:34:07|INFO: [uid:100251:a001][SendAndRecvMsg] In for result_list is ['success', 'success', 'success', 'success']
+15:34:07|INFO: [uid:100251:a001][SendAndRecvMsg] In for res_err_list is [0, 'not run', 0, 0]
+15:34:07|INFO: [uid:100251:a001][SendAndRecvMsg] write_result_to_excel
+15:34:07|INFO: [uid:100251:a001][write_result_to_excel] self.excel_begin_row is 2 len(result_list) + 2 is 6
+15:34:07|INFO: [uid:100251:a001][write_result_to_excel] current_path is D:\My_space\PressureTest_lihusheng\pythonTest1\modules\protocol
+15:34:07|INFO: [uid:100251:a001][SendAndRecvMsg] out_for_time is 2.2134804725646973
+15:34:07|INFO: [uid:100251:a001][SendAndRecvMsg] Recruit item info is {}
+15:34:09|INFO: [uid:100252:a002][SendAndRecvMsg] Recruit item info is {}
+15:34:09|INFO: [uid:100253:a003][SendAndRecvMsg] Recruit item info is {}
+15:34:12|INFO: [uid:100254:a004][SendAndRecvMsg] Recruit item info is {}
+15:34:14|INFO: [uid:100256:a006][SendAndRecvMsg] Recruit item info is {}
+15:34:14|INFO: [uid:100255:a005][SendAndRecvMsg] Recruit item info is {}
+15:34:16|INFO: [uid:100258:a008][SendAndRecvMsg] Recruit item info is {}
+15:34:17|INFO: [uid:100251:a001][SendAndRecvMsg] Recruit item info is {}
+15:34:17|INFO: [uid:100252:a002][SendAndRecvMsg] Recruit item info is {}
+15:34:17|INFO: [uid:100257:a007][SendAndRecvMsg] Recruit item info is {}
+15:34:17|INFO: [uid:100259:a009][SendAndRecvMsg] Recruit item info is {}

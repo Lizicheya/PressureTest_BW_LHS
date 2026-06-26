@@ -1,0 +1,592 @@
+19:37:51|INFO: [uid:0:][on_start] user_index is 1
+19:37:51|INFO: [uid:0:][autoLogin] 启动AOW客户端
+19:37:51|INFO: [uid:0:][get_self_user] Load UserIds file from [robots/ycf_b.txt], Record time:2023-08-10 11:45:43, User count:991
+19:37:51|INFO: [uid:0:][get_self_user] Run here TestSpecUser
+19:37:51|INFO: [uid:0:][get_self_user] _spec_user_idx is 1
+19:37:51|INFO: [uid:0:][loginServer] user is B010
+19:37:51|INFO: [uid:0:B010][loginServer] server_host is ('10.0.0.142', 8007)
+19:37:51|INFO: [uid:0:B010][loginServer] ***** msg is {'account': 'B010', 'sdkToken': ''} msgName is reqlogin
+19:37:51|INFO: [uid:0:B010][packNetMsg] msgNameOrTag is reqlogin msg is{'account': 'B010', 'sdkToken': ''}
+19:37:51|INFO: [uid:0:B010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+19:37:51|INFO: [uid:0:B010][init_c2s_sp] c2s.spb文件成功读取 is 
+19:37:51|INFO: [uid:0:B010][init_c2s_sp] sproto_create成功創建 is <capsule object NULL at 0x0000029FC4E0EC70>
+19:37:51|INFO: [uid:0:B010][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x0000029FC4E0EC70>
+19:37:51|INFO: [uid:0:B010][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+19:37:51|INFO: [uid:0:B010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+19:37:51|INFO: [uid:0:B010][packNetMsg] tag:1
+19:37:51|INFO: [uid:0:B010][loginServer] ****** packNetMsg reqlogin*** session is 1 msgName is reqlogin msg is {'account': 'B010', 'sdkToken': ''}
+19:37:51|INFO: [uid:0:B010][loginServer] call recvOne 1,已发送,packedMsg isb'\x00\x0eU\x02\x04\x04\x03D\x01\x04<B010\x00'
+19:37:51|INFO: [uid:0:B010][loginServer] ****已设置session is 1 msgName is reqlogin
+19:37:51|INFO: [uid:0:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:0:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:0:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:0:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:0:B010][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [1:reqlogin],  result is {"sucess": true, "gameToken": "BONZW82Zk3OsTW1nOMO5rrTG4a0=", "gatewayHost": "10.0.0.142", "gatewayPort": 8107, "uid": 100309, "serverVersion": "develop_third.2026_05_26_16_55_08.10620", "configVersion": "develop_2025:36599", "isNew": false}
+19:37:51|INFO: [uid:0:B010][recvOne] Recv [1:reqlogin]:
+{
+    "err": 0,
+    "result": "{\"sucess\": true, \"gameToken\": \"BONZW82Zk3OsTW1nOMO5rrTG4a0=\", \"gatewayHost\": \"10.0.0.142\", \"gatewayPort\": 8107, \"uid\": 100309, \"serverVersion\": \"develop_third.2026_05_26_16_55_08.10620\", \"configVersion\": \"develop_2025:36599\", \"isNew\": false}"
+}
+19:37:51|INFO: [uid:0:B010][loginServer] msgResLogin is {"sucess": true, "gameToken": "BONZW82Zk3OsTW1nOMO5rrTG4a0=", "gatewayHost": "10.0.0.142", "gatewayPort": 8107, "uid": 100309, "serverVersion": "develop_third.2026_05_26_16_55_08.10620", "configVersion": "develop_2025:36599", "isNew": false}
+19:37:51|INFO: [uid:0:B010][loginServer] Login success
+19:37:51|INFO: [uid:0:B010][common_login_sync] common_login_sync end
+19:37:51|INFO: [uid:100309:B010][packNetMsg] msgNameOrTag is reqAuth msg is{'uid': 100309, 'gameToken': 'BONZW82Zk3OsTW1nOMO5rrTG4a0='}
+19:37:51|INFO: [uid:100309:B010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+19:37:51|INFO: [uid:100309:B010][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x0000029FC4E0EC70>
+19:37:51|INFO: [uid:100309:B010][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+19:37:51|INFO: [uid:100309:B010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+19:37:51|INFO: [uid:100309:B010][packNetMsg] tag:2
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceLoginData:{'result': {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}, 'sproto_name': 'syncAllianceLoginData', 'sproto_type': 1801}
+19:37:51|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {}
+19:37:51|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {}
+19:37:51|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is {}
+19:37:51|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is update {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:37:51|INFO: [uid:100309:B010][update_module] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] Sproto decoding error:sproto c lib error
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginData:{'result': {}, 'sproto_name': 'syncLoginData', 'sproto_type': 22}
+19:37:51|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:37:51|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:37:51|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:37:51|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is update {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:37:51|INFO: [uid:100309:B010][update_module] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginDataFinish:{'result': {}, 'sproto_name': 'syncLoginDataFinish', 'sproto_type': 24}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] Sproto decoding error:sproto c lib error
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceInfo:{'result': {}, 'sproto_name': 'syncAllianceInfo', 'sproto_type': 1802}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceInfo:{'result': {}, 'sproto_name': 'syncAllianceInfo', 'sproto_type': 1802}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPendingTimes:{'result': {'pendingTimes': 0}, 'sproto_name': 'syncPendingTimes', 'sproto_type': 3252}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'shopFreeRefresh': {'news': {1: {'shopId': 1, 'freeCountAttr': 443, 'freeManualRefreshCount': 0, 'version': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'shopFreeSlots': {'news': {1: {'shopId': 1, 'version': 1, 'freeSlotIds': []}, 2: {'shopId': 2, 'version': 1, 'freeSlotIds': []}, 3: {'shopId': 3, 'version': 1, 'freeSlotIds': [301]}, 4: {'shopId': 4, 'version': 1, 'freeSlotIds': []}, 5: {'shopId': 5, 'version': 1, 'freeSlotIds': []}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceInfo:{'result': {'allianceBasis': {'members': {'news': {}, 'changes': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': True, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'removes': []}}}, 'sproto_name': 'syncAllianceInfo', 'sproto_type': 1802}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'mailUnRead': {'allCount': 11, 'labelList': [{'labelType': 1, 'count': 4}, {'labelType': 2, 'count': 3}, {'labelType': 3, 'count': 4}, {'labelType': 4, 'count': 0}, {'labelType': 5, 'count': 0}]}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] Sproto decoding error:sproto c lib error
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] Sproto decoding error:sproto c lib error
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginData:{'result': {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}, 'sproto_name': 'syncLoginData', 'sproto_type': 22}
+19:37:51|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:37:51|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:37:51|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:37:51|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is update {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+19:37:51|INFO: [uid:100309:B010][update_module] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityBlock': {'waterInfo': {'flooded': False, 'cnt': 0, 'startTs': 0, 'endTs': 0, 'failMonsters': []}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'seasonData': {'actInfo': {'round': 0, 'groupId': 1, 'startTimestamp': 0, 'status': 0, 'statusStartTime': 0, 'statusEndTime': 0, 'durations': [], 'stage': 0, 'stageEndTime': 0}, 'treasures': {}, 'techPoint': 0, 'techs': {}, 'previewAward': [], 'stageTaskAward': [], 'svrTaskAward': [], 'aliTaskAward': [], 'achievement': {}, 'gloryLv': 1, 'gloryMaxLv': 1, 'coin': 0, 'coinMax': 0}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'npcTrailData': {'actInfo': {'seasonId': 0, 'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1}, 'trials': {'aid': 0, 'helpTs': 0, 'helpCnt': 0, 'beHelpCnt': 0, 'progress': [{'lv': 0, 'maxlv': 0, 'npcId': 0, 'harmRate': 0}, {'lv': 0, 'maxlv': 0, 'npcId': 0, 'harmRate': 0}], 'npcDiff': 0, 'npcObjId': 0, 'awardId': 0, 'score': 0, 'npcFailCnt': 0, 'stat': {}, 'helpDot': 0, 'npcPosX': 0, 'npcPosY': 0, 'beHelpUids': {}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:37:51|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+19:37:51|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+19:37:51|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+19:37:51|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is update {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+19:37:51|INFO: [uid:100309:B010][update_module] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+19:37:51|INFO: [uid:100309:B010][handle_push_message] Run in crossWarData
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceInfo:{'result': {}, 'sproto_name': 'syncAllianceInfo', 'sproto_type': 1802}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [2:reqAuth],  result is {"node": "game_1", "agent": 1830}
+19:37:51|INFO: [uid:100309:B010][recvOne] Recv [2:reqAuth]:
+{
+    "err": 0,
+    "result": "{\"node\": \"game_1\", \"agent\": 1830}"
+}
+19:37:51|INFO: [uid:100309:B010][auth] Handshake with GameServer success
+19:37:51|INFO: [uid:100309:B010][Send] 这里是packNetMsg 打包前  switchBackground
+19:37:51|INFO: [uid:100309:B010][packNetMsg] msgNameOrTag is switchBackground msg is{'isBackground': True}
+19:37:51|INFO: [uid:100309:B010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+19:37:51|INFO: [uid:100309:B010][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x0000029FC4E0EC70>
+19:37:51|INFO: [uid:100309:B010][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+19:37:51|INFO: [uid:100309:B010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+19:37:51|INFO: [uid:100309:B010][packNetMsg] tag:12
+19:37:51|INFO: [uid:100309:B010][Send] 这里是packNetMsg 打包后  b'\x00\x07U\x02\x1a\x08\x01\x01\x04'
+19:37:51|INFO: [uid:100309:B010][Send] >>>>>>>>>>>>>>>>>>>>Send: switchBackground:{'isBackground': True} session is 3
+19:37:51|INFO: [uid:100309:B010][Send] Send [3:switchBackground]:
+{
+    "isBackground": true
+}
+19:37:51|INFO: [uid:100309:B010][Recv] @@@ Run in Recv, protoName is switchBackground, sync_pro is None, sync_key is None
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock    没有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceInfo:{'result': {'allianceItem': {'news': {1016: {'key': 1016, 'value': 3000}}}, 'allianceGiftInfo': {'level': 1, 'exp': 0, 'keyNum': 0, 'curBoxId': 1}, 'allianceGiftGiftList': {'news': {}}, 'allianceGiftBoxList': {'news': {}}, 'allianceResProduce': {'lastSettleTS': 1789920150, 'resMineList': {1016: {'cfgId': 1016, 'addSpeed': 0.0, 'reduceSpeed': 0.0}, 1017: {'cfgId': 1017, 'addSpeed': 0.0, 'reduceSpeed': 0.0}, 1018: {'cfgId': 1018, 'addSpeed': 0.0, 'reduceSpeed': 0.0}, 1019: {'cfgId': 1019, 'addSpeed': 0.0, 'reduceSpeed': 0.0}, 1020: {'cfgId': 1020, 'addSpeed': 0.0, 'reduceSpeed': 0.0}}}, 'allianceMark': {'news': {1: {'id': 1, 'uid': 100309, 'markType': 13, 'sceneId': 137441306624, 'x': 187, 'y': 254, 'text': '', 'time': 1789920150}}}, 'allianceOperLog': {'news': {}}, 'allianceBlock': {'count': 0, 'useSpeed': 0.0, 'settleTime': 0}, 'allianceWorker': {'selectId': 1, 'news': {}}, 'canOccupyCount': 0, 'allianceUnitedAlliances': {'uaid': 0, 'aids': [], 'inviteAids': [], 'applyUaids': []}, 'allianceGvgTeam': {'teams': {'news': {321825: {'teamId': 321825, 'teamName': '丧尸围城跨天前0526011', 'updateNameTs': 0, 'teamIndex': 1, 'members': {}, 'score': 0, 'isUnlock': False}, 321826: {'teamId': 321826, 'teamName': '丧尸围城跨天前0526012', 'updateNameTs': 0, 'teamIndex': 2, 'members': {}, 'score': 0, 'isUnlock': False}, 321827: {'teamId': 321827, 'teamName': '丧尸围城跨天前0526013', 'updateNameTs': 0, 'teamIndex': 3, 'members': {}, 'score': 0, 'isUnlock': False}}}}}, 'sproto_name': 'syncAllianceInfo', 'sproto_type': 1802}
+19:37:51|INFO: [uid:100309:B010][Recv] recv_sproto_name is syncAllianceInfo, recv_session is None
+19:37:51|INFO: [uid:100309:B010][Recv] recvOne后面，recv_sproto_name is syncAllianceInfo, recv_session is None
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock    没有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceInfo:{'result': {'activityAllianceScoreData': {'news': {}}, 'activityMonsterSiege': {'news': {300025: {'actId': 300025, 'round': 27, 'state': 2, 'param': {'allianceRankId': 39, 'personRankId': 40}, 'data': {'lastDifficulty': 0, 'difficulty': 0, 'siegeTime': 0, 'highestScore': 0, 'score': 0, 'members': {}}}}}}, 'sproto_name': 'syncAllianceInfo', 'sproto_type': 1802}
+19:37:51|INFO: [uid:100309:B010][recvOne] game_sock    没有值
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:37:51|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:37:51|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:37:51|INFO: [uid:100309:B010][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [3:switchBackground],  result is {}
+19:37:51|INFO: [uid:100309:B010][recvOne] Recv [3:switchBackground]:
+{
+    "err": 0,
+    "result": "{}"
+}
+19:37:51|INFO: [uid:100309:B010][Recv] recv_sproto_name is switchBackground, result is {}
+19:37:51|INFO: [uid:100309:B010][loginServer] Run is WaitAllClient  login_user_count is 0
+19:37:51|INFO: [uid:100309:B010][init_lord_info] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790225306, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+19:37:51|INFO: [uid:100309:B010][get_base_info] aid is 10057
+19:37:51|INFO: [uid:100309:B010][get_base_info] self.alliance_member_list is [100309], type is <class 'list'>
+19:37:51|INFO: [uid:100309:B010][get_base_info] kid is 1
+19:37:51|INFO: [uid:100309:B010][get_hero_info] Run in get_hero_info
+19:37:51|INFO: [uid:100309:B010][get_default_troop_list] troop_max_num is 0
+19:37:51|INFO: [uid:100309:B010][get_default_troop_list] default_troop_list is []
+19:37:51|INFO: [uid:100309:B010][get_building_list] self.building_list is []
+19:37:51|INFO: [uid:100309:B010][get_building_list] self.res_build_list is []
+19:37:51|INFO: [uid:100309:B010][get_building_list] self.army_build_id_list is []
+19:37:51|INFO: [uid:100309:B010][get_building_list] self.skin_build_id_list is []
+19:37:51|INFO: [uid:100309:B010][getLoginInit] Run in getLoginInit
+19:37:53|INFO: [uid:100309:B010][setAoiPos] Run in setAoiPos ************
+19:37:53|INFO: [uid:100309:B010][setAoiPos] Run in setAoiPos ************ 11111111
+19:37:53|INFO: [uid:100309:B010][get_building_info] target_build_id is 100 build_lv is -1
+19:37:53|INFO: [uid:100309:B010][setAoiPos] castle_lv is -1
+19:37:53|INFO: [uid:100309:B010][setAoiPos] castle_lv is -1 111
+19:37:53|INFO: [uid:100309:B010][get_base_troop_info] new_scene_objs is None
+19:37:53|INFO: [uid:100309:B010][get_base_troop_info] troop_list is []
+19:37:53|INFO: [uid:100309:B010][ProtocolInit] ALL_USER_RUN_EXCEL is {}
+19:37:54|INFO: [uid:100309:B010][get_control_value] 运行页标识可用的函数变量:fun_var_json is {'rand_int': 'random.randint.(-50,0)', 'rand_char': 'random.randomChar.(5)', 'join_aid': 'random.randomChoiceInt.[1,2]', 'lord_uid': 'lordInfo.uid', 'army_count': 'random.randint.(1,9999)'}
+19:37:54|INFO: [uid:100309:B010][get_control_value] run_times is 1
+19:37:54|INFO: [uid:100309:B010][ProtocolSendAndRev] Run in SendAndRecvMsg
+19:37:54|INFO: [uid:100309:B010][ProtocolSendAndRev] client_id is 1
+19:37:54|INFO: [uid:100309:B010][get_value_from_excel] Run in get_value_from_excel sheet_name is 新协议测试
+19:37:55|INFO: [uid:100309:B010][get_value_from_excel] cmd_ids is ['reqQueueTry']
+19:37:55|INFO: [uid:100309:B010][get_value_from_excel] self.excel_col_pkt is {
+
+}
+19:37:55|INFO: [uid:100309:B010][get_value_from_excel] 这里是转换协议内容前['reqQueueTry']
+19:37:55|INFO: [uid:100309:B010][get_value_from_excel] 这里是转换协议内容后 {}
+19:37:55|INFO: [uid:100309:B010][get_value_from_excel] expect_errs_cell_value.cell is 0
+19:37:55|INFO: [uid:100309:B010][get_value_from_excel] cmd_ids is ['reqQueueTry', 'cityResidentPromulgateDecree']
+19:37:55|INFO: [uid:100309:B010][get_value_from_excel] self.excel_col_pkt is {
+"decreeId": 2
+}
+19:37:55|INFO: [uid:100309:B010][get_value_from_excel] 这里是转换协议内容前['reqQueueTry', 'cityResidentPromulgateDecree']
+19:37:55|INFO: [uid:100309:B010][get_value_from_excel] 这里是转换协议内容后 {'decreeId': 2}
+19:37:55|INFO: [uid:100309:B010][get_value_from_excel] expect_errs_cell_value.cell is 0
+19:37:55|INFO: [uid:100309:B010][get_value_from_excel] cmd_ids is ['reqQueueTry', 'cityResidentPromulgateDecree', 'resExchangeMultipleAndUse']
+19:37:55|INFO: [uid:100309:B010][get_value_from_excel] self.excel_col_pkt is {
+  "exchanges" : {
+    200103 : 1
+  },
+  "params" : {}
+}
+19:37:55|INFO: [uid:100309:B010][get_value_from_excel] 这里是转换协议内容前['reqQueueTry', 'cityResidentPromulgateDecree', 'resExchangeMultipleAndUse']
+19:37:55|INFO: [uid:100309:B010][ProtocolSendAndRev] Exception SendAndRecvMsg e is Expecting property name enclosed in double quotes: line 3 column 5 (char 24)
+19:37:55|INFO: [uid:100309:B010][get_error_code] match is None
+19:53:53|INFO: [uid:0:][on_start] user_index is 1
+19:53:53|INFO: [uid:0:][autoLogin] 启动AOW客户端
+19:53:53|INFO: [uid:0:][get_self_user] Load UserIds file from [robots/ycf_b.txt], Record time:2023-08-10 11:45:43, User count:991
+19:53:53|INFO: [uid:0:][get_self_user] Run here TestSpecUser
+19:53:53|INFO: [uid:0:][get_self_user] _spec_user_idx is 1
+19:53:53|INFO: [uid:0:][loginServer] user is B010
+19:53:53|INFO: [uid:0:B010][loginServer] server_host is ('10.0.0.142', 8007)
+19:53:53|INFO: [uid:0:B010][loginServer] ***** msg is {'account': 'B010', 'sdkToken': ''} msgName is reqlogin
+19:53:53|INFO: [uid:0:B010][packNetMsg] msgNameOrTag is reqlogin msg is{'account': 'B010', 'sdkToken': ''}
+19:53:53|INFO: [uid:0:B010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+19:53:53|INFO: [uid:0:B010][init_c2s_sp] c2s.spb文件成功读取 is 
+19:53:53|INFO: [uid:0:B010][init_c2s_sp] sproto_create成功創建 is <capsule object NULL at 0x000002383CA3ECD0>
+19:53:53|INFO: [uid:0:B010][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000002383CA3ECD0>
+19:53:53|INFO: [uid:0:B010][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+19:53:53|INFO: [uid:0:B010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+19:53:53|INFO: [uid:0:B010][packNetMsg] tag:1
+19:53:53|INFO: [uid:0:B010][loginServer] ****** packNetMsg reqlogin*** session is 1 msgName is reqlogin msg is {'account': 'B010', 'sdkToken': ''}
+19:53:53|INFO: [uid:0:B010][loginServer] call recvOne 1,已发送,packedMsg isb'\x00\x0eU\x02\x04\x04\x03D\x01\x04<B010\x00'
+19:53:53|INFO: [uid:0:B010][loginServer] ****已设置session is 1 msgName is reqlogin
+19:53:53|INFO: [uid:0:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:0:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:0:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:0:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:0:B010][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [1:reqlogin],  result is {"sucess": true, "gameToken": "AISWNmWIqnsjtPFp2BDP6wVIWXg=", "gatewayHost": "10.0.0.142", "gatewayPort": 8107, "uid": 100309, "serverVersion": "develop_third.2026_05_26_16_55_08.10620", "configVersion": "develop_2025:36599", "isNew": false}
+19:53:53|INFO: [uid:0:B010][recvOne] Recv [1:reqlogin]:
+{
+    "err": 0,
+    "result": "{\"sucess\": true, \"gameToken\": \"AISWNmWIqnsjtPFp2BDP6wVIWXg=\", \"gatewayHost\": \"10.0.0.142\", \"gatewayPort\": 8107, \"uid\": 100309, \"serverVersion\": \"develop_third.2026_05_26_16_55_08.10620\", \"configVersion\": \"develop_2025:36599\", \"isNew\": false}"
+}
+19:53:53|INFO: [uid:0:B010][loginServer] msgResLogin is {"sucess": true, "gameToken": "AISWNmWIqnsjtPFp2BDP6wVIWXg=", "gatewayHost": "10.0.0.142", "gatewayPort": 8107, "uid": 100309, "serverVersion": "develop_third.2026_05_26_16_55_08.10620", "configVersion": "develop_2025:36599", "isNew": false}
+19:53:53|INFO: [uid:0:B010][loginServer] Login success
+19:53:53|INFO: [uid:0:B010][common_login_sync] common_login_sync end
+19:53:53|INFO: [uid:100309:B010][packNetMsg] msgNameOrTag is reqAuth msg is{'uid': 100309, 'gameToken': 'AISWNmWIqnsjtPFp2BDP6wVIWXg='}
+19:53:53|INFO: [uid:100309:B010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+19:53:53|INFO: [uid:100309:B010][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000002383CA3ECD0>
+19:53:53|INFO: [uid:100309:B010][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+19:53:53|INFO: [uid:100309:B010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+19:53:53|INFO: [uid:100309:B010][packNetMsg] tag:2
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceLoginData:{'result': {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}, 'sproto_name': 'syncAllianceLoginData', 'sproto_type': 1801}
+19:53:53|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {}
+19:53:53|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {}
+19:53:53|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is {}
+19:53:53|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is update {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:53:53|INFO: [uid:100309:B010][update_module] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] Sproto decoding error:sproto c lib error
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginData:{'result': {}, 'sproto_name': 'syncLoginData', 'sproto_type': 22}
+19:53:53|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:53:53|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:53:53|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:53:53|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is update {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:53:53|INFO: [uid:100309:B010][update_module] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginDataFinish:{'result': {}, 'sproto_name': 'syncLoginDataFinish', 'sproto_type': 24}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] Sproto decoding error:sproto c lib error
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceInfo:{'result': {}, 'sproto_name': 'syncAllianceInfo', 'sproto_type': 1802}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceInfo:{'result': {}, 'sproto_name': 'syncAllianceInfo', 'sproto_type': 1802}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPendingTimes:{'result': {'pendingTimes': 0}, 'sproto_name': 'syncPendingTimes', 'sproto_type': 3252}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceInfo:{'result': {'allianceBasis': {'members': {'news': {}, 'changes': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': True, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'removes': []}}}, 'sproto_name': 'syncAllianceInfo', 'sproto_type': 1802}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'shopFreeRefresh': {'news': {1: {'shopId': 1, 'freeCountAttr': 443, 'freeManualRefreshCount': 0, 'version': 1}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'shopFreeSlots': {'news': {1: {'shopId': 1, 'version': 1, 'freeSlotIds': []}, 2: {'shopId': 2, 'version': 1, 'freeSlotIds': []}, 3: {'shopId': 3, 'version': 1, 'freeSlotIds': [301]}, 4: {'shopId': 4, 'version': 1, 'freeSlotIds': []}, 5: {'shopId': 5, 'version': 1, 'freeSlotIds': []}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'mailUnRead': {'allCount': 11, 'labelList': [{'labelType': 1, 'count': 4}, {'labelType': 2, 'count': 3}, {'labelType': 3, 'count': 4}, {'labelType': 4, 'count': 0}, {'labelType': 5, 'count': 0}]}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] Sproto decoding error:sproto c lib error
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] Sproto decoding error:sproto c lib error
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncLoginData:{'result': {'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}, 'sproto_name': 'syncLoginData', 'sproto_type': 22}
+19:53:53|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:53:53|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:53:53|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}}
+19:53:53|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is update {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+19:53:53|INFO: [uid:100309:B010][update_module] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'cityBlock': {'waterInfo': {'flooded': False, 'cnt': 0, 'startTs': 0, 'endTs': 0, 'failMonsters': []}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'seasonData': {'actInfo': {'round': 0, 'groupId': 1, 'startTimestamp': 0, 'status': 0, 'statusStartTime': 0, 'statusEndTime': 0, 'durations': [], 'stage': 0, 'stageEndTime': 0}, 'treasures': {}, 'techPoint': 0, 'techs': {}, 'previewAward': [], 'stageTaskAward': [], 'svrTaskAward': [], 'aliTaskAward': [], 'achievement': {}, 'gloryLv': 1, 'gloryMaxLv': 1, 'coin': 0, 'coinMax': 0}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'npcTrailData': {'actInfo': {'seasonId': 0, 'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1}, 'trials': {'aid': 0, 'helpTs': 0, 'helpCnt': 0, 'beHelpCnt': 0, 'progress': [{'lv': 0, 'maxlv': 0, 'npcId': 0, 'harmRate': 0}, {'lv': 0, 'maxlv': 0, 'npcId': 0, 'harmRate': 0}], 'npcDiff': 0, 'npcObjId': 0, 'awardId': 0, 'score': 0, 'npcFailCnt': 0, 'stat': {}, 'helpDot': 0, 'npcPosX': 0, 'npcPosY': 0, 'beHelpUids': {}}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:53:53|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+19:53:53|INFO: [uid:100309:B010][update_sync_module_data] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+19:53:53|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}}
+19:53:53|INFO: [uid:100309:B010][handle_operation_type] player_all_module_info is update {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+19:53:53|INFO: [uid:100309:B010][update_module] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+19:53:53|INFO: [uid:100309:B010][handle_push_message] Run in crossWarData
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceInfo:{'result': {}, 'sproto_name': 'syncAllianceInfo', 'sproto_type': 1802}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock   有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [2:reqAuth],  result is {"node": "game_1", "agent": 1829}
+19:53:53|INFO: [uid:100309:B010][recvOne] Recv [2:reqAuth]:
+{
+    "err": 0,
+    "result": "{\"node\": \"game_1\", \"agent\": 1829}"
+}
+19:53:53|INFO: [uid:100309:B010][auth] Handshake with GameServer success
+19:53:53|INFO: [uid:100309:B010][Send] 这里是packNetMsg 打包前  switchBackground
+19:53:53|INFO: [uid:100309:B010][packNetMsg] msgNameOrTag is switchBackground msg is{'isBackground': True}
+19:53:53|INFO: [uid:100309:B010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+19:53:53|INFO: [uid:100309:B010][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000002383CA3ECD0>
+19:53:53|INFO: [uid:100309:B010][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+19:53:53|INFO: [uid:100309:B010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+19:53:53|INFO: [uid:100309:B010][packNetMsg] tag:12
+19:53:53|INFO: [uid:100309:B010][Send] 这里是packNetMsg 打包后  b'\x00\x07U\x02\x1a\x08\x01\x01\x04'
+19:53:53|INFO: [uid:100309:B010][Send] >>>>>>>>>>>>>>>>>>>>Send: switchBackground:{'isBackground': True} session is 3
+19:53:53|INFO: [uid:100309:B010][Send] Send [3:switchBackground]:
+{
+    "isBackground": true
+}
+19:53:53|INFO: [uid:100309:B010][Recv] @@@ Run in Recv, protoName is switchBackground, sync_pro is None, sync_key is None
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock    没有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceInfo:{'result': {'allianceItem': {'news': {1016: {'key': 1016, 'value': 3000}}}, 'allianceGiftInfo': {'level': 1, 'exp': 0, 'keyNum': 0, 'curBoxId': 1}, 'allianceGiftGiftList': {'news': {}}, 'allianceGiftBoxList': {'news': {}}, 'allianceResProduce': {'lastSettleTS': 1789920150, 'resMineList': {1016: {'cfgId': 1016, 'addSpeed': 0.0, 'reduceSpeed': 0.0}, 1017: {'cfgId': 1017, 'addSpeed': 0.0, 'reduceSpeed': 0.0}, 1018: {'cfgId': 1018, 'addSpeed': 0.0, 'reduceSpeed': 0.0}, 1019: {'cfgId': 1019, 'addSpeed': 0.0, 'reduceSpeed': 0.0}, 1020: {'cfgId': 1020, 'addSpeed': 0.0, 'reduceSpeed': 0.0}}}, 'allianceMark': {'news': {1: {'id': 1, 'uid': 100309, 'markType': 13, 'sceneId': 137441306624, 'x': 187, 'y': 254, 'text': '', 'time': 1789920150}}}, 'allianceOperLog': {'news': {}}, 'allianceBlock': {'count': 0, 'useSpeed': 0.0, 'settleTime': 0}, 'allianceWorker': {'selectId': 1, 'news': {}}, 'canOccupyCount': 0, 'allianceUnitedAlliances': {'uaid': 0, 'aids': [], 'inviteAids': [], 'applyUaids': []}, 'allianceGvgTeam': {'teams': {'news': {321825: {'teamId': 321825, 'teamName': '丧尸围城跨天前0526011', 'updateNameTs': 0, 'teamIndex': 1, 'members': {}, 'score': 0, 'isUnlock': False}, 321826: {'teamId': 321826, 'teamName': '丧尸围城跨天前0526012', 'updateNameTs': 0, 'teamIndex': 2, 'members': {}, 'score': 0, 'isUnlock': False}, 321827: {'teamId': 321827, 'teamName': '丧尸围城跨天前0526013', 'updateNameTs': 0, 'teamIndex': 3, 'members': {}, 'score': 0, 'isUnlock': False}}}}}, 'sproto_name': 'syncAllianceInfo', 'sproto_type': 1802}
+19:53:53|INFO: [uid:100309:B010][Recv] recv_sproto_name is syncAllianceInfo, recv_session is None
+19:53:53|INFO: [uid:100309:B010][Recv] recvOne后面，recv_sproto_name is syncAllianceInfo, recv_session is None
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock    没有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncAllianceInfo:{'result': {'activityAllianceScoreData': {'news': {}}, 'activityMonsterSiege': {'news': {300025: {'actId': 300025, 'round': 27, 'state': 2, 'param': {'allianceRankId': 39, 'personRankId': 40}, 'data': {'lastDifficulty': 0, 'difficulty': 0, 'siegeTime': 0, 'highestScore': 0, 'score': 0, 'members': {}}}}}}, 'sproto_name': 'syncAllianceInfo', 'sproto_type': 1802}
+19:53:53|INFO: [uid:100309:B010][recvOne] game_sock    没有值
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:53|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:53|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:53|INFO: [uid:100309:B010][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [3:switchBackground],  result is {}
+19:53:53|INFO: [uid:100309:B010][recvOne] Recv [3:switchBackground]:
+{
+    "err": 0,
+    "result": "{}"
+}
+19:53:53|INFO: [uid:100309:B010][Recv] recv_sproto_name is switchBackground, result is {}
+19:53:53|INFO: [uid:100309:B010][loginServer] Run is WaitAllClient  login_user_count is 0
+19:53:53|INFO: [uid:100309:B010][init_lord_info] player_all_module_info is {'allianceBasis': {'base': {'aid': 10057, 'level': 1, 'exp': 0, 'maxMemberNum': 50, 'impeacher': 0, 'allianceInfo': {'fullName': '丧尸围城跨天前052601', 'abbName': '2601', 'announcement': '', 'language': 10001, 'flagId': 52, 'colorId': 6, 'patternId': 207, 'power': 0, 'notice': ''}}, 'members': {100309: {'uid': 100309, 'nickName': 'lord1011293', 'headId': 10001, 'headFrameId': 400000, 'customHead': '', 'isOnline': False, 'lastLoginTime': 1790226269, 'rank': 1, 'joinTime': 1789920150, 'power': 793900, 'kill': 0, 'x': 187, 'y': 254, 'permission': 1}}, 'applys': {}, 'leaders': {}, 'applications': {}}, 'svrItems': {}, 'kingWarResurrectInfo': {'buyLimit': {}, 'persent': {1: {'key': 1, 'value': 3000}}, 'persentHad': 0, 'beHelped': 0}, 'crossWarData': {'actInfo': {'round': 0, 'status': 0, 'statusEndTime': 0, 'durations': [], 'startTime': 0, 'groupId': 1, 'vsKid': 0}, 'plyInfo': {'score': 0, 'scoreDetail': {}, 'changeWorldCnt': 0, 'changeWorldCd': 0}, 'svrInfo': {'score': 0, 'vsscore': 0, 'isWin': 0}}}
+19:53:53|INFO: [uid:100309:B010][get_base_info] aid is 10057
+19:53:53|INFO: [uid:100309:B010][get_base_info] self.alliance_member_list is [100309], type is <class 'list'>
+19:53:53|INFO: [uid:100309:B010][get_base_info] kid is 1
+19:53:53|INFO: [uid:100309:B010][get_hero_info] Run in get_hero_info
+19:53:53|INFO: [uid:100309:B010][get_default_troop_list] troop_max_num is 0
+19:53:53|INFO: [uid:100309:B010][get_default_troop_list] default_troop_list is []
+19:53:53|INFO: [uid:100309:B010][get_building_list] self.building_list is []
+19:53:53|INFO: [uid:100309:B010][get_building_list] self.res_build_list is []
+19:53:53|INFO: [uid:100309:B010][get_building_list] self.army_build_id_list is []
+19:53:53|INFO: [uid:100309:B010][get_building_list] self.skin_build_id_list is []
+19:53:53|INFO: [uid:100309:B010][getLoginInit] Run in getLoginInit
+19:53:56|INFO: [uid:100309:B010][setAoiPos] Run in setAoiPos ************
+19:53:56|INFO: [uid:100309:B010][setAoiPos] Run in setAoiPos ************ 11111111
+19:53:56|INFO: [uid:100309:B010][get_building_info] target_build_id is 100 build_lv is -1
+19:53:56|INFO: [uid:100309:B010][setAoiPos] castle_lv is -1
+19:53:56|INFO: [uid:100309:B010][setAoiPos] castle_lv is -1 111
+19:53:56|INFO: [uid:100309:B010][get_base_troop_info] new_scene_objs is None
+19:53:56|INFO: [uid:100309:B010][get_base_troop_info] troop_list is []
+19:53:56|INFO: [uid:100309:B010][ProtocolInit] ALL_USER_RUN_EXCEL is {}
+19:53:56|INFO: [uid:100309:B010][get_control_value] 运行页标识可用的函数变量:fun_var_json is {'rand_int': 'random.randint.(-50,0)', 'rand_char': 'random.randomChar.(5)', 'join_aid': 'random.randomChoiceInt.[1,2]', 'lord_uid': 'lordInfo.uid', 'army_count': 'random.randint.(1,9999)'}
+19:53:56|INFO: [uid:100309:B010][get_control_value] run_times is 1
+19:53:56|INFO: [uid:100309:B010][ProtocolSendAndRev] Run in SendAndRecvMsg
+19:53:56|INFO: [uid:100309:B010][ProtocolSendAndRev] client_id is 1
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] Run in get_value_from_excel sheet_name is 新协议测试
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] cmd_ids is ['reqQueueTry']
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] self.excel_col_pkt is {
+
+}
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] 这里是转换协议内容前['reqQueueTry']
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] 这里是转换协议内容后 {}
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] expect_errs_cell_value.cell is 0
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] cmd_ids is ['reqQueueTry', 'cityResidentPromulgateDecree']
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] self.excel_col_pkt is {
+"decreeId": 2
+}
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] 这里是转换协议内容前['reqQueueTry', 'cityResidentPromulgateDecree']
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] 这里是转换协议内容后 {'decreeId': 2}
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] expect_errs_cell_value.cell is 0
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] cmd_ids is ['reqQueueTry', 'cityResidentPromulgateDecree', 'resExchangeMultipleAndUse']
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] self.excel_col_pkt is {
+            "exchanges": {
+                "200103": {
+                    "key": 200103,
+                    "value": 3
+                }
+            }
+        }
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] 这里是转换协议内容前['reqQueueTry', 'cityResidentPromulgateDecree', 'resExchangeMultipleAndUse']
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] 这里是转换协议内容后 {'exchanges': {'200103': {'key': 200103, 'value': 3}}}
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] expect_errs_cell_value.cell is 0
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] cmd_ids is ['reqQueueTry', 'cityResidentPromulgateDecree', 'resExchangeMultipleAndUse', 'resExchanges']
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] self.excel_col_pkt is {"200103":1}
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] 这里是转换协议内容前['reqQueueTry', 'cityResidentPromulgateDecree', 'resExchangeMultipleAndUse', 'resExchanges']
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] 这里是转换协议内容后 {'200103': 1}
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] expect_errs_cell_value.cell is 0
+19:53:56|INFO: [uid:100309:B010][get_value_from_excel] msg id is [1, 1, 1, 1], msg_pkt is [{}, {'decreeId': 2}, {'exchanges': {'200103': {'key': 200103, 'value': 3}}}, {'200103': 1}], msg_expected is [0, 0, 0, 0]
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] 分页中的用例数:self.case_len is 4
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] 运行次数为:Now run_times is 1
+19:53:56|INFO: [uid:100309:B010][get_fun_var] Call random.randint, random_value is -10
+19:53:56|INFO: [uid:100309:B010][get_fun_var] Call random.randomChar random_value is dUhjn
+19:53:56|INFO: [uid:100309:B010][get_fun_var] param_list is ['1', '2']
+19:53:56|INFO: [uid:100309:B010][get_fun_var] Call random.randomChoiceInt random_value is 1 type is <class 'int'>
+19:53:56|INFO: [uid:100309:B010][get_fun_var] Call lord_uid is 100309 type is <class 'int'>
+19:53:56|INFO: [uid:100309:B010][get_fun_var] Call random.randint, random_value is 5455
+19:53:56|INFO: [uid:100309:B010][get_fun_var] self.var_dic is {'rand_int': -10, 'rand_char': 'dUhjn', 'join_aid': 1, 'lord_uid': 100309, 'army_count': 5455}
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] 参数:pkt_json is {}
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] 参数:pkt_json is {'decreeId': 2}
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] 参数:pkt_json is {'exchanges': {'200103': {'key': 200103, 'value': 3}}}
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] SendAndRecv 协议名称:resExchangeMultipleAndUse协议id:1
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] 协议名proto_name is resExchangeMultipleAndUse 内容pkt is {'exchanges': {'200103': {'key': 200103, 'value': 3}}}
+19:53:56|INFO: [uid:100309:B010][Send] 这里是packNetMsg 打包前  resExchangeMultipleAndUse
+19:53:56|INFO: [uid:100309:B010][packNetMsg] msgNameOrTag is resExchangeMultipleAndUse msg is{'exchanges': {'200103': {'key': 200103, 'value': 3}}}
+19:53:56|INFO: [uid:100309:B010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+19:53:56|INFO: [uid:100309:B010][get_c2s_st] self.c2s_sp 成功返回 <capsule object NULL at 0x000002383CA3ECD0>
+19:53:56|INFO: [uid:100309:B010][get_c2s_st] st 成功创建 D:\My_space\PressureTest_lihusheng\pythonTest1
+19:53:56|INFO: [uid:100309:B010][init_c2s_sp] projectPath is D:\My_space\PressureTest_lihusheng\pythonTest1
+19:53:56|INFO: [uid:100309:B010][packNetMsg] tag:2803
+19:53:56|INFO: [uid:100309:B010][Send] 这里是packNetMsg 打包后  b'\x00\x11]\x02\xe8\x15\n\x01D\x12\x0eD\x02\x08q\x04\xa7\r\x03'
+19:53:56|INFO: [uid:100309:B010][Send] >>>>>>>>>>>>>>>>>>>>Send: resExchangeMultipleAndUse:{'exchanges': {'200103': {'key': 200103, 'value': 3}}} session is 4
+19:53:56|INFO: [uid:100309:B010][Send] Send [4:resExchangeMultipleAndUse]:
+{
+    "exchanges": {
+        "200103": {
+            "key": 200103,
+            "value": 3
+        }
+    }
+}
+19:53:56|INFO: [uid:100309:B010][Recv] @@@ Run in Recv, protoName is resExchangeMultipleAndUse, sync_pro is None, sync_key is None
+19:53:56|INFO: [uid:100309:B010][recvOne] game_sock    没有值
+19:53:56|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:56|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:56|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:56|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'item': {'news': {}, 'changes': {1000: {'id': 1000, 'itemCfgId': 1000, 'num': 49988}}, 'removes': []}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:53:56|INFO: [uid:100309:B010][Recv] recv_sproto_name is syncPlayerInfo, recv_session is None
+19:53:56|INFO: [uid:100309:B010][Recv] recvOne后面，recv_sproto_name is syncPlayerInfo, recv_session is None
+19:53:56|INFO: [uid:100309:B010][recvOne] game_sock    没有值
+19:53:56|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:56|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:56|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:56|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'item': {'news': {100026: {'id': 100026, 'itemCfgId': 200103, 'num': 3}}, 'changes': {}, 'removes': []}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:53:56|INFO: [uid:100309:B010][recvOne] game_sock    没有值
+19:53:56|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:56|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:56|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:56|INFO: [uid:100309:B010][recvOne] REQUEST <<<<<<<<<<<<<<<<<<<<Rec syncPlayerInfo:{'result': {'item': {'news': {}, 'changes': {}, 'removes': [100026]}}, 'sproto_name': 'syncPlayerInfo', 'sproto_type': 23}
+19:53:56|INFO: [uid:100309:B010][recvOne] game_sock    没有值
+19:53:56|INFO: [uid:100309:B010][recvOne] 接受头部信息前
+19:53:56|INFO: [uid:100309:B010][recvOne] [recvOne] socket is connected
+19:53:56|INFO: [uid:100309:B010][recvOne] 接受头部信息后
+19:53:56|INFO: [uid:100309:B010][recvOne] RESPONSE <<<<<<<<<<<<<<<<<<<<Recv [4:resExchangeMultipleAndUse],  result is {"obtainResources": [{"type": 52, "cfgId": 1001, "num": 30000}]}
+19:53:56|INFO: [uid:100309:B010][recvOne] Recv [4:resExchangeMultipleAndUse]:
+{
+    "err": 0,
+    "result": "{\"obtainResources\": [{\"type\": 52, \"cfgId\": 1001, \"num\": 30000}]}"
+}
+19:53:56|INFO: [uid:100309:B010][Recv] recv_sproto_name is resExchangeMultipleAndUse, result is {'obtainResources': [{'type': 52, 'cfgId': 1001, 'num': 30000}]}
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] resExchangeMultipleAndUse:{'exchanges': {'200103': {'key': 200103, 'value': 3}}}result is {'obtainResources': [{'type': 52, 'cfgId': 1001, 'num': 30000}]}, error_code is 0
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] run times is 1 *** self.var_dic is {'rand_int': -10, 'rand_char': 'dUhjn', 'join_aid': 1, 'lord_uid': 100309, 'army_count': 5455} i is 2
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] 参数:pkt_json is {'200103': 1}
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] In for success_res_list is ['not run', 'not run', "{'obtainResources': [{'type': 52, 'cfgId': 1001, 'num': 30000}]}", 'not run']
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] In for result_list is ['success', 'success', 'success', 'success']
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] In for res_err_list is ['not run', 'not run', 0, 'not run']
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] write_result_to_excel
+19:53:56|INFO: [uid:100309:B010][write_result_to_excel] self.excel_begin_row is 2 len(result_list) + 2 is 6
+19:53:56|INFO: [uid:100309:B010][write_result_to_excel] current_path is D:\My_space\PressureTest_lihusheng\pythonTest1\modules\protocol
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] out_for_time is 0.11424565315246582
+19:53:56|INFO: [uid:100309:B010][SendAndRecvMsg] Recruit item info is {}

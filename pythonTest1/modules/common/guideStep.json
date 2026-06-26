@@ -1,0 +1,2502 @@
+[
+  {
+    "id": 10101,
+    "stepid": 1001,
+    "startCondition": [],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10101,
+    "stepid": 1002,
+    "startCondition": [],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10101,
+    "stepid": 1003,
+    "startCondition": [],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10101,
+    "stepid": 1004,
+    "startCondition": [],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 11,
+          "data": [
+            2201
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            100
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10101,
+    "stepid": 1005,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10101,
+    "stepid": 1006,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10101,
+    "stepid": 1007,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            115
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10101,
+    "stepid": 1008,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            115
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10101,
+    "stepid": 1009,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10101,
+    "stepid": 1010,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            114
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10102,
+    "stepid": 2001,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            114
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            10102
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10103,
+    "stepid": 1010301,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            2
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10103,
+    "stepid": 1010302,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            2
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10103,
+    "stepid": 1010303,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            115
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10501,
+    "stepid": 5001,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10501,
+    "stepid": 5002,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            10501
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 10501,
+    "stepid": 5003,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            10501
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 20101,
+    "stepid": 6001,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 23,
+          "data": [
+            101
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            2
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 20201,
+    "stepid": 7001,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            2
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            2
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 20201,
+    "stepid": 7002,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            2
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 2,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 20201,
+    "stepid": 7003,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 23,
+          "data": [
+            101
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 20701,
+    "stepid": 11001,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            152
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 10,
+          "data": [
+            2
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 20801,
+    "stepid": 12001,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64307
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64307
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 20801,
+    "stepid": 12002,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64307
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64307
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 20901,
+    "stepid": 24001,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64307
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            4
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 30201,
+    "stepid": 18001,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            5
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 30301,
+    "stepid": 26001,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            156
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            1001
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 30301,
+    "stepid": 26002,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            1001
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            1002
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 30301,
+    "stepid": 26003,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            1002
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            1003
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 30301,
+    "stepid": 26004,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 8,
+          "data": [
+            64307
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 8,
+          "data": [
+            64307
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 50101,
+    "stepid": 38001,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 11,
+          "data": [
+            591501
+          ]
+        },
+        "compareData": {
+          "compareType": 2,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            6
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 50111,
+    "stepid": 5011101,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            6
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 50311,
+    "stepid": 5031101,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            11
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 31,
+          "data": [
+            1
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 50401,
+    "stepid": 5040101,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            152
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            12
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 11,
+          "data": [
+            410111
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": [
+      {
+        "cfgId": 410111,
+        "num": 1
+      }
+    ]
+  },
+  {
+    "id": 1020,
+    "stepid": 102001,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            10
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60038,
+    "stepid": 6003801,
+    "startCondition": [],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            119
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60001,
+    "stepid": 6000101,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            119
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            159
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60001,
+    "stepid": 6000102,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            159
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            1006
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            20
+          ]
+        }
+      }
+    ],
+    "items": [
+      {
+        "cfgId": 1006,
+        "num": 20
+      }
+    ]
+  },
+  {
+    "id": 60001,
+    "stepid": 6000103,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            4
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            4
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60001,
+    "stepid": 6000104,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40101
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40101
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60001,
+    "stepid": 6000105,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            4
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            4
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40102
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60001,
+    "stepid": 6000106,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            4
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            4
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            4
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60002,
+    "stepid": 6000201,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            159
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64202
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": [
+      {
+        "cfgId": 64202,
+        "num": 1
+      }
+    ]
+  },
+  {
+    "id": 60002,
+    "stepid": 6000202,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64202
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            5
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            4
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60002,
+    "stepid": 6000203,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40103
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40103
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60003,
+    "stepid": 6000301,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            159
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            590011
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": [
+      {
+        "cfgId": 590011,
+        "num": 1
+      }
+    ]
+  },
+  {
+    "id": 60004,
+    "stepid": 6000401,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            159
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 11,
+          "data": [
+            900001
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": [
+      {
+        "cfgId": 900001,
+        "num": 1
+      }
+    ]
+  },
+  {
+    "id": 60004,
+    "stepid": 6000402,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 11,
+          "data": [
+            900001
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64203
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60004,
+    "stepid": 6000403,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40104
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40104
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60006,
+    "stepid": 6000601,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            1001001
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            1001002
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60006,
+    "stepid": 6000602,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            1001002
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40105
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60007,
+    "stepid": 6000701,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            1001001
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60007,
+    "stepid": 6000702,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40105
+          ]
+        },
+        "compareData": {
+          "compareType": 2,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40105
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60008,
+    "stepid": 6000801,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 8,
+          "data": [
+            64203
+          ]
+        },
+        "compareData": {
+          "compareType": 2,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 8,
+          "data": [
+            64203
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60008,
+    "stepid": 6000802,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 8,
+          "data": [
+            64203
+          ]
+        },
+        "compareData": {
+          "compareType": 2,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 8,
+          "data": [
+            64203
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60008,
+    "stepid": 6000803,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40106
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 71,
+          "data": [
+            0
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60021,
+    "stepid": 6002101,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40205
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 11,
+          "data": [
+            410111
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": [
+      {
+        "cfgId": 410111,
+        "num": 1
+      }
+    ]
+  },
+  {
+    "id": 60028,
+    "stepid": 6002801,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64307
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64307
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60028,
+    "stepid": 6002802,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64307
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64307
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60050,
+    "stepid": 6005001,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 2,
+          "data": [
+            0
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            18
+          ]
+        }
+      },
+      {
+        "conditionTypeData": {
+          "conditionType": 58,
+          "data": []
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            153
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60050,
+    "stepid": 6005002,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            153
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [],
+    "items": []
+  },
+  {
+    "id": 60050,
+    "stepid": 6005003,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            153
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 29,
+          "data": []
+        },
+        "compareData": {
+          "compareType": 2,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60050,
+    "stepid": 6005004,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            6
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 11,
+          "data": [
+            1006
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": [
+      {
+        "cfgId": 1006,
+        "num": 1
+      }
+    ]
+  },
+  {
+    "id": 60056,
+    "stepid": 6005601,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 11,
+          "data": [
+            1006
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            80
+          ]
+        }
+      }
+    ],
+    "items": [
+      {
+        "cfgId": 1006,
+        "num": 80
+      }
+    ]
+  },
+  {
+    "id": 60056,
+    "stepid": 6005602,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            109
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60063,
+    "stepid": 6006301,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            123
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 11,
+          "data": [
+            900017
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            15
+          ]
+        }
+      }
+    ],
+    "items": [
+      {
+        "cfgId": 900017,
+        "num": 15
+      }
+    ]
+  },
+  {
+    "id": 60064,
+    "stepid": 6006401,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      },
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            153
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            108
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": 60064,
+    "stepid": 6006402,
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 11,
+          "data": [
+            1006
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            80
+          ]
+        }
+      }
+    ],
+    "items": [
+      {
+        "cfgId": 1006,
+        "num": 80
+      }
+    ]
+  }
+]

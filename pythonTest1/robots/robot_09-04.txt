@@ -1,0 +1,1 @@
+16:25:05|INFO: 'uid':100008, 'user':hs090301, 'nickName':None 

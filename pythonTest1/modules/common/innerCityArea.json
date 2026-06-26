@@ -1,0 +1,7809 @@
+[
+  {
+    "id": 1,
+    "group": 1,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [],
+    "area": [
+      {
+        "minX": 1,
+        "minY": 55,
+        "maxX": 4,
+        "maxY": 58
+      }
+    ],
+    "isOpen": true,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 0,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 2,
+    "group": 2,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [],
+    "area": [
+      {
+        "minX": 5,
+        "minY": 55,
+        "maxX": 8,
+        "maxY": 58
+      }
+    ],
+    "isOpen": true,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 0,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 3,
+    "group": 3,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [],
+    "area": [
+      {
+        "minX": 9,
+        "minY": 55,
+        "maxX": 12,
+        "maxY": 58
+      }
+    ],
+    "isOpen": true,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 0,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 4,
+    "group": 4,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 910001,
+    "unlockCond": [],
+    "area": [
+      {
+        "minX": 13,
+        "minY": 55,
+        "maxX": 16,
+        "maxY": 58
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 1006,
+        "num": 20
+      }
+    ],
+    "unlockTime": 1,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": true,
+    "IgnoreState": false
+  },
+  {
+    "id": 5,
+    "group": 5,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            4
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 17,
+        "minY": 55,
+        "maxX": 20,
+        "maxY": 58
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      5,
+      41001001,
+      0
+    ],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 130002,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 6,
+    "group": 6,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 21,
+        "minY": 55,
+        "maxX": 24,
+        "maxY": 58
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 6
+      }
+    ],
+    "unlockTime": 60,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 7,
+    "group": 7,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 25,
+        "minY": 55,
+        "maxX": 28,
+        "maxY": 58
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 9
+      }
+    ],
+    "unlockTime": 600,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 8,
+    "group": 8,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 29,
+        "minY": 55,
+        "maxX": 32,
+        "maxY": 58
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 10
+      },
+      {
+        "cfgId": 10060103,
+        "num": 9
+      }
+    ],
+    "unlockTime": 1320,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 9,
+    "group": 9,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            5
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 33,
+        "minY": 55,
+        "maxX": 36,
+        "maxY": 58
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 15
+      },
+      {
+        "cfgId": 10060207,
+        "num": 25
+      }
+    ],
+    "unlockTime": 2160,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 10,
+    "group": 10,
+    "groupJump": 100083,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 37,
+        "minY": 55,
+        "maxX": 40,
+        "maxY": 58
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 25
+      },
+      {
+        "cfgId": 10060209,
+        "num": 20
+      }
+    ],
+    "unlockTime": 9180,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 11,
+    "group": 11,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [],
+    "area": [
+      {
+        "minX": 1,
+        "minY": 51,
+        "maxX": 4,
+        "maxY": 54
+      }
+    ],
+    "isOpen": true,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 0,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 12,
+    "group": 12,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 910001,
+    "unlockCond": [],
+    "area": [
+      {
+        "minX": 5,
+        "minY": 51,
+        "maxX": 8,
+        "maxY": 54
+      }
+    ],
+    "isOpen": true,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 0,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 13,
+    "group": 13,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [],
+    "area": [
+      {
+        "minX": 9,
+        "minY": 51,
+        "maxX": 12,
+        "maxY": 54
+      }
+    ],
+    "isOpen": true,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 0,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 14,
+    "group": 14,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            4
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 13,
+        "minY": 51,
+        "maxX": 16,
+        "maxY": 54
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 1006,
+        "num": 100
+      }
+    ],
+    "unlockTime": 5,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 15,
+    "group": 15,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 910001,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            4
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 17,
+        "minY": 51,
+        "maxX": 20,
+        "maxY": 54
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310228,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 1006,
+        "num": 150
+      }
+    ],
+    "unlockTime": 10,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 16,
+    "group": 16,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 21,
+        "minY": 51,
+        "maxX": 24,
+        "maxY": 54
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 9
+      }
+    ],
+    "unlockTime": 120,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 17,
+    "group": 17,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 950003,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 25,
+        "minY": 51,
+        "maxX": 28,
+        "maxY": 54
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 12
+      }
+    ],
+    "unlockTime": 540,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 18,
+    "group": 18,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 950005,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 29,
+        "minY": 51,
+        "maxX": 32,
+        "maxY": 54
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 10
+      },
+      {
+        "cfgId": 10060103,
+        "num": 12
+      }
+    ],
+    "unlockTime": 1140,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 19,
+    "group": 19,
+    "groupJump": 100083,
+    "unlockArea": [],
+    "areaJump": 100083,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            5
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 33,
+        "minY": 51,
+        "maxX": 36,
+        "maxY": 54
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 15
+      },
+      {
+        "cfgId": 10060207,
+        "num": 25
+      }
+    ],
+    "unlockTime": 2160,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 20,
+    "group": 20,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 37,
+        "minY": 51,
+        "maxX": 40,
+        "maxY": 54
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 25
+      },
+      {
+        "cfgId": 10060209,
+        "num": 20
+      }
+    ],
+    "unlockTime": 7740,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 21,
+    "group": 21,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            4
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 1,
+        "minY": 47,
+        "maxX": 4,
+        "maxY": 50
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 1006,
+        "num": 500
+      }
+    ],
+    "unlockTime": 180,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 22,
+    "group": 22,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 910001,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            4
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 5,
+        "minY": 47,
+        "maxX": 8,
+        "maxY": 50
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      5,
+      41001008,
+      0
+    ],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 130035,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 23,
+    "group": 23,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            4
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 9,
+        "minY": 47,
+        "maxX": 12,
+        "maxY": 50
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      2,
+      2,
+      189
+    ],
+    "eventDelay": 0,
+    "modelName": 310326,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 24,
+    "group": 24,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            4
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 13,
+        "minY": 47,
+        "maxX": 16,
+        "maxY": 50
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 1006,
+        "num": 500
+      }
+    ],
+    "unlockTime": 180,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 25,
+    "group": 25,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            4
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 17,
+        "minY": 47,
+        "maxX": 20,
+        "maxY": 50
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      2,
+      2,
+      189
+    ],
+    "eventDelay": 0,
+    "modelName": 310326,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 26,
+    "group": 26,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 950009,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 21,
+        "minY": 47,
+        "maxX": 24,
+        "maxY": 50
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 9
+      }
+    ],
+    "unlockTime": 120,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 27,
+    "group": 27,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 25,
+        "minY": 47,
+        "maxX": 28,
+        "maxY": 50
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 15
+      }
+    ],
+    "unlockTime": 780,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 28,
+    "group": 28,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 910001,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 29,
+        "minY": 47,
+        "maxX": 32,
+        "maxY": 50
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      2,
+      2,
+      189
+    ],
+    "eventDelay": 0,
+    "modelName": 310325,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 29,
+    "group": 29,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            5
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 33,
+        "minY": 47,
+        "maxX": 36,
+        "maxY": 50
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 15
+      },
+      {
+        "cfgId": 10060207,
+        "num": 25
+      }
+    ],
+    "unlockTime": 2160,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 30,
+    "group": 30,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 37,
+        "minY": 47,
+        "maxX": 40,
+        "maxY": 50
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310228,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 25
+      },
+      {
+        "cfgId": 10060209,
+        "num": 20
+      }
+    ],
+    "unlockTime": 7740,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 31,
+    "group": 31,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            9
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 41,
+        "minY": 47,
+        "maxX": 44,
+        "maxY": 50
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 20
+      },
+      {
+        "cfgId": 204001,
+        "num": 2
+      },
+      {
+        "cfgId": 204101,
+        "num": 2
+      }
+    ],
+    "unlockTime": 14580,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 32,
+    "group": 32,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 950010,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 1,
+        "minY": 43,
+        "maxX": 4,
+        "maxY": 46
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 9
+      },
+      {
+        "cfgId": 10060102,
+        "num": 3
+      }
+    ],
+    "unlockTime": 180,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 33,
+    "group": 33,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 5,
+        "minY": 43,
+        "maxX": 8,
+        "maxY": 46
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 12
+      },
+      {
+        "cfgId": 10060102,
+        "num": 3
+      }
+    ],
+    "unlockTime": 300,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 34,
+    "group": 34,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 9,
+        "minY": 43,
+        "maxX": 12,
+        "maxY": 46
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      5,
+      41001002,
+      0
+    ],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 130003,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 35,
+    "group": 35,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 13,
+        "minY": 43,
+        "maxX": 16,
+        "maxY": 46
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 12
+      },
+      {
+        "cfgId": 10060102,
+        "num": 3
+      }
+    ],
+    "unlockTime": 420,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 36,
+    "group": 36,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 17,
+        "minY": 43,
+        "maxX": 20,
+        "maxY": 46
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 15
+      },
+      {
+        "cfgId": 10060102,
+        "num": 3
+      }
+    ],
+    "unlockTime": 900,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 37,
+    "group": 37,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 21,
+        "minY": 43,
+        "maxX": 24,
+        "maxY": 46
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      2,
+      2,
+      189
+    ],
+    "eventDelay": 0,
+    "modelName": 310325,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 38,
+    "group": 38,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 25,
+        "minY": 43,
+        "maxX": 28,
+        "maxY": 46
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 20
+      }
+    ],
+    "unlockTime": 960,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 39,
+    "group": 39,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 29,
+        "minY": 43,
+        "maxX": 32,
+        "maxY": 46
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 10
+      },
+      {
+        "cfgId": 10060103,
+        "num": 18
+      }
+    ],
+    "unlockTime": 1620,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 40,
+    "group": 40,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            5
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 33,
+        "minY": 43,
+        "maxX": 36,
+        "maxY": 46
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 15
+      },
+      {
+        "cfgId": 10060207,
+        "num": 25
+      }
+    ],
+    "unlockTime": 2400,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 41,
+    "group": 41,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 910001,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 37,
+        "minY": 43,
+        "maxX": 40,
+        "maxY": 46
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 25
+      },
+      {
+        "cfgId": 10060209,
+        "num": 20
+      }
+    ],
+    "unlockTime": 8700,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 42,
+    "group": 42,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            9
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 41,
+        "minY": 43,
+        "maxX": 44,
+        "maxY": 46
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 22
+      },
+      {
+        "cfgId": 204001,
+        "num": 3
+      },
+      {
+        "cfgId": 204101,
+        "num": 3
+      }
+    ],
+    "unlockTime": 12600,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 43,
+    "group": 43,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 9,
+        "minY": 39,
+        "maxX": 12,
+        "maxY": 42
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 15
+      }
+    ],
+    "unlockTime": 1020,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 44,
+    "group": 44,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 13,
+        "minY": 39,
+        "maxX": 16,
+        "maxY": 42
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      2,
+      2,
+      189
+    ],
+    "eventDelay": 0,
+    "modelName": 310325,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 45,
+    "group": 45,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 17,
+        "minY": 39,
+        "maxX": 20,
+        "maxY": 42
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      5,
+      41001003,
+      0
+    ],
+    "eventDelay": 0,
+    "modelName": 310228,
+    "jump": 130004,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 46,
+    "group": 46,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 910001,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 21,
+        "minY": 39,
+        "maxX": 24,
+        "maxY": 42
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 20
+      }
+    ],
+    "unlockTime": 1920,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 47,
+    "group": 47,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 25,
+        "minY": 39,
+        "maxX": 28,
+        "maxY": 42
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 18
+      }
+    ],
+    "unlockTime": 1080,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 48,
+    "group": 48,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 29,
+        "minY": 39,
+        "maxX": 32,
+        "maxY": 42
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 20
+      },
+      {
+        "cfgId": 10060103,
+        "num": 22
+      }
+    ],
+    "unlockTime": 1620,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 49,
+    "group": 49,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            5
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 33,
+        "minY": 39,
+        "maxX": 36,
+        "maxY": 42
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 20
+      },
+      {
+        "cfgId": 10060207,
+        "num": 30
+      }
+    ],
+    "unlockTime": 2160,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 50,
+    "group": 50,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 910001,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 37,
+        "minY": 39,
+        "maxX": 40,
+        "maxY": 42
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      2,
+      2,
+      190
+    ],
+    "eventDelay": 0,
+    "modelName": 310327,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 51,
+    "group": 51,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            9
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 41,
+        "minY": 39,
+        "maxX": 44,
+        "maxY": 42
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310228,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 24
+      },
+      {
+        "cfgId": 204001,
+        "num": 4
+      },
+      {
+        "cfgId": 204101,
+        "num": 4
+      }
+    ],
+    "unlockTime": 14580,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 52,
+    "group": 52,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            11
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 45,
+        "minY": 39,
+        "maxX": 48,
+        "maxY": 42
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060211,
+        "num": 30
+      },
+      {
+        "cfgId": 204101,
+        "num": 10
+      },
+      {
+        "cfgId": 204201,
+        "num": 10
+      }
+    ],
+    "unlockTime": 30120,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 53,
+    "group": 53,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            13
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 49,
+        "minY": 39,
+        "maxX": 52,
+        "maxY": 42
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060212,
+        "num": 30
+      },
+      {
+        "cfgId": 204001,
+        "num": 20
+      },
+      {
+        "cfgId": 204201,
+        "num": 20
+      }
+    ],
+    "unlockTime": 30120,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 54,
+    "group": 54,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            15
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 53,
+        "minY": 39,
+        "maxX": 56,
+        "maxY": 42
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060207,
+        "num": 50
+      },
+      {
+        "cfgId": 10060210,
+        "num": 50
+      },
+      {
+        "cfgId": 204001,
+        "num": 40
+      }
+    ],
+    "unlockTime": 155520,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 55,
+    "group": 55,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            17
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 57,
+        "minY": 39,
+        "maxX": 60,
+        "maxY": 42
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060209,
+        "num": 66
+      },
+      {
+        "cfgId": 10060211,
+        "num": 32
+      },
+      {
+        "cfgId": 204101,
+        "num": 80
+      }
+    ],
+    "unlockTime": 272160,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 56,
+    "group": 56,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 9,
+        "minY": 35,
+        "maxX": 12,
+        "maxY": 38
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 10
+      },
+      {
+        "cfgId": 10060104,
+        "num": 12
+      }
+    ],
+    "unlockTime": 1440,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 57,
+    "group": 57,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 13,
+        "minY": 35,
+        "maxX": 16,
+        "maxY": 38
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 15
+      },
+      {
+        "cfgId": 10060104,
+        "num": 15
+      }
+    ],
+    "unlockTime": 1680,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 58,
+    "group": 58,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 17,
+        "minY": 35,
+        "maxX": 20,
+        "maxY": 38
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 15
+      },
+      {
+        "cfgId": 10060104,
+        "num": 18
+      }
+    ],
+    "unlockTime": 1740,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 59,
+    "group": 59,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 21,
+        "minY": 35,
+        "maxX": 24,
+        "maxY": 38
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 15
+      },
+      {
+        "cfgId": 10060104,
+        "num": 22
+      }
+    ],
+    "unlockTime": 1800,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 60,
+    "group": 60,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 910001,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 25,
+        "minY": 35,
+        "maxX": 28,
+        "maxY": 38
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      5,
+      41001004,
+      0
+    ],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 130005,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 61,
+    "group": 61,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 910001,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 29,
+        "minY": 35,
+        "maxX": 32,
+        "maxY": 38
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 15
+      },
+      {
+        "cfgId": 10060103,
+        "num": 18
+      }
+    ],
+    "unlockTime": 2160,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 62,
+    "group": 62,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            5
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 33,
+        "minY": 35,
+        "maxX": 36,
+        "maxY": 38
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      5,
+      41001005,
+      0
+    ],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 130031,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 63,
+    "group": 63,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 37,
+        "minY": 35,
+        "maxX": 40,
+        "maxY": 38
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 25
+      },
+      {
+        "cfgId": 10060209,
+        "num": 25
+      }
+    ],
+    "unlockTime": 9720,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 64,
+    "group": 64,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 910001,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            9
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 41,
+        "minY": 35,
+        "maxX": 44,
+        "maxY": 38
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 26
+      },
+      {
+        "cfgId": 204001,
+        "num": 5
+      },
+      {
+        "cfgId": 204101,
+        "num": 5
+      }
+    ],
+    "unlockTime": 19920,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 65,
+    "group": 65,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            11
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 45,
+        "minY": 35,
+        "maxX": 48,
+        "maxY": 38
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060211,
+        "num": 32
+      },
+      {
+        "cfgId": 204101,
+        "num": 11
+      },
+      {
+        "cfgId": 204201,
+        "num": 11
+      }
+    ],
+    "unlockTime": 2280,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 66,
+    "group": 66,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            13
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 49,
+        "minY": 35,
+        "maxX": 52,
+        "maxY": 38
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060212,
+        "num": 32
+      },
+      {
+        "cfgId": 204001,
+        "num": 22
+      },
+      {
+        "cfgId": 204201,
+        "num": 22
+      }
+    ],
+    "unlockTime": 31560,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 67,
+    "group": 67,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 910001,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            15
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 53,
+        "minY": 35,
+        "maxX": 56,
+        "maxY": 38
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060207,
+        "num": 102
+      },
+      {
+        "cfgId": 10060210,
+        "num": 52
+      },
+      {
+        "cfgId": 204001,
+        "num": 45
+      }
+    ],
+    "unlockTime": 136080,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 68,
+    "group": 68,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            17
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 57,
+        "minY": 35,
+        "maxX": 60,
+        "maxY": 38
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060209,
+        "num": 70
+      },
+      {
+        "cfgId": 10060211,
+        "num": 35
+      },
+      {
+        "cfgId": 204101,
+        "num": 80
+      }
+    ],
+    "unlockTime": 252720,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 69,
+    "group": 69,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            19
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 61,
+        "minY": 35,
+        "maxX": 64,
+        "maxY": 38
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 204001,
+        "num": 104
+      },
+      {
+        "cfgId": 204101,
+        "num": 112
+      },
+      {
+        "cfgId": 204201,
+        "num": 122
+      }
+    ],
+    "unlockTime": 437400,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 70,
+    "group": 70,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            5
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 9,
+        "minY": 31,
+        "maxX": 12,
+        "maxY": 34
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 20
+      },
+      {
+        "cfgId": 10060208,
+        "num": 42
+      }
+    ],
+    "unlockTime": 3120,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 71,
+    "group": 71,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            5
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 13,
+        "minY": 31,
+        "maxX": 16,
+        "maxY": 34
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 20
+      },
+      {
+        "cfgId": 10060208,
+        "num": 44
+      }
+    ],
+    "unlockTime": 3360,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 72,
+    "group": 72,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            5
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 17,
+        "minY": 31,
+        "maxX": 20,
+        "maxY": 34
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 20
+      },
+      {
+        "cfgId": 10060208,
+        "num": 46
+      }
+    ],
+    "unlockTime": 3360,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 73,
+    "group": 73,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            5
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 21,
+        "minY": 31,
+        "maxX": 24,
+        "maxY": 34
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      2,
+      2,
+      191
+    ],
+    "eventDelay": 0,
+    "modelName": 310327,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 74,
+    "group": 74,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            5
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 25,
+        "minY": 31,
+        "maxX": 28,
+        "maxY": 34
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 20
+      },
+      {
+        "cfgId": 10060208,
+        "num": 55
+      }
+    ],
+    "unlockTime": 3840,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 75,
+    "group": 75,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            5
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 29,
+        "minY": 31,
+        "maxX": 32,
+        "maxY": 34
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 20
+      },
+      {
+        "cfgId": 10060208,
+        "num": 60
+      }
+    ],
+    "unlockTime": 4860,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 76,
+    "group": 76,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            5
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 33,
+        "minY": 31,
+        "maxX": 36,
+        "maxY": 34
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 20
+      },
+      {
+        "cfgId": 10060208,
+        "num": 48
+      }
+    ],
+    "unlockTime": 2400,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 77,
+    "group": 77,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 910001,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 37,
+        "minY": 31,
+        "maxX": 40,
+        "maxY": 34
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 25
+      },
+      {
+        "cfgId": 10060209,
+        "num": 25
+      }
+    ],
+    "unlockTime": 9720,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 78,
+    "group": 78,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            9
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 41,
+        "minY": 31,
+        "maxX": 44,
+        "maxY": 34
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 28
+      },
+      {
+        "cfgId": 204001,
+        "num": 6
+      },
+      {
+        "cfgId": 204101,
+        "num": 6
+      }
+    ],
+    "unlockTime": 20400,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 79,
+    "group": 79,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            11
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 45,
+        "minY": 31,
+        "maxX": 48,
+        "maxY": 34
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      2,
+      2,
+      191
+    ],
+    "eventDelay": 0,
+    "modelName": 310327,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 80,
+    "group": 80,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            13
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 49,
+        "minY": 31,
+        "maxX": 52,
+        "maxY": 34
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060212,
+        "num": 34
+      },
+      {
+        "cfgId": 204001,
+        "num": 24
+      },
+      {
+        "cfgId": 204201,
+        "num": 24
+      }
+    ],
+    "unlockTime": 39840,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 81,
+    "group": 81,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            15
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 53,
+        "minY": 31,
+        "maxX": 56,
+        "maxY": 34
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060207,
+        "num": 105
+      },
+      {
+        "cfgId": 10060208,
+        "num": 80
+      },
+      {
+        "cfgId": 204001,
+        "num": 48
+      }
+    ],
+    "unlockTime": 151620,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 82,
+    "group": 82,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 910001,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            17
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 57,
+        "minY": 31,
+        "maxX": 60,
+        "maxY": 34
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060209,
+        "num": 70
+      },
+      {
+        "cfgId": 10060212,
+        "num": 42
+      },
+      {
+        "cfgId": 204101,
+        "num": 80
+      }
+    ],
+    "unlockTime": 291600,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 83,
+    "group": 83,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 910001,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            19
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 61,
+        "minY": 31,
+        "maxX": 64,
+        "maxY": 34
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 204001,
+        "num": 140
+      },
+      {
+        "cfgId": 204101,
+        "num": 140
+      },
+      {
+        "cfgId": 204201,
+        "num": 140
+      }
+    ],
+    "unlockTime": 510300,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 84,
+    "group": 84,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            21
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 65,
+        "minY": 31,
+        "maxX": 68,
+        "maxY": 34
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060207,
+        "num": 400
+      },
+      {
+        "cfgId": 204101,
+        "num": 204
+      },
+      {
+        "cfgId": 204201,
+        "num": 204
+      }
+    ],
+    "unlockTime": 913680,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 85,
+    "group": 85,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 21,
+        "minY": 27,
+        "maxX": 24,
+        "maxY": 30
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 25
+      },
+      {
+        "cfgId": 10060209,
+        "num": 30
+      }
+    ],
+    "unlockTime": 9180,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 86,
+    "group": 86,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 25,
+        "minY": 27,
+        "maxX": 28,
+        "maxY": 30
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060102,
+        "num": 25
+      },
+      {
+        "cfgId": 10060209,
+        "num": 30
+      }
+    ],
+    "unlockTime": 9720,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 87,
+    "group": 87,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 29,
+        "minY": 27,
+        "maxX": 32,
+        "maxY": 30
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310228,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 25
+      },
+      {
+        "cfgId": 10060209,
+        "num": 30
+      }
+    ],
+    "unlockTime": 10680,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 88,
+    "group": 88,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 33,
+        "minY": 27,
+        "maxX": 36,
+        "maxY": 30
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      5,
+      41001006,
+      0
+    ],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 130032,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 89,
+    "group": 89,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 37,
+        "minY": 27,
+        "maxX": 40,
+        "maxY": 30
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060101,
+        "num": 25
+      },
+      {
+        "cfgId": 10060209,
+        "num": 25
+      }
+    ],
+    "unlockTime": 9900,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 90,
+    "group": 90,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            9
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 41,
+        "minY": 27,
+        "maxX": 44,
+        "maxY": 30
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      5,
+      41001007,
+      0
+    ],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 130033,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 91,
+    "group": 91,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            11
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 45,
+        "minY": 27,
+        "maxX": 48,
+        "maxY": 30
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060211,
+        "num": 38
+      },
+      {
+        "cfgId": 204101,
+        "num": 13
+      },
+      {
+        "cfgId": 204201,
+        "num": 13
+      }
+    ],
+    "unlockTime": 31080,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 92,
+    "group": 92,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            13
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 49,
+        "minY": 27,
+        "maxX": 52,
+        "maxY": 30
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060212,
+        "num": 36
+      },
+      {
+        "cfgId": 204001,
+        "num": 26
+      },
+      {
+        "cfgId": 204201,
+        "num": 26
+      }
+    ],
+    "unlockTime": 46140,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 93,
+    "group": 93,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            15
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 53,
+        "minY": 27,
+        "maxX": 56,
+        "maxY": 30
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      2,
+      2,
+      192
+    ],
+    "eventDelay": 0,
+    "modelName": 310327,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 94,
+    "group": 94,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            17
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 57,
+        "minY": 27,
+        "maxX": 60,
+        "maxY": 30
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 70
+      },
+      {
+        "cfgId": 10060212,
+        "num": 42
+      },
+      {
+        "cfgId": 204101,
+        "num": 80
+      }
+    ],
+    "unlockTime": 388800,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 95,
+    "group": 95,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            19
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 61,
+        "minY": 27,
+        "maxX": 64,
+        "maxY": 30
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060207,
+        "num": 205
+      },
+      {
+        "cfgId": 204101,
+        "num": 140
+      },
+      {
+        "cfgId": 204201,
+        "num": 140
+      }
+    ],
+    "unlockTime": 46140,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 96,
+    "group": 96,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            21
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 65,
+        "minY": 27,
+        "maxX": 68,
+        "maxY": 30
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 204001,
+        "num": 128
+      },
+      {
+        "cfgId": 204101,
+        "num": 168
+      },
+      {
+        "cfgId": 204201,
+        "num": 168
+      }
+    ],
+    "unlockTime": 801900,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 97,
+    "group": 97,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            9
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 21,
+        "minY": 23,
+        "maxX": 24,
+        "maxY": 26
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310228,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 30
+      },
+      {
+        "cfgId": 204001,
+        "num": 7
+      },
+      {
+        "cfgId": 204101,
+        "num": 7
+      }
+    ],
+    "unlockTime": 23280,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 98,
+    "group": 98,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            9
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 25,
+        "minY": 23,
+        "maxX": 28,
+        "maxY": 26
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 32
+      },
+      {
+        "cfgId": 204001,
+        "num": 8
+      },
+      {
+        "cfgId": 204101,
+        "num": 8
+      }
+    ],
+    "unlockTime": 23520,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 99,
+    "group": 99,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            9
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 29,
+        "minY": 23,
+        "maxX": 32,
+        "maxY": 26
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 34
+      },
+      {
+        "cfgId": 204001,
+        "num": 9
+      },
+      {
+        "cfgId": 204101,
+        "num": 9
+      }
+    ],
+    "unlockTime": 23520,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 100,
+    "group": 100,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            9
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 33,
+        "minY": 23,
+        "maxX": 36,
+        "maxY": 26
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 36
+      },
+      {
+        "cfgId": 204001,
+        "num": 10
+      },
+      {
+        "cfgId": 204101,
+        "num": 10
+      }
+    ],
+    "unlockTime": 23280,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 101,
+    "group": 101,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            9
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 37,
+        "minY": 23,
+        "maxX": 40,
+        "maxY": 26
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 38
+      },
+      {
+        "cfgId": 204001,
+        "num": 11
+      },
+      {
+        "cfgId": 204101,
+        "num": 11
+      }
+    ],
+    "unlockTime": 24780,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 102,
+    "group": 102,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            9
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 41,
+        "minY": 23,
+        "maxX": 44,
+        "maxY": 26
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      2,
+      2,
+      193
+    ],
+    "eventDelay": 0,
+    "modelName": 310325,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 103,
+    "group": 103,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            11
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 45,
+        "minY": 23,
+        "maxX": 48,
+        "maxY": 26
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060211,
+        "num": 38
+      },
+      {
+        "cfgId": 204101,
+        "num": 14
+      },
+      {
+        "cfgId": 204201,
+        "num": 14
+      }
+    ],
+    "unlockTime": 36900,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 104,
+    "group": 104,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            13
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 49,
+        "minY": 23,
+        "maxX": 52,
+        "maxY": 26
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310228,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060212,
+        "num": 38
+      },
+      {
+        "cfgId": 204001,
+        "num": 28
+      },
+      {
+        "cfgId": 204201,
+        "num": 28
+      }
+    ],
+    "unlockTime": 51000,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 105,
+    "group": 105,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            15
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 53,
+        "minY": 23,
+        "maxX": 56,
+        "maxY": 26
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060207,
+        "num": 120
+      },
+      {
+        "cfgId": 10060210,
+        "num": 60
+      },
+      {
+        "cfgId": 204001,
+        "num": 55
+      }
+    ],
+    "unlockTime": 194400,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 106,
+    "group": 106,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            17
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 57,
+        "minY": 23,
+        "maxX": 60,
+        "maxY": 26
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060211,
+        "num": 70
+      },
+      {
+        "cfgId": 10060212,
+        "num": 45
+      },
+      {
+        "cfgId": 204101,
+        "num": 80
+      }
+    ],
+    "unlockTime": 303720,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 107,
+    "group": 107,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            19
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 61,
+        "minY": 23,
+        "maxX": 64,
+        "maxY": 26
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060209,
+        "num": 104
+      },
+      {
+        "cfgId": 204101,
+        "num": 145
+      },
+      {
+        "cfgId": 204201,
+        "num": 146
+      }
+    ],
+    "unlockTime": 4398300,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 108,
+    "group": 108,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            21
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 65,
+        "minY": 23,
+        "maxX": 68,
+        "maxY": 26
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060208,
+        "num": 204
+      },
+      {
+        "cfgId": 204101,
+        "num": 216
+      },
+      {
+        "cfgId": 204201,
+        "num": 216
+      }
+    ],
+    "unlockTime": 816480,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 109,
+    "group": 109,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            11
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 29,
+        "minY": 19,
+        "maxX": 32,
+        "maxY": 22
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060211,
+        "num": 40
+      },
+      {
+        "cfgId": 204101,
+        "num": 14
+      },
+      {
+        "cfgId": 204201,
+        "num": 14
+      }
+    ],
+    "unlockTime": 36900,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 110,
+    "group": 110,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            11
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 33,
+        "minY": 19,
+        "maxX": 36,
+        "maxY": 22
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310228,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060211,
+        "num": 42
+      },
+      {
+        "cfgId": 204101,
+        "num": 15
+      },
+      {
+        "cfgId": 204201,
+        "num": 15
+      }
+    ],
+    "unlockTime": 37860,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 111,
+    "group": 111,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            11
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 37,
+        "minY": 19,
+        "maxX": 40,
+        "maxY": 22
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060211,
+        "num": 44
+      },
+      {
+        "cfgId": 204101,
+        "num": 16
+      },
+      {
+        "cfgId": 204201,
+        "num": 16
+      }
+    ],
+    "unlockTime": 38880,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 112,
+    "group": 112,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            11
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 41,
+        "minY": 19,
+        "maxX": 44,
+        "maxY": 22
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060211,
+        "num": 46
+      },
+      {
+        "cfgId": 204101,
+        "num": 17
+      },
+      {
+        "cfgId": 204201,
+        "num": 17
+      }
+    ],
+    "unlockTime": 44220,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 113,
+    "group": 113,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            11
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 45,
+        "minY": 19,
+        "maxX": 48,
+        "maxY": 22
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060211,
+        "num": 36
+      },
+      {
+        "cfgId": 204101,
+        "num": 12
+      },
+      {
+        "cfgId": 204201,
+        "num": 12
+      }
+    ],
+    "unlockTime": 44460,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 114,
+    "group": 114,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            13
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 49,
+        "minY": 19,
+        "maxX": 52,
+        "maxY": 22
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060212,
+        "num": 40
+      },
+      {
+        "cfgId": 204001,
+        "num": 30
+      },
+      {
+        "cfgId": 204201,
+        "num": 30
+      }
+    ],
+    "unlockTime": 51000,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 115,
+    "group": 115,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            15
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 53,
+        "minY": 19,
+        "maxX": 56,
+        "maxY": 22
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060207,
+        "num": 120
+      },
+      {
+        "cfgId": 10060211,
+        "num": 45
+      },
+      {
+        "cfgId": 204001,
+        "num": 60
+      }
+    ],
+    "unlockTime": 155520,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 116,
+    "group": 116,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            17
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 57,
+        "minY": 19,
+        "maxX": 60,
+        "maxY": 22
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060211,
+        "num": 50
+      },
+      {
+        "cfgId": 10060212,
+        "num": 45
+      },
+      {
+        "cfgId": 204101,
+        "num": 80
+      }
+    ],
+    "unlockTime": 170100,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 117,
+    "group": 117,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            19
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 61,
+        "minY": 19,
+        "maxX": 64,
+        "maxY": 22
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      2,
+      2,
+      194
+    ],
+    "eventDelay": 0,
+    "modelName": 310325,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 118,
+    "group": 118,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            21
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 65,
+        "minY": 19,
+        "maxX": 68,
+        "maxY": 22
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060209,
+        "num": 156
+      },
+      {
+        "cfgId": 204001,
+        "num": 220
+      },
+      {
+        "cfgId": 204201,
+        "num": 225
+      }
+    ],
+    "unlockTime": 809160,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 119,
+    "group": 119,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            13
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 33,
+        "minY": 15,
+        "maxX": 36,
+        "maxY": 18
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060212,
+        "num": 42
+      },
+      {
+        "cfgId": 204001,
+        "num": 30
+      },
+      {
+        "cfgId": 204201,
+        "num": 30
+      }
+    ],
+    "unlockTime": 77760,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 120,
+    "group": 120,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            13
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 37,
+        "minY": 15,
+        "maxX": 40,
+        "maxY": 18
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310228,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060212,
+        "num": 44
+      },
+      {
+        "cfgId": 204001,
+        "num": 32
+      },
+      {
+        "cfgId": 204201,
+        "num": 32
+      }
+    ],
+    "unlockTime": 77760,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 121,
+    "group": 121,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            13
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 41,
+        "minY": 15,
+        "maxX": 44,
+        "maxY": 18
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060212,
+        "num": 46
+      },
+      {
+        "cfgId": 204001,
+        "num": 34
+      },
+      {
+        "cfgId": 204201,
+        "num": 34
+      }
+    ],
+    "unlockTime": 77760,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 122,
+    "group": 122,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            13
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 45,
+        "minY": 15,
+        "maxX": 48,
+        "maxY": 18
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      2,
+      2,
+      195
+    ],
+    "eventDelay": 0,
+    "modelName": 310330,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 123,
+    "group": 123,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            13
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 49,
+        "minY": 15,
+        "maxX": 52,
+        "maxY": 18
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060212,
+        "num": 48
+      },
+      {
+        "cfgId": 204001,
+        "num": 36
+      },
+      {
+        "cfgId": 204201,
+        "num": 36
+      }
+    ],
+    "unlockTime": 89880,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 124,
+    "group": 124,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            15
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 53,
+        "minY": 15,
+        "maxX": 56,
+        "maxY": 18
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060207,
+        "num": 120
+      },
+      {
+        "cfgId": 10060212,
+        "num": 52
+      },
+      {
+        "cfgId": 204001,
+        "num": 70
+      }
+    ],
+    "unlockTime": 167640,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 125,
+    "group": 125,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            17
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 57,
+        "minY": 15,
+        "maxX": 60,
+        "maxY": 18
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310228,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060211,
+        "num": 52
+      },
+      {
+        "cfgId": 10060212,
+        "num": 53
+      },
+      {
+        "cfgId": 204101,
+        "num": 80
+      }
+    ],
+    "unlockTime": 329460,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 126,
+    "group": 126,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            19
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 61,
+        "minY": 15,
+        "maxX": 64,
+        "maxY": 18
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060207,
+        "num": 242
+      },
+      {
+        "cfgId": 204101,
+        "num": 165
+      },
+      {
+        "cfgId": 204201,
+        "num": 165
+      }
+    ],
+    "unlockTime": 461700,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 127,
+    "group": 127,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            21
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 65,
+        "minY": 15,
+        "maxX": 68,
+        "maxY": 18
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 150
+      },
+      {
+        "cfgId": 204001,
+        "num": 240
+      },
+      {
+        "cfgId": 204101,
+        "num": 240
+      }
+    ],
+    "unlockTime": 923400,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 128,
+    "group": 128,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            15
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 33,
+        "minY": 11,
+        "maxX": 36,
+        "maxY": 14
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060208,
+        "num": 60
+      },
+      {
+        "cfgId": 10060209,
+        "num": 42
+      },
+      {
+        "cfgId": 204001,
+        "num": 70
+      }
+    ],
+    "unlockTime": 244920,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 129,
+    "group": 129,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            15
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 37,
+        "minY": 11,
+        "maxX": 40,
+        "maxY": 14
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060209,
+        "num": 55
+      },
+      {
+        "cfgId": 10060210,
+        "num": 40
+      },
+      {
+        "cfgId": 204001,
+        "num": 72
+      }
+    ],
+    "unlockTime": 244920,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 130,
+    "group": 130,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            15
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 41,
+        "minY": 11,
+        "maxX": 44,
+        "maxY": 14
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 55
+      },
+      {
+        "cfgId": 10060211,
+        "num": 40
+      },
+      {
+        "cfgId": 204001,
+        "num": 74
+      }
+    ],
+    "unlockTime": 244920,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 131,
+    "group": 131,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            15
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 45,
+        "minY": 11,
+        "maxX": 48,
+        "maxY": 14
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060209,
+        "num": 55
+      },
+      {
+        "cfgId": 10060212,
+        "num": 50
+      },
+      {
+        "cfgId": 204001,
+        "num": 76
+      }
+    ],
+    "unlockTime": 244920,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 132,
+    "group": 132,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            15
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 49,
+        "minY": 11,
+        "maxX": 52,
+        "maxY": 14
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060208,
+        "num": 80
+      },
+      {
+        "cfgId": 10060212,
+        "num": 50
+      },
+      {
+        "cfgId": 204001,
+        "num": 78
+      }
+    ],
+    "unlockTime": 244920,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 133,
+    "group": 133,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            15
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 53,
+        "minY": 11,
+        "maxX": 56,
+        "maxY": 14
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310228,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060207,
+        "num": 120
+      },
+      {
+        "cfgId": 10060209,
+        "num": 80
+      },
+      {
+        "cfgId": 204001,
+        "num": 52
+      }
+    ],
+    "unlockTime": 244920,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 134,
+    "group": 134,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            17
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 57,
+        "minY": 11,
+        "maxX": 60,
+        "maxY": 14
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060211,
+        "num": 42
+      },
+      {
+        "cfgId": 10060212,
+        "num": 50
+      },
+      {
+        "cfgId": 204101,
+        "num": 80
+      }
+    ],
+    "unlockTime": 359640,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 135,
+    "group": 135,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            19
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 61,
+        "minY": 11,
+        "maxX": 64,
+        "maxY": 14
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 60
+      },
+      {
+        "cfgId": 204101,
+        "num": 170
+      },
+      {
+        "cfgId": 204201,
+        "num": 170
+      }
+    ],
+    "unlockTime": 461700,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 136,
+    "group": 136,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            21
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 65,
+        "minY": 11,
+        "maxX": 68,
+        "maxY": 14
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060211,
+        "num": 135
+      },
+      {
+        "cfgId": 204101,
+        "num": 256
+      },
+      {
+        "cfgId": 204201,
+        "num": 256
+      }
+    ],
+    "unlockTime": 801900,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 137,
+    "group": 137,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            17
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 33,
+        "minY": 7,
+        "maxX": 36,
+        "maxY": 10
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310228,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060211,
+        "num": 43
+      },
+      {
+        "cfgId": 10060212,
+        "num": 50
+      },
+      {
+        "cfgId": 204101,
+        "num": 80
+      }
+    ],
+    "unlockTime": 349920,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 138,
+    "group": 138,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            17
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 37,
+        "minY": 7,
+        "maxX": 40,
+        "maxY": 10
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 32
+      },
+      {
+        "cfgId": 10060212,
+        "num": 50
+      },
+      {
+        "cfgId": 204101,
+        "num": 80
+      }
+    ],
+    "unlockTime": 349920,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 139,
+    "group": 139,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            17
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 41,
+        "minY": 7,
+        "maxX": 44,
+        "maxY": 10
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      2,
+      2,
+      195
+    ],
+    "eventDelay": 0,
+    "modelName": 310330,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  },
+  {
+    "id": 140,
+    "group": 140,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            17
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 45,
+        "minY": 7,
+        "maxX": 48,
+        "maxY": 10
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 40
+      },
+      {
+        "cfgId": 10060212,
+        "num": 50
+      },
+      {
+        "cfgId": 204101,
+        "num": 80
+      }
+    ],
+    "unlockTime": 347460,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 141,
+    "group": 141,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            17
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 49,
+        "minY": 7,
+        "maxX": 52,
+        "maxY": 10
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310227,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060209,
+        "num": 72
+      },
+      {
+        "cfgId": 10060212,
+        "num": 50
+      },
+      {
+        "cfgId": 204101,
+        "num": 80
+      }
+    ],
+    "unlockTime": 347460,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 142,
+    "group": 142,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            17
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 53,
+        "minY": 7,
+        "maxX": 56,
+        "maxY": 10
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060208,
+        "num": 101
+      },
+      {
+        "cfgId": 10060211,
+        "num": 48
+      },
+      {
+        "cfgId": 10060212,
+        "num": 50
+      },
+      {
+        "cfgId": 204101,
+        "num": 80
+      }
+    ],
+    "unlockTime": 349920,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 143,
+    "group": 143,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            17
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 57,
+        "minY": 7,
+        "maxX": 60,
+        "maxY": 10
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 35
+      },
+      {
+        "cfgId": 10060212,
+        "num": 50
+      },
+      {
+        "cfgId": 204101,
+        "num": 80
+      }
+    ],
+    "unlockTime": 349920,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 144,
+    "group": 144,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            19
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 61,
+        "minY": 7,
+        "maxX": 64,
+        "maxY": 10
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310229,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060212,
+        "num": 52
+      },
+      {
+        "cfgId": 204101,
+        "num": 175
+      },
+      {
+        "cfgId": 204201,
+        "num": 175
+      }
+    ],
+    "unlockTime": 461700,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 145,
+    "group": 145,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            21
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 65,
+        "minY": 7,
+        "maxX": 68,
+        "maxY": 10
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060212,
+        "num": 75
+      },
+      {
+        "cfgId": 204101,
+        "num": 260
+      },
+      {
+        "cfgId": 204201,
+        "num": 260
+      }
+    ],
+    "unlockTime": 874800,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 146,
+    "group": 146,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            19
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 45,
+        "minY": 3,
+        "maxX": 48,
+        "maxY": 6
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310226,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 204001,
+        "num": 175
+      },
+      {
+        "cfgId": 204101,
+        "num": 175
+      }
+    ],
+    "unlockTime": 486000,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 147,
+    "group": 147,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            19
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 49,
+        "minY": 3,
+        "maxX": 52,
+        "maxY": 6
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 204001,
+        "num": 180
+      },
+      {
+        "cfgId": 204101,
+        "num": 180
+      }
+    ],
+    "unlockTime": 488400,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 148,
+    "group": 148,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            19
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 53,
+        "minY": 3,
+        "maxX": 56,
+        "maxY": 6
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310225,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 204001,
+        "num": 185
+      },
+      {
+        "cfgId": 204201,
+        "num": 185
+      }
+    ],
+    "unlockTime": 488400,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 149,
+    "group": 149,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            19
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 57,
+        "minY": 3,
+        "maxX": 60,
+        "maxY": 6
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 204001,
+        "num": 190
+      },
+      {
+        "cfgId": 204201,
+        "num": 190
+      }
+    ],
+    "unlockTime": 488400,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 150,
+    "group": 150,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            19
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 61,
+        "minY": 3,
+        "maxX": 64,
+        "maxY": 6
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [],
+    "eventDelay": 0,
+    "modelName": 310230,
+    "jump": 0,
+    "unlockCost": [
+      {
+        "cfgId": 10060210,
+        "num": 105
+      },
+      {
+        "cfgId": 204101,
+        "num": 150
+      },
+      {
+        "cfgId": 204201,
+        "num": 150
+      }
+    ],
+    "unlockTime": 729000,
+    "unlockAnime": 310603,
+    "unlockReward": 160,
+    "rewardShow": false,
+    "IgnoreState": false
+  },
+  {
+    "id": 151,
+    "group": 151,
+    "groupJump": 910001,
+    "unlockArea": [],
+    "areaJump": 0,
+    "unlockCond": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            21
+          ]
+        }
+      }
+    ],
+    "area": [
+      {
+        "minX": 65,
+        "minY": 3,
+        "maxX": 68,
+        "maxY": 6
+      }
+    ],
+    "isOpen": false,
+    "eventCond": [],
+    "eventType": [
+      2,
+      2,
+      195
+    ],
+    "eventDelay": 0,
+    "modelName": 310330,
+    "jump": 0,
+    "unlockCost": [],
+    "unlockTime": 0,
+    "unlockAnime": 0,
+    "unlockReward": 0,
+    "rewardShow": false,
+    "IgnoreState": true
+  }
+]

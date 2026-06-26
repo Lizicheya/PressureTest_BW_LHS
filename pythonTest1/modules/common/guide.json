@@ -1,0 +1,3907 @@
+[
+  {
+    "id": 10100,
+    "nextID": 60038,
+    "name": "UI_Guide_Group01_EnterGame",
+    "startCondition": [],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            10100
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [],
+    "blockFlow": 1,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 0,
+    "version": 10003,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 60001,
+    "nextID": 60002,
+    "name": "UI_Guide_Begin_FirstBuild",
+    "startCondition": [],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40102
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "opCondition": [],
+    "blockFlow": 1,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 0,
+    "version": 10003,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 60002,
+    "nextID": 60004,
+    "name": "UI_Guide_Begin_LandOpen",
+    "startCondition": [],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40103
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "opCondition": [],
+    "blockFlow": 1,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 0,
+    "version": 10003,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 60004,
+    "nextID": 60005,
+    "name": "UI_Guide_Begin_GaCha",
+    "startCondition": [],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40104
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "opCondition": [],
+    "blockFlow": 1,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 0,
+    "version": 10003,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 60005,
+    "nextID": 60006,
+    "name": "UI_Guide_Begin_MainBattle",
+    "startCondition": [],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            1001001
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [],
+    "blockFlow": 1,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 0,
+    "version": 10003,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 60006,
+    "nextID": 60007,
+    "name": "UI_Guide_Begin_Chapter_One2_Clear",
+    "startCondition": [],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40105
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "opCondition": [],
+    "blockFlow": 1,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 0,
+    "version": 10003,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 60007,
+    "nextID": 60008,
+    "name": "UI_Guide_Begin_UpgradeCenter3",
+    "startCondition": [],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40106
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "opCondition": [],
+    "blockFlow": 1,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 0,
+    "version": 10003,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 60008,
+    "nextID": 60063,
+    "name": "UI_Guide_Begin_UpgraddHero",
+    "startCondition": [],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40107
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "opCondition": [],
+    "blockFlow": 1,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 0,
+    "version": 10003,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 60009,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_T1",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            160
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 70,
+          "data": [
+            160
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.6"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60011,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_Autobattle",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            890064
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60011
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "PveBattleUI_Pve"
+      ],
+      [
+        "pveWorld02"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60013,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_BlockUnlock",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            1001008
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60013
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "PveMainUINew"
+      ],
+      [
+        "PveForest01"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60015,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_Balloon",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            110101
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60015
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.6"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60016,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_T2Unlock",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            4
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60016
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.6"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60017,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_CampUnlock",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            1002010
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            104
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.6"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60018,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_Army",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            104
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 70,
+          "data": [
+            104
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.6"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60019,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_AllianceTrain",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            990006
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60019
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "AllianceEscortMain"
+      ],
+      [
+        "cityWorld|mainWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60020,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_Decoration",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60020
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "BuildListUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60021,
+    "nextID": 60062,
+    "name": "UI_Guide_tutorial_Arena",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            300013
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      },
+      {
+        "conditionTypeData": {
+          "conditionType": 26,
+          "data": [
+            100003
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60021
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.5"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 0,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60024,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_HeroArtifact",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 9999,
+          "data": [
+            0
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60024
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "ResProduceMain"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60038,
+    "nextID": 60001,
+    "name": "UI_Guide_Begin_Worker",
+    "startCondition": [],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60038
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [],
+    "blockFlow": 1,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 0,
+    "version": 10003,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 60039,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_MileStone",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            154
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60039
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MilestoneMain"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60040,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_HeroBond",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            100304
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60040
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "HeroBondNew"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60041,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_HeroArtifact",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 9999,
+          "data": [
+            0
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60041
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.6"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60043,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_WorkArmy",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            105
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 70,
+          "data": [
+            105
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.6"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60044,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_WorkCar",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            164
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60044
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "QuickCollection"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60046,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_HeroArtifact",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 9999,
+          "data": [
+            0
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60046
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "HeroArtifactsMain"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60047,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_HeroArtifact",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 9999,
+          "data": [
+            0
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60047
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "ArtifactsConversion"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60048,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_HeroArtifact",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 9999,
+          "data": [
+            0
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60048
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60049,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_Alliance_Create",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            109
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60049
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "AllianceMain"
+      ],
+      [
+        "cityWorld|mainWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60050,
+    "nextID": 60064,
+    "name": "UI_Guide_tutorial_Explorers",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            6
+          ]
+        }
+      },
+      {
+        "conditionTypeData": {
+          "conditionType": 58,
+          "data": []
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      },
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            104
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 29,
+          "data": []
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.5"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 0,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60051,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_MainWorld",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            153
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60051
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "mainWorld"
+      ],
+      [
+        "0.6"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60052,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_MyIdleTroop",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            153
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60052
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MyIdleTroop"
+      ],
+      [
+        "mainWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60053,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_WorldSearch_Monster",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            153
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60053
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MonsterDetail"
+      ],
+      [
+        "mainWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60056,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_AllianceBuild",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            109
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.6"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60057,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_Alliance",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            100401
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60057
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "AllianceHall"
+      ],
+      [
+        "cityWorld|mainWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60058,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_AllianceHelp",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            100401
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60058
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "AllianceHelp"
+      ],
+      [
+        "cityWorld|mainWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60059,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_AllianceTechnology",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            100401
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60059
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "AllianceTechnologyMain"
+      ],
+      [
+        "cityWorld|mainWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60060,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_TowerBabel",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            106
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60060
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "TowerOfBabelMainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60061,
+    "nextID": 60050,
+    "name": "UI_Guide_tutorial_ClimbTheTower",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            990005
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60061
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.5"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 0,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60062,
+    "nextID": 60061,
+    "name": "UI_Guide_tutorial_PveStar",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            300021
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60062
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.5"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 0,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60063,
+    "nextID": 60021,
+    "name": "UI_Guide_tutorial_Fishing",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60063
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.5"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 0,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60064,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_Research",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            7
+          ]
+        }
+      },
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            153
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60064
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.5"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 0,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60065,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_HeroResonance",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            152
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60065
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.6"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60066,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_World_Rally",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            100401
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60066
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "RallyMain"
+      ],
+      [
+        "cityWorld|mainWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60067,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_Alliance_Territory",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 9999,
+          "data": [
+            0
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60067
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "AllianceBuildMain"
+      ],
+      [
+        "cityWorld|mainWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60068,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_WorldSearch_Source",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            153
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60068
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "ResDetail"
+      ],
+      [
+        "mainWorld"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60070,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_dickens",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64304
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60070
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "HeroUnlockDetail"
+      ],
+      [
+        "cityWorld|PveForest01|PveRainforest01"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60071,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_PVE_Fail",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            1001003
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60071
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "PveLost"
+      ],
+      [
+        "pveWorld|pveWorld02|pveWorld03|pveWorld04"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60072,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_MustGaCha10",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 9999,
+          "data": [
+            0
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64304
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "PveMainUINew"
+      ],
+      [
+        "PveRainforest01"
+      ],
+      [
+        "0.1"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60073,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_PVE_Hard",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            210004
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      },
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            300206
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60073
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.6"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60074,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_PVE_Master",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            211001
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      },
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            300208
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60074
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.6"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 60075,
+    "nextID": 0,
+    "name": "UI_Guide_tutorial_Manage",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            100214
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      },
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            161
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            60075
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0.6"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 1,
+    "loop": 0,
+    "type": 1,
+    "version": 10003,
+    "skipForOldPlayer": 1
+  },
+  {
+    "id": 1004,
+    "nextID": 0,
+    "name": "UISoft_Alliance_Territory",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            100401
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1004
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "AllianceBuildMainPanel"
+      ],
+      [
+        "cityWorld|mainWorld"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1007,
+    "nextID": 0,
+    "name": "UISoft_PVE_Autobattle",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            700003
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            3001
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "PveVictoryPanel"
+      ],
+      [
+        "pveWorld"
+      ],
+      [
+        "1.5"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1008,
+    "nextID": 0,
+    "name": "UISoft_PVE_Speedx2",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            700001
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1008
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "PveBattleUIPanel"
+      ],
+      [
+        "pveWorld02"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1009,
+    "nextID": 0,
+    "name": "UISoft_World_Rally",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 100,
+          "data": [
+            100401
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1009
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "RallyMainPanel"
+      ],
+      [
+        "cityWorld|mainWorld"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1010,
+    "nextID": 0,
+    "name": "UISoft_WorldSearch_Introduce",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1010
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "SearchMainPanel"
+      ],
+      [
+        "mainWorld"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1012,
+    "nextID": 0,
+    "name": "UISoft_WorldSearch_Monster",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1012
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MonsterDetailPanel"
+      ],
+      [
+        "mainWorld"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1013,
+    "nextID": 0,
+    "name": "UISoft_WorldSearch_Source",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 14,
+          "data": [
+            40217
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1013
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "ResDetailPanel"
+      ],
+      [
+        "mainWorld"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1014,
+    "nextID": 0,
+    "name": "UISoft_Build_Upgrade_lv3",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 28,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 2,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1014
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1015,
+    "nextID": 0,
+    "name": "UISoft_Build_Upgrade_lv2",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 28,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 2,
+          "data": [
+            4
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1015
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1017,
+    "nextID": 0,
+    "name": "UISoft_Build_Upgrade_Radar",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            5
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1017
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1018,
+    "nextID": 0,
+    "name": "UISoft_PVE_Fail",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            1003
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 19,
+          "data": [
+            1015
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "PveLost"
+      ],
+      [
+        "pveWorld02"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1020,
+    "nextID": 0,
+    "name": "UISoft_Arena",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 3,
+          "data": [
+            100
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      },
+      {
+        "conditionTypeData": {
+          "conditionType": 26,
+          "data": [
+            100003
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1020
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1025,
+    "nextID": 0,
+    "name": "UISoft_InnerCity_PVE",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            3
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            4
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            3
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "PveBattlePrepare"
+      ],
+      [
+        "pveWorld02"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1026,
+    "nextID": 0,
+    "name": "UISoft_InnerCity_Event5",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 23,
+          "data": [
+            203
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            5
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MontageUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1027,
+    "nextID": 0,
+    "name": "UISoft_InnerCity_Event6",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            5
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            6
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MarchHeroEquipment"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1028,
+    "nextID": 0,
+    "name": "UISoft_InnerCity_Event7",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            6
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            7
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MarchHeroEquipment"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1029,
+    "nextID": 0,
+    "name": "UISoft_InnerCity_Event8",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            7
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1029
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1032,
+    "nextID": 0,
+    "name": "UISoft_Lord_Card01",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 31,
+          "data": [
+            1
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            20
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1032
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "LordTalentMainUI"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1033,
+    "nextID": 0,
+    "name": "UISoft_Lord_Card02",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 31,
+          "data": [
+            2
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            20
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1033
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "LordTalentMainUI"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1036,
+    "nextID": 0,
+    "name": "UISoft_InnerCity_Rogue",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            19
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1036
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1037,
+    "nextID": 0,
+    "name": "UISoft_InnerCity_RogueSkill",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 37,
+          "data": [
+            0
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            1
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1037
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "RogueMain"
+      ],
+      [
+        "cityWorld|mainWorld"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1038,
+    "nextID": 0,
+    "name": "UISoft_InnerCity_Fortune",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            25
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 4,
+          "data": [
+            1038
+          ]
+        },
+        "compareData": {
+          "compareType": 0,
+          "data": [
+            0
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MainUI"
+      ],
+      [
+        "cityWorld|mainWorld"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  },
+  {
+    "id": 1039,
+    "nextID": 0,
+    "name": "UISoft_InnerCity_Event9",
+    "startCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            8
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "completeCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 101,
+          "data": [
+            9
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            2
+          ]
+        }
+      }
+    ],
+    "opCondition": [
+      [
+        "MontageUI"
+      ],
+      [
+        "cityWorld"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "blockFlow": 0,
+    "autoStart": 0,
+    "loop": 0,
+    "type": 0,
+    "version": 10000,
+    "skipForOldPlayer": 0
+  }
+]

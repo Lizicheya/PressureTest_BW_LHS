@@ -1,0 +1,15 @@
+{
+    "host": "10.0.0.142",
+    "port": 8007,
+    "users": 100,
+    "spawn_rate": 10,
+    "run_time": "60s",
+    "task_preset": "normal",
+    "connection_timeout": 30,
+    "max_connections": 10,
+    "reconnect_delay": 1,
+    "log_level": "INFO",
+    "log_file": null,
+    "report_file": "pressure_report.json",
+    "generate_report": true
+}

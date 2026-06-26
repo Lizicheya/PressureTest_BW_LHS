@@ -1,0 +1,2114 @@
+[
+  {
+    "id": 64102,
+    "quality": 4,
+    "professionType": 2,
+    "campType": 1,
+    "exchange": [
+      {
+        "cfgId": 6410201,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 1,
+    "weight": 10001,
+    "icon": "hero_icon_d_033",
+    "lodAvatar": "icon_avatar_023",
+    "lodAvatar1": "icon_avatar_023",
+    "listImage": "HeroIcon_cards_023",
+    "image": "HeroIcon_img_035",
+    "name": "hero_name_64102",
+    "nickname": "hero_nickname_64102",
+    "desc": "hero_desc_new_64102",
+    "model": 110102,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_64102",
+    "region": "hero_region_storms_sea",
+    "profession": "hero_profession_sealion_captain",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_61201",
+    "spModel": 860102,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 110201,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 810102,
+    "backPriority": 1,
+    "battleModel": 850102,
+    "sceneSettingId": 4,
+    "showSound": "hero_charlotte_show",
+    "clickSound": "hero_charlotte_click",
+    "showAni": 141201,
+    "clickAni": 131201,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 860102,
+    "spModelActivity": 860102,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64201,
+    "quality": 4,
+    "professionType": 1,
+    "campType": 3,
+    "exchange": [
+      {
+        "cfgId": 6420101,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 3,
+    "weight": 1001,
+    "icon": "hero_icon_d_014",
+    "lodAvatar": "icon_avatar_007",
+    "lodAvatar1": "icon_avatar_007",
+    "listImage": "HeroIcon_cards_007",
+    "image": "HeroIcon_img_014",
+    "name": "hero_name_61201",
+    "nickname": "hero_nickname_64201",
+    "desc": "hero_desc_new_64201",
+    "model": 111201,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_64201",
+    "region": "hero_region_storms_sea",
+    "profession": "hero_profession_sealion_captain",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_61201",
+    "spModel": 861201,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 120101,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 811201,
+    "backPriority": 1,
+    "battleModel": 851201,
+    "sceneSettingId": 1,
+    "showSound": "hero_belleville_show",
+    "clickSound": "hero_belleville_click",
+    "showAni": 141201,
+    "clickAni": 131201,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 861201,
+    "spModelActivity": 861201,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64202,
+    "quality": 4,
+    "professionType": 2,
+    "campType": 1,
+    "exchange": [
+      {
+        "cfgId": 6420201,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 1,
+    "weight": 1002,
+    "icon": "hero_icon_d_016",
+    "lodAvatar": "icon_avatar_009",
+    "lodAvatar1": "icon_avatar_009",
+    "listImage": "HeroIcon_cards_009",
+    "image": "HeroIcon_img_016",
+    "name": "hero_name_62201",
+    "nickname": "hero_nickname_62201",
+    "desc": "hero_desc_new_64202",
+    "model": 112201,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_62201",
+    "region": "hero_region_surging_corner",
+    "profession": "hero_profession_pirate_captain",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_61302",
+    "spModel": 862201,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 120201,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 812201,
+    "backPriority": 1,
+    "battleModel": 852201,
+    "sceneSettingId": 4,
+    "showSound": "hero_edward_show",
+    "clickSound": "hero_edward_click",
+    "showAni": 141302,
+    "clickAni": 131302,
+    "cameraPosition": {
+      "x": -0.8,
+      "y": 0.7341579,
+      "z": 9.664557
+    },
+    "cameraRotation": {
+      "x": -4.28,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 862201,
+    "spModelActivity": 862201,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64203,
+    "quality": 4,
+    "professionType": 4,
+    "campType": 1,
+    "exchange": [
+      {
+        "cfgId": 6420301,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 1,
+    "weight": 1003,
+    "icon": "hero_icon_d_015",
+    "lodAvatar": "icon_avatar_008",
+    "lodAvatar1": "icon_avatar_008",
+    "listImage": "HeroIcon_cards_008",
+    "image": "HeroIcon_img_015",
+    "name": "hero_name_63201",
+    "nickname": "hero_nickname_63201",
+    "desc": "hero_desc_new_64203",
+    "model": 113201,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_63201",
+    "region": "hero_region_osya",
+    "profession": "hero_profession_musketeer",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_63201",
+    "spModel": 863201,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 103,
+    "radius": 1,
+    "guard": 103,
+    "atkSkill": 120301,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 813201,
+    "backPriority": 2,
+    "battleModel": 853201,
+    "sceneSettingId": 1,
+    "showSound": "hero_dada_show",
+    "clickSound": "hero_dada_click",
+    "showAni": 143201,
+    "clickAni": 133201,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 863201,
+    "spModelActivity": 863201,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64204,
+    "quality": 4,
+    "professionType": 2,
+    "campType": 2,
+    "exchange": [
+      {
+        "cfgId": 6420401,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 2,
+    "weight": 1004,
+    "icon": "hero_icon_d_008",
+    "lodAvatar": "icon_avatar_002",
+    "lodAvatar1": "icon_avatar_002",
+    "listImage": "HeroIcon_cards_002",
+    "image": "HeroIcon_img_008",
+    "name": "hero_name_61302",
+    "nickname": "hero_nickname_64204",
+    "desc": "hero_desc_new_64204",
+    "model": 111302,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_61302",
+    "region": "hero_region_surging_corner",
+    "profession": "hero_profession_pirate_captain",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_61302",
+    "spModel": 861302,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 120401,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 811302,
+    "backPriority": 1,
+    "battleModel": 851302,
+    "sceneSettingId": 4,
+    "showSound": "hero_edward_show",
+    "clickSound": "hero_edward_click",
+    "showAni": 141302,
+    "clickAni": 131302,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 861302,
+    "spModelActivity": 861302,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64302,
+    "quality": 4,
+    "professionType": 2,
+    "campType": 3,
+    "exchange": [
+      {
+        "cfgId": 6430201,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 3,
+    "weight": 101,
+    "icon": "hero_icon_d_028",
+    "lodAvatar": "icon_avatar_015",
+    "lodAvatar1": "icon_avatar_015",
+    "listImage": "HeroIcon_cards_015",
+    "image": "HeroIcon_img_028",
+    "name": "hero_name_62302",
+    "nickname": "hero_nickname_62302",
+    "desc": "hero_desc_new_64302",
+    "model": 112302,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_62302",
+    "region": "hero_region_gosk",
+    "profession": "hero_profession_merchant",
+    "camp": "hero_camp_dominate",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_62201",
+    "spModel": 862402,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 102,
+    "radius": 2,
+    "guard": 102,
+    "atkSkill": 130201,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 812302,
+    "backPriority": 1,
+    "battleModel": 852302,
+    "sceneSettingId": 3,
+    "showSound": "hero_grandet_show",
+    "clickSound": "hero_grandet_click",
+    "showAni": 142201,
+    "clickAni": 132201,
+    "cameraPosition": {
+      "x": -0.8,
+      "y": 0.7341579,
+      "z": 9.664557
+    },
+    "cameraRotation": {
+      "x": -4.28,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 862402,
+    "spModelActivity": 8624022,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64301,
+    "quality": 4,
+    "professionType": 6,
+    "campType": 3,
+    "exchange": [
+      {
+        "cfgId": 6430101,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 3,
+    "weight": 102,
+    "icon": "hero_icon_d_012",
+    "lodAvatar": "icon_avatar_011",
+    "lodAvatar1": "icon_avatar_011",
+    "listImage": "HeroIcon_cards_011",
+    "image": "HeroIcon_img_012",
+    "name": "hero_name_62301",
+    "nickname": "hero_nickname_62301",
+    "desc": "hero_desc_new_64301",
+    "model": 112301,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_62301",
+    "region": "hero_region_etanya",
+    "profession": "hero_profession_explorer",
+    "camp": "hero_camp_dominate",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_62301",
+    "spModel": 862301,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 102,
+    "radius": 1,
+    "guard": 102,
+    "atkSkill": 130101,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 812301,
+    "backPriority": 2,
+    "battleModel": 852301,
+    "sceneSettingId": 4,
+    "showSound": "hero_magellan_show",
+    "clickSound": "hero_magellan_click",
+    "showAni": 142301,
+    "clickAni": 132301,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 862301,
+    "spModelActivity": 8623012,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64311,
+    "quality": 4,
+    "professionType": 6,
+    "campType": 2,
+    "exchange": [
+      {
+        "cfgId": 6431101,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 2,
+    "weight": 103,
+    "icon": "hero_icon_d_009",
+    "lodAvatar": "icon_avatar_003",
+    "lodAvatar1": "icon_avatar_003",
+    "listImage": "HeroIcon_cards_003",
+    "image": "HeroIcon_img_009",
+    "name": "hero_name_63301",
+    "nickname": "hero_nickname_63301",
+    "desc": "hero_desc_new_64311",
+    "model": 113301,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_63301",
+    "region": "hero_region_storms_sea",
+    "profession": "hero_profession_sealion_captain",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_61201",
+    "spModel": 863301,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 131101,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 813301,
+    "backPriority": 3,
+    "battleModel": 853301,
+    "sceneSettingId": 1,
+    "showSound": "hero_belleville_show",
+    "clickSound": "hero_belleville_click",
+    "showAni": 141201,
+    "clickAni": 131201,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 863301,
+    "spModelActivity": 8603112,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64310,
+    "quality": 4,
+    "professionType": 3,
+    "campType": 4,
+    "exchange": [
+      {
+        "cfgId": 6431001,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 4,
+    "weight": 104,
+    "icon": "hero_icon_d_037",
+    "lodAvatar": "icon_avatar_021",
+    "lodAvatar1": "icon_avatar_021",
+    "listImage": "HeroIcon_cards_021",
+    "image": "HeroIcon_img_039",
+    "name": "hero_name_64310",
+    "nickname": "hero_nickname_64310",
+    "desc": "hero_desc_new_64310",
+    "model": 110310,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_64310",
+    "region": "hero_region_storms_sea",
+    "profession": "hero_profession_sealion_captain",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_61201",
+    "spModel": 860310,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 131001,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 810310,
+    "backPriority": 2,
+    "battleModel": 850310,
+    "sceneSettingId": 4,
+    "showSound": "hero_magellan_show",
+    "clickSound": "hero_magellan_click",
+    "showAni": 142301,
+    "clickAni": 132301,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 860310,
+    "spModelActivity": 860310,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64312,
+    "quality": 4,
+    "professionType": 4,
+    "campType": 2,
+    "exchange": [
+      {
+        "cfgId": 6431201,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 2,
+    "weight": 105,
+    "icon": "hero_icon_d_038",
+    "lodAvatar": "icon_avatar_026",
+    "lodAvatar1": "icon_avatar_026",
+    "listImage": "HeroIcon_cards_026",
+    "image": "HeroIcon_img_040",
+    "name": "hero_name_64312",
+    "nickname": "hero_nickname_64312",
+    "desc": "hero_desc_new_64312",
+    "model": 110312,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_64312",
+    "region": "hero_region_storms_sea",
+    "profession": "hero_profession_sealion_captain",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_61201",
+    "spModel": 860312,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 131201,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 810312,
+    "backPriority": 2,
+    "battleModel": 850312,
+    "sceneSettingId": 4,
+    "showSound": "hero_belleville_show",
+    "clickSound": "hero_belleville_click",
+    "showAni": 142301,
+    "clickAni": 132301,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 860312,
+    "spModelActivity": 860312,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64305,
+    "quality": 4,
+    "professionType": 6,
+    "campType": 1,
+    "exchange": [
+      {
+        "cfgId": 6430501,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 1,
+    "weight": 106,
+    "icon": "hero_icon_d_036",
+    "lodAvatar": "icon_avatar_016",
+    "lodAvatar1": "icon_avatar_016",
+    "listImage": "HeroIcon_cards_016",
+    "image": "HeroIcon_img_029",
+    "name": "hero_name_64305",
+    "nickname": "hero_nickname_64305",
+    "desc": "hero_desc_new_64305",
+    "model": 110305,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_64305",
+    "region": "hero_region_storms_sea",
+    "profession": "hero_profession_sealion_captain",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_61201",
+    "spModel": 860305,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 130501,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 810305,
+    "backPriority": 3,
+    "battleModel": 850305,
+    "sceneSettingId": 4,
+    "showSound": "hero_magellan_show",
+    "clickSound": "hero_magellan_click",
+    "showAni": 142301,
+    "clickAni": 132301,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 863301,
+    "spModelActivity": 8603052,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64306,
+    "quality": 4,
+    "professionType": 6,
+    "campType": 1,
+    "exchange": [
+      {
+        "cfgId": 6430601,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 1,
+    "weight": 107,
+    "icon": "hero_icon_d_034",
+    "lodAvatar": "icon_avatar_025",
+    "lodAvatar1": "icon_avatar_025",
+    "listImage": "HeroIcon_cards_025",
+    "image": "HeroIcon_img_037",
+    "name": "hero_name_64306",
+    "nickname": "hero_nickname_64306",
+    "desc": "hero_desc_new_64306",
+    "model": 110306,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_64306",
+    "region": "hero_region_storms_sea",
+    "profession": "hero_profession_sealion_captain",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_61201",
+    "spModel": 860306,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 130601,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 810306,
+    "backPriority": 3,
+    "battleModel": 850306,
+    "sceneSettingId": 4,
+    "showSound": "hero_belleville_show",
+    "clickSound": "hero_belleville_click",
+    "showAni": 142301,
+    "clickAni": 132301,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 860306,
+    "spModelActivity": 860306,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64314,
+    "quality": 4,
+    "professionType": 5,
+    "campType": 2,
+    "exchange": [
+      {
+        "cfgId": 6431401,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 2,
+    "weight": 108,
+    "icon": "hero_icon_d_039",
+    "lodAvatar": "icon_avatar_024",
+    "lodAvatar1": "icon_avatar_024",
+    "listImage": "HeroIcon_cards_024",
+    "image": "HeroIcon_img_042",
+    "name": "hero_name_64314",
+    "nickname": "hero_nickname_64314",
+    "desc": "hero_desc_new_64314",
+    "model": 110314,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_64314",
+    "region": "hero_region_storms_sea",
+    "profession": "hero_profession_sealion_captain",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_61201",
+    "spModel": 860314,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 131401,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 810314,
+    "backPriority": 3,
+    "battleModel": 850314,
+    "sceneSettingId": 4,
+    "showSound": "hero_magellan_show",
+    "clickSound": "hero_magellan_click",
+    "showAni": 141201,
+    "clickAni": 131201,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 860314,
+    "spModelActivity": 860314,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64304,
+    "quality": 4,
+    "professionType": 5,
+    "campType": 1,
+    "exchange": [
+      {
+        "cfgId": 6430401,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 1,
+    "weight": 109,
+    "icon": "hero_icon_d_029",
+    "lodAvatar": "icon_avatar_018",
+    "lodAvatar1": "icon_avatar_018",
+    "listImage": "HeroIcon_cards_018",
+    "image": "HeroIcon_img_032",
+    "name": "hero_name_63403",
+    "nickname": "hero_nickname_63403",
+    "desc": "hero_desc_new_64304",
+    "model": 113403,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_63403",
+    "region": "hero_region_abandonMount",
+    "profession": "hero_profession_postman",
+    "camp": "hero_camp_wisdom_storm",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_63404",
+    "spModel": 863403,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 103,
+    "radius": 1,
+    "guard": 103,
+    "atkSkill": 130401,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 813403,
+    "backPriority": 3,
+    "battleModel": 853403,
+    "sceneSettingId": 5,
+    "showSound": "hero_conde_show",
+    "clickSound": "hero_conde_click",
+    "showAni": 143404,
+    "clickAni": 133404,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 863403,
+    "spModelActivity": 863403,
+    "QueueSpeed": 2800,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64307,
+    "quality": 4,
+    "professionType": 2,
+    "campType": 4,
+    "exchange": [
+      {
+        "cfgId": 6430701,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 4,
+    "weight": 110,
+    "icon": "hero_icon_d_025",
+    "lodAvatar": "icon_avatar_012",
+    "lodAvatar1": "icon_avatar_012",
+    "listImage": "HeroIcon_cards_012",
+    "image": "HeroIcon_img_025",
+    "name": "hero_name_61301",
+    "nickname": "hero_nickname_61301",
+    "desc": "hero_desc_new_64307",
+    "model": 111301,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_61301",
+    "region": "hero_region_brittania",
+    "profession": "hero_profession_assassin",
+    "camp": "hero_camp_dominate",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_61402",
+    "spModel": 861301,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 130701,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 811301,
+    "backPriority": 1,
+    "battleModel": 851301,
+    "sceneSettingId": 3,
+    "showSound": "hero_charlotte_show",
+    "clickSound": "hero_charlotte_click",
+    "showAni": 141402,
+    "clickAni": 131402,
+    "cameraPosition": {
+      "x": -0.3,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 861301,
+    "spModelActivity": 8613012,
+    "QueueSpeed": 1100,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64309,
+    "quality": 4,
+    "professionType": 6,
+    "campType": 4,
+    "exchange": [
+      {
+        "cfgId": 6430901,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [],
+    "dispensarySkilltype": 4,
+    "weight": 111,
+    "icon": "hero_icon_d_032",
+    "lodAvatar": "icon_avatar_022",
+    "lodAvatar1": "icon_avatar_022",
+    "listImage": "HeroIcon_cards_022",
+    "image": "HeroIcon_img_036",
+    "name": "hero_name_64309",
+    "nickname": "hero_nickname_64309",
+    "desc": "hero_desc_new_64309",
+    "model": 110309,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_044",
+    "sex": "hero_story_fullName_64309",
+    "region": "hero_region_storms_sea",
+    "profession": "hero_profession_sealion_captain",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_61201",
+    "spModel": 860309,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 130901,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 810309,
+    "backPriority": 3,
+    "battleModel": 850309,
+    "sceneSettingId": 4,
+    "showSound": "hero_charlotte_show",
+    "clickSound": "hero_charlotte_click",
+    "showAni": 141402,
+    "clickAni": 131402,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 863301,
+    "spModelActivity": 8603092,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64401,
+    "quality": 5,
+    "professionType": 4,
+    "campType": 2,
+    "exchange": [
+      {
+        "cfgId": 6440101,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64401
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            10
+          ]
+        }
+      }
+    ],
+    "dispensarySkilltype": 2,
+    "weight": 21,
+    "icon": "hero_icon_d_011",
+    "lodAvatar": "icon_avatar_005",
+    "lodAvatar1": "icon_avatar_005",
+    "listImage": "HeroIcon_cards_005",
+    "image": "HeroIcon_img_011",
+    "name": "hero_name_64401",
+    "nickname": "hero_nickname_64401",
+    "desc": "hero_desc_new_64401",
+    "model": 113401,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_045",
+    "sex": "hero_story_fullName_64401",
+    "region": "hero_region_storms_sea",
+    "profession": "hero_profession_sealion_captain",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_61201",
+    "spModel": 863401,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 140101,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 813401,
+    "backPriority": 2,
+    "battleModel": 853401,
+    "sceneSettingId": 4,
+    "showSound": "hero_charlotte_show",
+    "clickSound": "hero_charlotte_click",
+    "showAni": 142403,
+    "clickAni": 132403,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 863401,
+    "spModelActivity": 863401,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64407,
+    "quality": 5,
+    "professionType": 5,
+    "campType": 3,
+    "exchange": [
+      {
+        "cfgId": 6440701,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64407
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            10
+          ]
+        }
+      }
+    ],
+    "dispensarySkilltype": 3,
+    "weight": 22,
+    "icon": "hero_icon_d_030",
+    "lodAvatar": "icon_avatar_019",
+    "lodAvatar1": "icon_avatar_019",
+    "listImage": "HeroIcon_cards_019",
+    "image": "HeroIcon_img_033",
+    "name": "hero_name_63404",
+    "nickname": "hero_nickname_63404",
+    "desc": "hero_desc_new_64407",
+    "model": 113404,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_045",
+    "sex": "hero_story_fullName_63404",
+    "region": "hero_region_moltenIron",
+    "profession": "hero_profession_inventor",
+    "camp": "hero_camp_wisdom_storm",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_62403",
+    "spModel": 863404,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 140701,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 813404,
+    "backPriority": 3,
+    "battleModel": 853404,
+    "sceneSettingId": 5,
+    "showSound": "hero_conde_show",
+    "clickSound": "hero_conde_click",
+    "showAni": 142403,
+    "clickAni": 132403,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 863404,
+    "spModelActivity": 8634042,
+    "QueueSpeed": 2800,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64409,
+    "quality": 5,
+    "professionType": 4,
+    "campType": 3,
+    "exchange": [
+      {
+        "cfgId": 6440901,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64409
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            10
+          ]
+        }
+      }
+    ],
+    "dispensarySkilltype": 3,
+    "weight": 23,
+    "icon": "hero_icon_d_027",
+    "lodAvatar": "icon_avatar_014",
+    "lodAvatar1": "icon_avatar_014",
+    "listImage": "HeroIcon_cards_014",
+    "image": "HeroIcon_img_027",
+    "name": "hero_name_63302",
+    "nickname": "hero_nickname_63302",
+    "desc": "hero_desc_new_64409",
+    "model": 113302,
+    "season": "",
+    "tag": 6,
+    "applyArmyType": 0,
+    "rare": "common_text_045",
+    "sex": "hero_story_fullName_63302",
+    "region": "hero_region_windmill_town",
+    "profession": "hero_profession_knight",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_62302",
+    "spModel": 863302,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 102,
+    "radius": 1,
+    "guard": 102,
+    "atkSkill": 140901,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 813302,
+    "backPriority": 2,
+    "battleModel": 853302,
+    "sceneSettingId": 3,
+    "showSound": "hero_juancervantes_show",
+    "clickSound": "hero_juancervantes_click",
+    "showAni": 142302,
+    "clickAni": 132302,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 863302,
+    "spModelActivity": 8633022,
+    "QueueSpeed": 2800,
+    "heroFeature": "city_ui_1"
+  },
+  {
+    "id": 64403,
+    "quality": 5,
+    "professionType": 1,
+    "campType": 1,
+    "exchange": [
+      {
+        "cfgId": 6440301,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64403
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            10
+          ]
+        }
+      }
+    ],
+    "dispensarySkilltype": 1,
+    "weight": 24,
+    "icon": "hero_icon_d_010",
+    "lodAvatar": "icon_avatar_004",
+    "lodAvatar1": "icon_avatar_004",
+    "listImage": "HeroIcon_cards_004",
+    "image": "HeroIcon_img_010",
+    "name": "hero_name_61303",
+    "nickname": "hero_nickname_61303",
+    "desc": "hero_desc_new_64403",
+    "model": 111303,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_045",
+    "sex": "hero_story_fullName_61303",
+    "region": "hero_region_surging_corner",
+    "profession": "hero_profession_scientist",
+    "camp": "hero_camp_wisdom_storm",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_63401",
+    "spModel": 861303,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 103,
+    "radius": 1,
+    "guard": 103,
+    "atkSkill": 140301,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 811303,
+    "backPriority": 1,
+    "battleModel": 851303,
+    "sceneSettingId": 1,
+    "showSound": "hero_isaac_show",
+    "clickSound": "hero_isaac_click",
+    "showAni": 143401,
+    "clickAni": 133401,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 861303,
+    "spModelActivity": 8613032,
+    "QueueSpeed": 1100,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64408,
+    "quality": 5,
+    "professionType": 6,
+    "campType": 2,
+    "exchange": [
+      {
+        "cfgId": 6440801,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64408
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            10
+          ]
+        }
+      }
+    ],
+    "dispensarySkilltype": 2,
+    "weight": 25,
+    "icon": "hero_icon_d_001",
+    "lodAvatar": "icon_avatar_001",
+    "lodAvatar1": "icon_avatar_001",
+    "listImage": "HeroIcon_cards_001",
+    "image": "HeroIcon_img_001",
+    "name": "hero_name_61401",
+    "nickname": "hero_nickname_61401",
+    "desc": "hero_desc_new_64408",
+    "model": 111401,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_045",
+    "sex": "hero_story_fullName_61401",
+    "region": "hero_region_CityofScience",
+    "profession": "hero_profession_artisan",
+    "camp": "hero_camp_wisdom_storm",
+    "era": "hero_era_newstar",
+    "personality": "hero_personality_61301",
+    "spModel": 864401,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 140801,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 811401,
+    "backPriority": 3,
+    "battleModel": 851401,
+    "sceneSettingId": 4,
+    "showSound": "hero_mikaela_show",
+    "clickSound": "hero_mikaela_click",
+    "showAni": 141301,
+    "clickAni": 131301,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 864401,
+    "spModelActivity": 8614012,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64404,
+    "quality": 5,
+    "professionType": 2,
+    "campType": 1,
+    "exchange": [
+      {
+        "cfgId": 6440401,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64404
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            10
+          ]
+        }
+      }
+    ],
+    "dispensarySkilltype": 1,
+    "weight": 26,
+    "icon": "hero_icon_d_017",
+    "lodAvatar": "icon_avatar_017",
+    "lodAvatar1": "icon_avatar_017",
+    "listImage": "HeroIcon_cards_017",
+    "image": "HeroIcon_img_017",
+    "name": "hero_name_62303",
+    "nickname": "hero_nickname_64404",
+    "desc": "hero_desc_new_64404",
+    "model": 112303,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_045",
+    "sex": "hero_story_fullName_62303",
+    "region": "hero_region_windmill_town",
+    "profession": "hero_profession_knight",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_62302",
+    "spModel": 862303,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 140401,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 812303,
+    "backPriority": 1,
+    "battleModel": 852303,
+    "sceneSettingId": 1,
+    "showSound": "hero_isaac_show",
+    "clickSound": "hero_isaac_click",
+    "showAni": 143401,
+    "clickAni": 133401,
+    "cameraPosition": {
+      "x": -0.8,
+      "y": 0.7341579,
+      "z": 9.664557
+    },
+    "cameraRotation": {
+      "x": -4.28,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 862303,
+    "spModelActivity": 8623032,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64405,
+    "quality": 5,
+    "professionType": 2,
+    "campType": 4,
+    "exchange": [
+      {
+        "cfgId": 6440501,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64405
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            10
+          ]
+        }
+      }
+    ],
+    "dispensarySkilltype": 4,
+    "weight": 27,
+    "icon": "hero_icon_d_013",
+    "lodAvatar": "icon_avatar_006",
+    "lodAvatar1": "icon_avatar_006",
+    "listImage": "HeroIcon_cards_006",
+    "image": "HeroIcon_img_013",
+    "name": "hero_name_62401",
+    "nickname": "hero_nickname_64405",
+    "desc": "hero_desc_new_64405",
+    "model": 112401,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_045",
+    "sex": "hero_story_fullName_62401",
+    "region": "hero_region_surging_corner",
+    "profession": "hero_profession_scientist",
+    "camp": "hero_camp_wisdom_storm",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_63401",
+    "spModel": 862401,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 140501,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 812401,
+    "backPriority": 1,
+    "battleModel": 852401,
+    "sceneSettingId": 4,
+    "showSound": "hero_mikaela_show",
+    "clickSound": "hero_mikaela_click",
+    "showAni": 141301,
+    "clickAni": 131301,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 862401,
+    "spModelActivity": 8624013,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64406,
+    "quality": 5,
+    "professionType": 4,
+    "campType": 4,
+    "exchange": [
+      {
+        "cfgId": 6440601,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64406
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            10
+          ]
+        }
+      }
+    ],
+    "dispensarySkilltype": 4,
+    "weight": 28,
+    "icon": "hero_icon_d_026",
+    "lodAvatar": "icon_avatar_013",
+    "lodAvatar1": "icon_avatar_013",
+    "listImage": "HeroIcon_cards_013",
+    "image": "HeroIcon_img_026",
+    "name": "hero_name_63303",
+    "nickname": "hero_nickname_64406",
+    "desc": "hero_desc_new_64406",
+    "model": 113303,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_045",
+    "sex": "hero_story_fullName_63303",
+    "region": "hero_region_CityofScience",
+    "profession": "hero_profession_artisan",
+    "camp": "hero_camp_wisdom_storm",
+    "era": "hero_era_newstar",
+    "personality": "hero_personality_61301",
+    "spModel": 863303,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 140601,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 813303,
+    "backPriority": 2,
+    "battleModel": 853303,
+    "sceneSettingId": 1,
+    "showSound": "hero_isaac_show",
+    "clickSound": "hero_isaac_click",
+    "showAni": 143401,
+    "clickAni": 133401,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 863303,
+    "spModelActivity": 8604062,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64410,
+    "quality": 5,
+    "professionType": 3,
+    "campType": 2,
+    "exchange": [
+      {
+        "cfgId": 6441001,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64410
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            10
+          ]
+        }
+      }
+    ],
+    "dispensarySkilltype": 2,
+    "weight": 29,
+    "icon": "hero_icon_d_018",
+    "lodAvatar": "icon_avatar_010",
+    "lodAvatar1": "icon_avatar_010",
+    "listImage": "HeroIcon_cards_010",
+    "image": "HeroIcon_img_018",
+    "name": "hero_name_61402",
+    "nickname": "hero_nickname_64410",
+    "desc": "hero_desc_new_64410",
+    "model": 111402,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_045",
+    "sex": "hero_story_fullName_61402",
+    "region": "hero_region_windmill_town",
+    "profession": "hero_profession_knight",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_62302",
+    "spModel": 861402,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 141001,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 811402,
+    "backPriority": 2,
+    "battleModel": 851402,
+    "sceneSettingId": 1,
+    "showSound": "hero_mikaela_show",
+    "clickSound": "hero_mikaela_click",
+    "showAni": 143401,
+    "clickAni": 133401,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 861402,
+    "spModelActivity": 8614022,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64402,
+    "quality": 5,
+    "professionType": 1,
+    "campType": 3,
+    "exchange": [
+      {
+        "cfgId": 6440201,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64402
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            10
+          ]
+        }
+      }
+    ],
+    "dispensarySkilltype": 3,
+    "weight": 30,
+    "icon": "hero_icon_d_031",
+    "lodAvatar": "icon_avatar_020",
+    "lodAvatar1": "icon_avatar_020",
+    "listImage": "HeroIcon_cards_020",
+    "image": "HeroIcon_img_034",
+    "name": "hero_name_62403",
+    "nickname": "hero_nickname_64402",
+    "desc": "hero_desc_new_64402",
+    "model": 112403,
+    "season": "",
+    "tag": 7,
+    "applyArmyType": 0,
+    "rare": "common_text_045",
+    "sex": "hero_story_fullName_62403",
+    "region": "hero_region_surging_corner",
+    "profession": "hero_profession_scientist",
+    "camp": "hero_camp_wisdom_storm",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_63401",
+    "spModel": 862403,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 140201,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 812403,
+    "backPriority": 1,
+    "battleModel": 852403,
+    "sceneSettingId": 3,
+    "showSound": "hero_isaac_show",
+    "clickSound": "hero_isaac_click",
+    "showAni": 141301,
+    "clickAni": 131301,
+    "cameraPosition": {
+      "x": -0.8,
+      "y": 0.7341579,
+      "z": 9.664557
+    },
+    "cameraRotation": {
+      "x": -4.28,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 862403,
+    "spModelActivity": 8624032,
+    "QueueSpeed": 2200,
+    "heroFeature": "hero_ui_150"
+  },
+  {
+    "id": 64501,
+    "quality": 6,
+    "professionType": 2,
+    "campType": 5,
+    "exchange": [
+      {
+        "cfgId": 6450101,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64501
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            10
+          ]
+        }
+      }
+    ],
+    "dispensarySkilltype": 2,
+    "weight": 1,
+    "icon": "hero_icon_d_035",
+    "lodAvatar": "icon_avatar_027",
+    "lodAvatar1": "icon_avatar_027",
+    "listImage": "HeroIcon_cards_027",
+    "image": "HeroIcon_img_038",
+    "name": "hero_name_64501",
+    "nickname": "hero_nickname_64501",
+    "desc": "hero_desc_new_64501",
+    "model": 110501,
+    "season": "",
+    "tag": 5,
+    "applyArmyType": 0,
+    "rare": "common_text_046",
+    "sex": "hero_story_fullName_64501",
+    "region": "hero_region_windmill_town",
+    "profession": "hero_profession_knight",
+    "camp": "hero_camp_conquer",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_62302",
+    "spModel": 860501,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 150101,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 810501,
+    "backPriority": 1,
+    "battleModel": 850501,
+    "sceneSettingId": 7,
+    "showSound": "hero_mikaela_show",
+    "clickSound": "hero_mikaela_click",
+    "showAni": 143401,
+    "clickAni": 133401,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 860501,
+    "spModelActivity": 860501,
+    "QueueSpeed": 2200,
+    "heroFeature": "common_text_099"
+  },
+  {
+    "id": 64502,
+    "quality": 6,
+    "professionType": 3,
+    "campType": 6,
+    "exchange": [
+      {
+        "cfgId": 6450201,
+        "num": 1
+      }
+    ],
+    "exclusiveCondition": [
+      {
+        "conditionTypeData": {
+          "conditionType": 5,
+          "data": [
+            64502
+          ]
+        },
+        "compareData": {
+          "compareType": 1,
+          "data": [
+            10
+          ]
+        }
+      }
+    ],
+    "dispensarySkilltype": 2,
+    "weight": 2,
+    "icon": "hero_icon_d_040",
+    "lodAvatar": "icon_avatar_028",
+    "lodAvatar1": "icon_avatar_028",
+    "listImage": "HeroIcon_cards_028",
+    "image": "HeroIcon_img_041",
+    "name": "hero_name_64502",
+    "nickname": "hero_nickname_64502",
+    "desc": "hero_desc_new_64502",
+    "model": 110502,
+    "season": "",
+    "tag": 2,
+    "applyArmyType": 0,
+    "rare": "common_text_046",
+    "sex": "hero_story_fullName_64502",
+    "region": "hero_region_surging_corner",
+    "profession": "hero_profession_scientist",
+    "camp": "hero_camp_wisdom_storm",
+    "era": "hero_era_surging",
+    "personality": "hero_personality_63401",
+    "spModel": 860502,
+    "video": 0,
+    "attrsShow": [],
+    "objectType": 101,
+    "radius": 1,
+    "guard": 101,
+    "atkSkill": 150201,
+    "rotateSpeed": 2,
+    "speed": 0.4,
+    "pveModel": 810502,
+    "backPriority": 2,
+    "battleModel": 850502,
+    "sceneSettingId": 6,
+    "showSound": "hero_isaac_show",
+    "clickSound": "hero_isaac_click",
+    "showAni": 141301,
+    "clickAni": 131301,
+    "cameraPosition": {
+      "x": -0.6,
+      "y": 0.8060035,
+      "z": 9.0634
+    },
+    "cameraRotation": {
+      "x": -3.442,
+      "y": -180,
+      "z": 0
+    },
+    "spineScale": [
+      0.43,
+      0.35
+    ],
+    "spModelMarch": 860502,
+    "spModelActivity": 860502,
+    "QueueSpeed": 2200,
+    "heroFeature": "tech_ui_1"
+  }
+]

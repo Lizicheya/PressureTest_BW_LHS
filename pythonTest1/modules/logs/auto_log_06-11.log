@@ -1,0 +1,21 @@
+14:49:57|INFO: [uid:0:][on_start] user_index is 1
+14:49:57|INFO: [uid:0:][autoLogin] 启动AOW客户端
+14:49:57|INFO: [uid:0:][get_self_user] Load UserIds file from [robots/ycf_auto.txt], Record time:2023-08-10 11:45:43, User count:580
+14:49:57|INFO: [uid:0:][get_self_user] Run here TestSpecUser
+14:49:57|INFO: [uid:0:][get_self_user] _spec_user_idx is 1
+14:49:57|INFO: [uid:0:][loginServer] user is auto740
+14:49:57|INFO: [uid:0:auto740][loginServer] ***** msg is {'account': 'auto740', 'sdkToken': ''} msgName is reqlogin
+14:51:22|INFO: [uid:0:][on_start] user_index is 1
+14:51:22|INFO: [uid:0:][autoLogin] 启动AOW客户端
+14:51:22|INFO: [uid:0:][get_self_user] Load UserIds file from [robots/ycf_auto.txt], Record time:2023-08-10 11:45:43, User count:580
+14:51:22|INFO: [uid:0:][get_self_user] Run here TestSpecUser
+14:51:22|INFO: [uid:0:][get_self_user] _spec_user_idx is 1
+14:51:22|INFO: [uid:0:][loginServer] user is auto740
+14:51:22|INFO: [uid:0:auto740][loginServer] ***** msg is {'account': 'auto740', 'sdkToken': ''} msgName is reqlogin
+14:52:00|INFO: [uid:0:][on_start] user_index is 1
+14:52:00|INFO: [uid:0:][autoLogin] 启动AOW客户端
+14:52:00|INFO: [uid:0:][get_self_user] Load UserIds file from [robots/ycf_auto.txt], Record time:2023-08-10 11:45:43, User count:580
+14:52:00|INFO: [uid:0:][get_self_user] Run here TestSpecUser
+14:52:00|INFO: [uid:0:][get_self_user] _spec_user_idx is 1
+14:52:00|INFO: [uid:0:][loginServer] user is auto740
+14:52:00|INFO: [uid:0:auto740][loginServer] ***** msg is {'account': 'auto740', 'sdkToken': ''} msgName is reqlogin
