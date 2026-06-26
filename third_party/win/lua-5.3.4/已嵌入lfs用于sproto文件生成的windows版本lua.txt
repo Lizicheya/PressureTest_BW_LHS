@@ -1,0 +1,4 @@
+参考 ：https://cloud.tencent.com/developer/article/1681925
+
+编译方法 mingw32-make  PLAT=mingw
+PLAT指令支持可以查看src目录的makefile文件
